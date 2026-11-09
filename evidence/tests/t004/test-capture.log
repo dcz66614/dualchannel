@@ -1,0 +1,25 @@
+
+> p018-dualchannel@0.1.0 test:capture
+> npm run build && node --test tests/capture/*.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ envelope records raw hashes that recompute from the exact bytes (3.916816ms)
+✔ request id correlates MCP request/response with the Provider request (0.500431ms)
+✔ canonical hash excludes runId, ports, timings and absolute paths (0.649364ms)
+✔ canonical hash is deterministic across key order and repeated builds (0.444216ms)
+✔ redaction summary never contains a secret value (0.415253ms)
+✔ capture errors are carried in the envelope and affect the canonical hash (0.423144ms)
+✔ hash check detects a tampered provider body file (0.566489ms)
+✔ missing MCP response / provider still builds a well-formed envelope (0.445568ms)
+✔ raw bytes hashed as bytes: invalid UTF-8 provider body keeps its hash (0.410996ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 140.595592

@@ -1,0 +1,1 @@
+{"mcpServers":{"dualchannel-mock":{"transport":{"args":["<ABSOLUTE_PATH_TO_PROJECT>/scripts/probe/mcp-stub.mjs","--log","<ABSOLUTE_PATH_TO_RUN_DIR>/mcp-requests-cline.jsonl"],"command":"node","type":"stdio"}}}}

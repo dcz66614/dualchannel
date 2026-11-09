@@ -1,0 +1,16 @@
+
+> p018-dualchannel@0.1.0 fixtures:coverage
+> node scripts/t006/coverage.mjs
+
+fixtures:coverage
+  fixtures: 32/32
+  categories: text 6/6, nested-json 6/6, image 6/6, structured 8/8, error 6/6
+  facts: 83 total, 81 required, 2 optional
+  expectedDisposition: MODEL_VISIBLE 32, EXPECTED_CLIENT_HANDLED 0 (no frozen fixture expects internal handling — S0 honest caveat, see evidence/tests/t006/T006_REPORT.md)
+  per-fact expected classification (cline, 83 facts): PRESERVED 82, MISSING 0, DUPLICATED 0, REWRITTEN 0, CONFLICTED 1, EXPECTED_CLIENT_HANDLED 0, CAPTURE_INCOMPLETE 0
+  fixture-level summary (cline): PRESERVED 31, MIXED 1
+  per-fact expected classification (goose, 83 facts): PRESERVED 26, MISSING 56, DUPLICATED 0, REWRITTEN 0, CONFLICTED 1, EXPECTED_CLIENT_HANDLED 0, CAPTURE_INCOMPLETE 0
+  fixture-level summary (goose): PRESERVED 10, MIXED 7, MISSING 15
+  mutation suite (not counted in the 32): 4 operations x 2 = 8 (see fixtures/mutations/index.json)
+=== fixtures:coverage PASS ===
+coverage exit=0

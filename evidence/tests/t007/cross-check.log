@@ -1,0 +1,11 @@
+
+> p018-dualchannel@0.1.0 t007:cross-check
+> npm run build && node scripts/t007/cross-check.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+captures: 64  facts: 166  agreed with Oracle: 166/166  mismatches: 0
+derived counts: {"PRESERVED":108,"CONFLICTED":2,"MISSING":56}
+report: /home/hatch/workspace/p018-dualchannel/evidence/tests/t007/cross-check.json

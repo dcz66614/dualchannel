@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "dualchannel.t008-mutations.v1",
+  "total": 8,
+  "detected": 8,
+  "byOperation": {
+    "CONFLICT_VALUE": {
+      "detected": 2,
+      "total": 2
+    },
+    "DROP_FIELD": {
+      "detected": 2,
+      "total": 2
+    },
+    "DUPLICATE_FACT": {
+      "detected": 2,
+      "total": 2
+    },
+    "REWRITE_VALUE": {
+      "detected": 2,
+      "total": 2
+    }
+  },
+  "results": [
+    {
+      "mutationId": "MUT-CONFLICT-001",
+      "operation": "CONFLICT_VALUE",
+      "parentFixtureId": "DC-005",
+      "parentClient": "cline",
+      "affectedFactId": "marker-005",
+      "expectedClassification": "CONFLICTED",
+      "classifierClassification": "CONFLICTED",
+      "detected": true,
+      "parentControl": {
+        "got": "PRESERVED",
+        "want": "PRESERVED",
+        "agrees": true
+      },
+      "otherFactsChanged": [],
+      "ok": true
+    },
+    {
+      "mutationId": "MUT-CONFLICT-002",
+      "operation": "CONFLICT_VALUE",
+      "parentFixtureId": "DC-021",
+      "parentClient": "cline",
+      "affectedFactId": "order-021",
+      "expectedClassification": "CONFLICTED",
+      "classifierClassification": "CONFLICTED",
+      "detected": true,
+      "parentControl": {
+        "got": "PRESERVED",
+        "want": "PRESERVED",
+        "agrees": true
+      },
+      "otherFactsChanged": [],
+      "ok": true
+    },
+    {
+      "mutationId": "MUT-DROP-001",
+      "operation": "DROP_FIELD",
+      "parentFixtureId": "DC-019",
+      "parentClient": "cline",
+      "affectedFactId": "value-019-a",
+      "expectedClassification": "MISSING",
+      "classifierClassification": "MISSING",
+      "detected": true,
+      "parentControl": {
+        "got": "PRESERVED",
+        "want": "PRESERVED",
+        "agrees": true
+      },
+      "otherFactsChanged": [],
+      "ok": true
+    },
+    {
+      "mutationId": "MUT-DROP-002",
+      "operation": "DROP_FIELD",
+      "parentFixtureId": "DC-002",
+      "parentClient": "goose",
+      "affectedFactId": "line-002-second",
+      "expectedClassification": "MISSING",
+      "classifierClassification": "MISSING",
+      "detected": true,
+      "parentControl": {
+        "got": "PRESERVED",
+        "want": "PRESERVED",
+        "agrees": true
+      },
+      "otherFactsChanged": [],
+      "ok": true
+    },
+    {
+      "mutationId": "MUT-DUP-001",
+      "operation": "DUPLICATE_FACT",
+      "parentFixtureId": "DC-019",
+      "parentClient": "cline",
+      "affectedFactId": "id-019-a",
+      "expectedClassification": "DUPLICATED",
+      "classifierClassification": "DUPLICATED",
+      "detected": true,
+      "parentControl": {
+        "got": "PRESERVED",
+        "want": "PRESERVED",
+        "agrees": true
+      },
+      "otherFactsChanged": [],
+      "ok": true
+    },
+    {
+      "mutationId": "MUT-DUP-002",
+      "operation": "DUPLICATE_FACT",
+      "parentFixtureId": "DC-002",
+      "parentClient": "goose",
+      "affectedFactId": "line-002-second",
+      "expectedClassification": "DUPLICATED",
+      "classifierClassification": "DUPLICATED",
+      "detected": true,
+      "parentControl": {
+        "got": "PRESERVED",
+        "want": "PRESERVED",
+        "agrees": true
+      },
+      "otherFactsChanged": [],
+      "ok": true
+    },
+    {
+      "mutationId": "MUT-REWRITE-001",
+      "operation": "REWRITE_VALUE",
+      "parentFixtureId": "DC-010",
+      "parentClient": "cline",
+      "affectedFactId": "count-int-010",
+      "expectedClassification": "REWRITTEN",
+      "classifierClassification": "REWRITTEN",
+      "detected": true,
+      "parentControl": {
+        "got": "PRESERVED",
+        "want": "PRESERVED",
+        "agrees": true
+      },
+      "otherFactsChanged": [],
+      "ok": true
+    },
+    {
+      "mutationId": "MUT-REWRITE-002",
+      "operation": "REWRITE_VALUE",
+      "parentFixtureId": "DC-002",
+      "parentClient": "goose",
+      "affectedFactId": "line-002-second",
+      "expectedClassification": "REWRITTEN",
+      "classifierClassification": "REWRITTEN",
+      "detected": true,
+      "parentControl": {
+        "got": "PRESERVED",
+        "want": "PRESERVED",
+        "agrees": true
+      },
+      "otherFactsChanged": [],
+      "ok": true
+    }
+  ],
+  "failures": []
+}

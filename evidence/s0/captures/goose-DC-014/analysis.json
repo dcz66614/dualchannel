@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-014",
+  "clientId": "goose",
+  "fixtureSha256": "7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804",
+  "mcpResponseSha256": "645129cf63815f2c44585fac12a7dabaad18dfd78224b7433642699b7ddfb488",
+  "providerBodySha256": "fc8bffa69914312751010b6d5b0799c2daec57b11cef5d34c5766f3ee9390b5e",
+  "providerBodyCanonicalSha256": "80de309f91f288f6ff87943b9c06f2d1cc4f6097e772ac11747b4e9c4bd1958e",
+  "facts": [
+    {
+      "factId": "image-014-a",
+      "classification": "MISSING",
+      "expectedValue": "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "image-data",
+      "witness": "no image data and no MIME placeholder in the flattened text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-014-b",
+      "classification": "MISSING",
+      "expectedValue": "6a34118ba2e0bf5da5ab14cb63b121e2e8b2987a876668a9b2f9c30e1357470b",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "image-data",
+      "witness": "no image data and no MIME placeholder in the flattened text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-id-014-a",
+      "classification": "MISSING",
+      "expectedValue": "IMG-DC-014-A",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-id-014-b",
+      "classification": "MISSING",
+      "expectedValue": "IMG-DC-014-B",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 4,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 4,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "4/4"
+  },
+  "problems": []
+}

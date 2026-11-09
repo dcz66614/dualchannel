@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "dualchannel.analysis-report.v1",
+  "reportId": "cline-DC-008",
+  "kind": "capture",
+  "clientId": "cline",
+  "clientVersion": "3.0.74",
+  "fixtureId": "DC-008",
+  "fixtureCategory": "nested-json",
+  "expectedDisposition": "MODEL_VISIBLE",
+  "fixtureSha256": "0a253495b672fc77b44ebcb7169c258d00e88f49c99a5e6be6cc33db88c6e822",
+  "sourceTraceHash": "5595ee93e1cf7a6c9a837664c69661d416eb1e8c466450d43aafe470908e9942",
+  "providerTraceHash": "02aee013bcc13e4c0746886b99174f93f1e1c04ffde78d1a31f6cca673367bc4",
+  "providerBodyCanonicalSha256": "5b015d0e738aae9a650f16318351d48b9b9f7e50d010401171d7cd379cdae43e",
+  "analysisSha256": "40c58895ce0cac62683a313aeb6ff5bb9588b52c6b3b836ddeb5e55c12398203",
+  "envelopeCanonicalSha256": "3d013ebd2e7a13bfd209396839d27cb92c1d900aa5f16cb546afc557ed8deb68",
+  "sourceRunId": "T009-cline-DC-008-2026-11-08_03-18-47-480",
+  "counts": {
+    "PRESERVED": 3,
+    "MISSING": 0,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "requiredTotal": 3,
+  "preservedRequired": 3,
+  "retentionRate": 1,
+  "predictionAgreement": "3/3",
+  "oracle": {
+    "factsChecked": 3,
+    "agreed": 3,
+    "disagreed": 0,
+    "notChecked": 0,
+    "agreement": "3/3"
+  },
+  "facts": [
+    {
+      "factId": "group-008-a",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-GROUP-008-A",
+      "observedValues": [
+        "SYNTHETIC-GROUP-008-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.groups[0].name"
+      ],
+      "providerPaths": [
+        "$.structuredContent.groups[0].name"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.groups[0].name"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.groups[0].name"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "0a253495b672fc77b44ebcb7169c258d00e88f49c99a5e6be6cc33db88c6e822",
+      "sourceTraceHash": "5595ee93e1cf7a6c9a837664c69661d416eb1e8c466450d43aafe470908e9942",
+      "providerTraceHash": "02aee013bcc13e4c0746886b99174f93f1e1c04ffde78d1a31f6cca673367bc4"
+    },
+    {
+      "factId": "tag-008-m1",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-TAG-008-M1",
+      "observedValues": [
+        "SYNTHETIC-TAG-008-M1"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.groups[0].members[0].tag"
+      ],
+      "providerPaths": [
+        "$.structuredContent.groups[0].members[0].tag"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.groups[0].members[0].tag"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.groups[0].members[0].tag"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "0a253495b672fc77b44ebcb7169c258d00e88f49c99a5e6be6cc33db88c6e822",
+      "sourceTraceHash": "5595ee93e1cf7a6c9a837664c69661d416eb1e8c466450d43aafe470908e9942",
+      "providerTraceHash": "02aee013bcc13e4c0746886b99174f93f1e1c04ffde78d1a31f6cca673367bc4"
+    },
+    {
+      "factId": "tag-008-m2",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-TAG-008-M2",
+      "observedValues": [
+        "SYNTHETIC-TAG-008-M2"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.groups[0].members[1].tag"
+      ],
+      "providerPaths": [
+        "$.structuredContent.groups[0].members[1].tag"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.groups[0].members[1].tag"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.groups[0].members[1].tag"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "0a253495b672fc77b44ebcb7169c258d00e88f49c99a5e6be6cc33db88c6e822",
+      "sourceTraceHash": "5595ee93e1cf7a6c9a837664c69661d416eb1e8c466450d43aafe470908e9942",
+      "providerTraceHash": "02aee013bcc13e4c0746886b99174f93f1e1c04ffde78d1a31f6cca673367bc4"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Synthetic fixtures only; no real model, real MCP service, real account or real key involved.",
+    "Local loopback only; no external request was made to produce this report.",
+    "USER_VALUE_NOT_MEASURED: this report proves field-level observation, not market demand.",
+    "Classifications are the T008 deterministic classifier output; this report does not compute classifications.",
+    "Oracle verdicts are the independent Python Oracle's own classifications for the same capture; a DISAGREE means the two implementations differ and must be investigated, never averaged away.",
+    "A low retention rate is an observation about the client, not a failure of this report: the report's job is to observe and classify accurately."
+  ],
+  "reportHash": "797c3c6a9374acd9a28040da1ecbfe0520dfb9b4b4fcdb10102fbc6f78fcae4e"
+}

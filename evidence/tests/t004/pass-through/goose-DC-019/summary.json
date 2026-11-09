@@ -1,0 +1,64 @@
+{
+  "client": "goose",
+  "fixtureId": "DC-019",
+  "runId": "T004-goose-DC-019-2026-11-08_03-35-07-872",
+  "captureDir": "evidence/tests/t004/pass-through/goose-DC-019",
+  "linkable": true,
+  "wallMs": 3198,
+  "mcpRequestId": "3",
+  "providerRequestIndex": 3,
+  "providerContainsToolResult": true,
+  "mcpResponseSha256": "563797ea23255a7b6ab160067a466deb86adfa469d3ada189d18938a04b8b042",
+  "providerBodySha256": "32cace4d8cadcb554bf905cb1a2582f2e8bc4d6362db95da675c08d2f658eac9",
+  "canonicalSha256": "b858020545777a594964f2bc380803a825f3bc6f9d7f6a5791e0e371d16fe280",
+  "captureErrors": 0,
+  "checks": [
+    {
+      "name": "linkable (mcp response seen + >=1 provider chat completion)",
+      "ok": true,
+      "detail": "mcpResp=true chatPosts=3"
+    },
+    {
+      "name": "envelope hashes recompute from saved raw files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "request id links mcp request/response/provider request",
+      "ok": true,
+      "detail": "mcpRequestId=3 providerRequestId=3"
+    },
+    {
+      "name": "provider request carries the tool result",
+      "ok": true,
+      "detail": "containsToolResult=true"
+    },
+    {
+      "name": "zero capture errors on the clean run",
+      "ok": true,
+      "detail": "0 error(s)"
+    },
+    {
+      "name": "no proxy diagnostics on client stdout",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no proxy diagnostics inside the mcp trace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonicalSha256 present and well-formed",
+      "ok": true,
+      "detail": "b858020545777a594964f2bc380803a825f3bc6f9d7f6a5791e0e371d16fe280"
+    }
+  ],
+  "clientOutcome": {
+    "mockPort": 46697,
+    "runMs": 1290,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false
+  }
+}

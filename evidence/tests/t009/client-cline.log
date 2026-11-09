@@ -1,0 +1,18 @@
+
+> p018-dualchannel@0.1.0 test:client:cline
+> npm run build && node scripts/t009/run-client.mjs --client cline
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+[t009:cline] client version frozen 3.0.74; fixtures: DC-001,DC-019,DC-027
+[t009:cline 1/3] DC-001 ...
+  [t009:cline] DC-001: MEETS-EXPECTATION linkable=true agreement=1/1 counts={"PRESERVED":1,"MISSING":0,"DUPLICATED":0,"REWRITTEN":0,"CONFLICTED":0,"EXPECTED_CLIENT_HANDLED":0,"CAPTURE_INCOMPLETE":0} chatPosts=3 exit=0 timeout=false 9958ms
+[t009:cline 2/3] DC-019 ...
+  [t009:cline] DC-019: MEETS-EXPECTATION linkable=true agreement=5/5 counts={"PRESERVED":5,"MISSING":0,"DUPLICATED":0,"REWRITTEN":0,"CONFLICTED":0,"EXPECTED_CLIENT_HANDLED":0,"CAPTURE_INCOMPLETE":0} chatPosts=3 exit=0 timeout=false 8834ms
+[t009:cline 3/3] DC-027 ...
+  [t009:cline] DC-027: MEETS-EXPECTATION linkable=true agreement=1/1 counts={"PRESERVED":1,"MISSING":0,"DUPLICATED":0,"REWRITTEN":0,"CONFLICTED":0,"EXPECTED_CLIENT_HANDLED":0,"CAPTURE_INCOMPLETE":0} chatPosts=3 exit=0 timeout=false 8962ms
+
+[t009:cline] 3/3 combinations meet fixture expectation
+[t009:cline] summary: evidence/tests/t009/client-cline-summary.json

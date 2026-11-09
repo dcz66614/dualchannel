@@ -1,0 +1,26 @@
+
+> p018-dualchannel@0.1.0 test:path-extractor
+> npm run build && node --test tests/analysis/path-extractor.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ plain paths: nested objects, arrays, indexes (2.823846ms)
+✔ null is found, never missing; missing keys and out-of-range indexes are missing (0.35347ms)
+✔ number vs numeric string are different values at extraction time (0.229114ms)
+✔ Unicode keys: dot form and bracket-quoted form both work (0.350807ms)
+✔ array order is significant: [0] and [1] are different facts (0.185208ms)
+✔ unresolved: malformed paths, unsupported constructs, traversal through scalars (0.369855ms)
+✔ extractAll: wildcard and recursive descent, minimal implementation (36.544006ms)
+✔ renderPath round-trips parse for plain and quoted paths (0.398487ms)
+✔ listLeaves: sorted keys, deterministic, null is a leaf (0.558337ms)
+✔ every fixture sourcePath parses and extracts from its own mcpResponse (14.674461ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 291.683283

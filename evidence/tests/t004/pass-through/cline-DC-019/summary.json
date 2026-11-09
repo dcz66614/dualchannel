@@ -1,0 +1,68 @@
+{
+  "client": "cline",
+  "fixtureId": "DC-019",
+  "runId": "T004-cline-DC-019-2026-11-08_03-35-07-872",
+  "captureDir": "evidence/tests/t004/pass-through/cline-DC-019",
+  "linkable": true,
+  "wallMs": 9102,
+  "mcpRequestId": "3",
+  "providerRequestIndex": 2,
+  "providerContainsToolResult": true,
+  "mcpResponseSha256": "563797ea23255a7b6ab160067a466deb86adfa469d3ada189d18938a04b8b042",
+  "providerBodySha256": "f07655fefa1592aecec34331aba5426a1c6220de868f5c318e9abea737645417",
+  "canonicalSha256": "f40731c1a8b3547a7d2eadf9d93c16d14d2e50736b2c3bdd4f79b463000e5795",
+  "captureErrors": 0,
+  "checks": [
+    {
+      "name": "linkable (mcp response seen + >=1 provider chat completion)",
+      "ok": true,
+      "detail": "mcpResp=true chatPosts=3"
+    },
+    {
+      "name": "envelope hashes recompute from saved raw files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "request id links mcp request/response/provider request",
+      "ok": true,
+      "detail": "mcpRequestId=3 providerRequestId=3"
+    },
+    {
+      "name": "provider request carries the tool result",
+      "ok": true,
+      "detail": "containsToolResult=true"
+    },
+    {
+      "name": "zero capture errors on the clean run",
+      "ok": true,
+      "detail": "0 error(s)"
+    },
+    {
+      "name": "no proxy diagnostics on client stdout",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no proxy diagnostics inside the mcp trace",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "canonicalSha256 present and well-formed",
+      "ok": true,
+      "detail": "f40731c1a8b3547a7d2eadf9d93c16d14d2e50736b2c3bdd4f79b463000e5795"
+    }
+  ],
+  "clientOutcome": {
+    "mockPort": 39301,
+    "runMs": 4005,
+    "authExit0": true,
+    "mcpAddExit0": true,
+    "runExitCode": null,
+    "runTimedOut": false,
+    "runKilledAfterResult": true,
+    "runResultSeen": true,
+    "runResultNotError": true
+  }
+}

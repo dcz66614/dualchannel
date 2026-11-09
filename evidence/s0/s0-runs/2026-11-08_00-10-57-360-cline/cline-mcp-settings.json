@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "dualchannel-mock": {
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": [
+          "/home/hatch/workspace/p018-dualchannel/dist/proxy/stdio-proxy.js",
+          "--capture-dir",
+          "/home/hatch/workspace/p018-dualchannel/evidence/s0/s0-runs/2026-11-08_00-10-57-360-cline/proxy",
+          "--run-id",
+          "2026-11-08_00-10-57-360"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{"ts":"2026-11-08T00:09:25.008Z","jsonrpc":"2.0","id":0,"method":"server/discover","params":{"_meta":{"io.modelcontextprotocol/protocolVersion":"2026-07-28","io.modelcontextprotocol/clientInfo":{"name":"goose-cli","version":"1.57.0"},"io.modelcontextprotocol/clientCapabilities":{"extensions":{},"roots":{},"elicitation":{}}}}}
+{"ts":"2026-11-08T00:09:25.010Z","jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{"extensions":{},"roots":{},"elicitation":{}},"clientInfo":{"name":"goose-cli","version":"1.57.0"}}}
+{"ts":"2026-11-08T00:09:25.011Z","jsonrpc":"2.0","method":"notifications/initialized"}
+{"ts":"2026-11-08T00:09:25.185Z","jsonrpc":"2.0","id":2,"method":"tools/list","params":{"_meta":{"agent-session-id":"20261108_1","progressToken":0}}}
+{"ts":"2026-11-08T00:09:25.263Z","jsonrpc":"2.0","id":3,"method":"tools/call","params":{"_meta":{"agent-session-id":"20261108_1","agent-working-dir":"/home/hatch/workspace/p018-dualchannel","agent-tool-call-request-id":"call_dc_t001","progressToken":1},"name":"get_fixture","arguments":{"fixture_id":"DC-T001"}}}

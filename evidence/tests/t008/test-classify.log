@@ -1,0 +1,43 @@
+
+> p018-dualchannel@0.1.0 test:classify
+> npm run build && node --test tests/analysis/classify.test.mjs tests/analysis/canonicalize.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ canonicalJson sorts keys recursively and is insensitive to key order (1.549153ms)
+✔ stripVolatile removes runId / timestamps / ports / PIDs, keeps evidence hashes (13.775223ms)
+✔ normalizeProviderBodyText applies N1–N6 and leaves fact content alone (1.694562ms)
+✔ normalizeProviderBody deep-copies, normalizes only string leaves, never mutates input (1.748433ms)
+✔ providerBodyCanonicalSha256 is stable when only a timestamp differs (2.112148ms)
+✔ canonicalAnalysis sorts facts by factId and canonicalHash is order-stable (0.808383ms)
+✔ canonicalSetHash is order-stable across captures (10.382103ms)
+✔ PRESERVED: structured fact at a declared JSON path (Cline form) (9.16688ms)
+✔ MISSING: JSON payload without structuredContent (Cline form) (2.390125ms)
+✔ MISSING: text form without the value (Goose form) (2.571347ms)
+✔ PRESERVED: text fact present in flattened text (Goose form) (0.489754ms)
+✔ REWRITTEN: declared JSON path holds a different value (incl. number-vs-string type change) (0.661352ms)
+✔ REWRITTEN: text slot filled with a different token; MISSING: slot left empty (1.035092ms)
+✔ DUPLICATED: value copied to an extra provider path; PRESERVED: declared mirror within the allowed count (1.383576ms)
+✔ CONFLICTED (source): DC-025 real captures — source conflict recorded separately, never merged (2.8534ms)
+✔ CONFLICTED (client): Provider carries two different values while the source agrees with itself (0.800581ms)
+✔ EXPECTED_CLIENT_HANDLED: no post-tool request + disposition says so (0.622163ms)
+✔ CAPTURE_INCOMPLETE: no post-tool request while MODEL_VISIBLE; null body; null source (0.747331ms)
+✔ CAPTURE_INCOMPLETE: required fact whose declared source path cannot be resolved (0.752248ms)
+✔ optional fact: consistent absence is PRESERVED, an invented value is REWRITTEN (4.073681ms)
+✔ protocol-error trap: DC-029/030/032 sourcePaths are raw-response-relative — all facts PRESERVED on both clients (2.458628ms)
+✔ declared-path audit: a rewrite inside a JSON-text mirror is CONFLICTED (MUT-CONFLICT-002) (11.165078ms)
+✔ every anomaly carries a field path and an original evidence location (28.757045ms)
+✔ determinism: classifying the same capture twice gives byte-identical canonical output (2.170796ms)
+✔ clean golden false positives: all 166 facts on the 64 real captures match the fixture prediction (0 false positives) (20.708742ms)
+✔ classifyFactForClient maps each MatchOutcome status to exactly one class (0.402614ms)
+✔ providerEvidenceLocation names pathless forms explicitly (0.111828ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 341.651935

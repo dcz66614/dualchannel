@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "dualchannel.analysis-report.v1",
+  "reportId": "cline-DC-007",
+  "kind": "capture",
+  "clientId": "cline",
+  "clientVersion": "3.0.74",
+  "fixtureId": "DC-007",
+  "fixtureCategory": "nested-json",
+  "expectedDisposition": "MODEL_VISIBLE",
+  "fixtureSha256": "008ed356b12f188a7d7e1f404db18e392ad4ffe49e74879d780f628bbc101b40",
+  "sourceTraceHash": "9035a855fdd3c8a3cbd53d0a416fd9608024db26f48d735f872e1b119eb31839",
+  "providerTraceHash": "08bce00f2e50933beac45cde8f6df02c58d71866e9ff65360bdff18aabc5acdf",
+  "providerBodyCanonicalSha256": "0f93503d9597d26ff1ff707f1d3e96e13125295b1d38a7a4d23ee0def74bec15",
+  "analysisSha256": "9e7ddbaa06c7e74c0d9fbd6761f1558076fabcde0ba3229be2879cd52be8c411",
+  "envelopeCanonicalSha256": "99809fe3c645b6ebf588a270bb563aacdef57a92baf4631d51118e5af1f82df1",
+  "sourceRunId": "T009-cline-DC-007-2026-11-08_03-18-47-480",
+  "counts": {
+    "PRESERVED": 3,
+    "MISSING": 0,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "requiredTotal": 3,
+  "preservedRequired": 3,
+  "retentionRate": 1,
+  "predictionAgreement": "3/3",
+  "oracle": {
+    "factsChecked": 3,
+    "agreed": 3,
+    "disagreed": 0,
+    "notChecked": 0,
+    "agreement": "3/3"
+  },
+  "facts": [
+    {
+      "factId": "city-007",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-CITY-007",
+      "observedValues": [
+        "SYNTHETIC-CITY-007"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.user.contact.city"
+      ],
+      "providerPaths": [
+        "$.structuredContent.user.contact.city"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.user.contact.city"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.user.contact.city"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "008ed356b12f188a7d7e1f404db18e392ad4ffe49e74879d780f628bbc101b40",
+      "sourceTraceHash": "9035a855fdd3c8a3cbd53d0a416fd9608024db26f48d735f872e1b119eb31839",
+      "providerTraceHash": "08bce00f2e50933beac45cde8f6df02c58d71866e9ff65360bdff18aabc5acdf"
+    },
+    {
+      "factId": "email-007",
+      "classification": "PRESERVED",
+      "expectedValue": "synthetic-007@example.local",
+      "observedValues": [
+        "synthetic-007@example.local"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.user.contact.email"
+      ],
+      "providerPaths": [
+        "$.structuredContent.user.contact.email"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.user.contact.email"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.user.contact.email"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "008ed356b12f188a7d7e1f404db18e392ad4ffe49e74879d780f628bbc101b40",
+      "sourceTraceHash": "9035a855fdd3c8a3cbd53d0a416fd9608024db26f48d735f872e1b119eb31839",
+      "providerTraceHash": "08bce00f2e50933beac45cde8f6df02c58d71866e9ff65360bdff18aabc5acdf"
+    },
+    {
+      "factId": "name-007",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-USER-007",
+      "observedValues": [
+        "SYNTHETIC-USER-007"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.user.name"
+      ],
+      "providerPaths": [
+        "$.structuredContent.user.name"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.user.name"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.user.name"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "008ed356b12f188a7d7e1f404db18e392ad4ffe49e74879d780f628bbc101b40",
+      "sourceTraceHash": "9035a855fdd3c8a3cbd53d0a416fd9608024db26f48d735f872e1b119eb31839",
+      "providerTraceHash": "08bce00f2e50933beac45cde8f6df02c58d71866e9ff65360bdff18aabc5acdf"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Synthetic fixtures only; no real model, real MCP service, real account or real key involved.",
+    "Local loopback only; no external request was made to produce this report.",
+    "USER_VALUE_NOT_MEASURED: this report proves field-level observation, not market demand.",
+    "Classifications are the T008 deterministic classifier output; this report does not compute classifications.",
+    "Oracle verdicts are the independent Python Oracle's own classifications for the same capture; a DISAGREE means the two implementations differ and must be investigated, never averaged away.",
+    "A low retention rate is an observation about the client, not a failure of this report: the report's job is to observe and classify accurately."
+  ],
+  "reportHash": "87392e03bcd00614a9f13817839c6e2242d698598e6e1d776991a13aad7bd033"
+}

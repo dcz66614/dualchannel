@@ -1,0 +1,33 @@
+
+> p018-dualchannel@0.1.0 test:mutations
+> npm run build && node scripts/t008/test-mutations.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.56s
+  [PASS] MUT-CONFLICT-001: CONFLICT_VALUE on cline-DC-005 fact marker-005: classifier=CONFLICTED (want CONFLICTED); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-CONFLICT-002: CONFLICT_VALUE on cline-DC-021 fact order-021: classifier=CONFLICTED (want CONFLICTED); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-DROP-001: DROP_FIELD on cline-DC-019 fact value-019-a: classifier=MISSING (want MISSING); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-DROP-002: DROP_FIELD on goose-DC-002 fact line-002-second: classifier=MISSING (want MISSING); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-DUP-001: DUPLICATE_FACT on cline-DC-019 fact id-019-a: classifier=DUPLICATED (want DUPLICATED); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-DUP-002: DUPLICATE_FACT on goose-DC-002 fact line-002-second: classifier=DUPLICATED (want DUPLICATED); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-REWRITE-001: REWRITE_VALUE on cline-DC-010 fact count-int-010: classifier=REWRITTEN (want REWRITTEN); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-REWRITE-002: REWRITE_VALUE on goose-DC-002 fact line-002-second: classifier=REWRITTEN (want REWRITTEN); parent control=PRESERVED (want PRESERVED)
+
+detection rate per mutation type (must be 100%):
+  CONFLICT_VALUE: 2/2 = 100%
+  DROP_FIELD: 2/2 = 100%
+  DUPLICATE_FACT: 2/2 = 100%
+  REWRITE_VALUE: 2/2 = 100%
+overall: 8/8 mutations detected
+report: /home/hatch/workspace/p018-dualchannel/evidence/tests/t008/mutations.json

@@ -1,0 +1,52 @@
+
+> p018-dualchannel@0.1.0 test:classify
+> npm run build && node --test tests/analysis/classify.test.mjs tests/analysis/canonicalize.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.56s
+✔ canonicalJson sorts keys recursively and is insensitive to key order (1.274693ms)
+✔ stripVolatile removes runId / timestamps / ports / PIDs, keeps evidence hashes (1.144167ms)
+✔ normalizeProviderBodyText applies N1–N6 and leaves fact content alone (0.865739ms)
+✔ normalizeProviderBody deep-copies, normalizes only string leaves, never mutates input (0.45332ms)
+✔ providerBodyCanonicalSha256 is stable when only a timestamp differs (1.057447ms)
+✔ canonicalAnalysis sorts facts by factId and canonicalHash is order-stable (0.5864ms)
+✔ canonicalSetHash is order-stable across captures (53.749503ms)
+✔ PRESERVED: structured fact at a declared JSON path (Cline form) (9.843181ms)
+✔ MISSING: JSON payload without structuredContent (Cline form) (2.358429ms)
+✔ MISSING: text form without the value (Goose form) (2.583597ms)
+✔ PRESERVED: text fact present in flattened text (Goose form) (0.550116ms)
+✔ REWRITTEN: declared JSON path holds a different value (incl. number-vs-string type change) (0.725118ms)
+✔ REWRITTEN: text slot filled with a different token; MISSING: slot left empty (1.025759ms)
+✔ DUPLICATED: value copied to an extra provider path; PRESERVED: declared mirror within the allowed count (1.414333ms)
+✔ CONFLICTED (source): DC-025 real captures — source conflict recorded separately, never merged (2.768074ms)
+✔ CONFLICTED (client): Provider carries two different values while the source agrees with itself (0.712769ms)
+✔ EXPECTED_CLIENT_HANDLED: no post-tool request + disposition says so (0.708072ms)
+✔ CAPTURE_INCOMPLETE: no post-tool request while MODEL_VISIBLE; null body; null source (0.983626ms)
+✔ CAPTURE_INCOMPLETE: required fact whose declared source path cannot be resolved (0.938759ms)
+✔ optional fact: consistent absence is PRESERVED, an invented value is REWRITTEN (5.140054ms)
+✔ protocol-error trap: DC-029/030/032 sourcePaths are raw-response-relative — all facts PRESERVED on both clients (6.767005ms)
+✔ declared-path audit: a rewrite inside a JSON-text mirror is CONFLICTED (MUT-CONFLICT-002) (16.349957ms)
+✔ every anomaly carries a field path and an original evidence location (23.697853ms)
+✔ determinism: classifying the same capture twice gives byte-identical canonical output (1.849155ms)
+✔ clean golden false positives: all 166 facts on the 64 real captures match the fixture prediction (0 false positives) (24.559096ms)
+✔ classifyFactForClient maps each MatchOutcome status to exactly one class (0.433441ms)
+✔ providerEvidenceLocation names pathless forms explicitly (0.117046ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 331.612573

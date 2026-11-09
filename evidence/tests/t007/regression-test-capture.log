@@ -1,0 +1,49 @@
+
+> p018-dualchannel@0.1.0 test:capture
+> npm run build && node --test tests/capture/*.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ envelope records raw hashes that recompute from the exact bytes (6.667712ms)
+✔ request id correlates MCP request/response with the Provider request (1.471107ms)
+✔ canonical hash excludes runId, ports, timings and absolute paths (1.25343ms)
+✔ canonical hash is deterministic across key order and repeated builds (0.847061ms)
+✔ redaction summary never contains a secret value (1.032089ms)
+✔ capture errors are carried in the envelope and affect the canonical hash (1.129935ms)
+✔ hash check detects a tampered provider body file (1.050185ms)
+✔ missing MCP response / provider still builds a well-formed envelope (62.978016ms)
+✔ raw bytes hashed as bytes: invalid UTF-8 provider body keeps its hash (1.432268ms)
+✔ stable key: same five fields give the same key, any field change changes it (56.671597ms)
+✔ missing request id is explicitly flagged, never silently linked (0.605268ms)
+✔ missing tool name / fixture / run / client each get their own status (0.249925ms)
+✔ duplicate request id: registry flags every sharing entry, none stays linked (0.439128ms)
+✔ missing request ids group together but stay unlinked (no guessed pairing) (0.246439ms)
+✔ matchSides: matched only when both ids present and equal (0.260751ms)
+✔ S0 capture set: all 64 combinations correlate with stable, distinct, linked keys (165.332928ms)
+✔ canary sweep: Bearer api-key and token canaries leave 0 residuals (3.958598ms)
+✔ redaction is irreversible replacement, not deletion: names stay, values are <REDACTED> (0.565709ms)
+✔ fixed dummy key is redacted wherever it appears in text and bodies (0.332549ms)
+✔ redactHeaders: array values keep their length, each element redacted (0.237266ms)
+✔ redactText: Bearer/Basic schemes, assignments, paths and env values are scrubbed (0.289825ms)
+✔ redactText: envValuesToScrub only keeps values of length >= 8 (0.187361ms)
+✔ redactValue: deep objects, arrays and non-string scalars (0.649865ms)
+✔ isSensitiveName covers Authorization / api-key / token families, not ordinary names (0.203285ms)
+✔ summarizeRedaction never contains a secret value (0.424927ms)
+✔ non-JSON provider body is scrubbed as text; hashes and model text survive (2.305719ms)
+✔ store writes runs, lists them, and counts files (5.51379ms)
+✔ clearRun deletes only that run; deletion log has relative names only, 0 remaining (2.962193ms)
+✔ clearAll removes the whole store: root gone, scan finds 0 files (1.295043ms)
+✔ path traversal is rejected for run ids and file names (0.93989ms)
+✔ storage path never enters the canonical hash: same envelope, two stores, same hash (1.708433ms)
+✔ store refuses an envelope whose content contains the absolute store path (0.425007ms)
+✔ explicit root is honoured and removed by clearAll; dispose is an alias (0.622584ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 506.794518

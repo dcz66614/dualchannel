@@ -1,0 +1,6 @@
+
+> p018-dualchannel@0.1.0 fixtures:validate
+> node scripts/s0/validate-fixtures.mjs
+
+fixtures:validate: 32/32 fixtures pass all checks
+=== fixtures:validate PASS ===

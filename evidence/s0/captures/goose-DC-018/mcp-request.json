@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"_meta":{"agent-session-id":"20261108_1","agent-working-dir":"/home/hatch/workspace/p018-dualchannel","agent-tool-call-request-id":"call_dc_dc_018","progressToken":1},"name":"get_fixture","arguments":{"fixture_id":"DC-018"}}}

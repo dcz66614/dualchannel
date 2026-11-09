@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-021",
+  "clientId": "goose",
+  "fixtureSha256": "9c2195de15ceb37a53cf43412537bbb5e20da1fe8929c9da57ac91ba7169632e",
+  "mcpResponseSha256": "c9e88bc6f15ff83ee9493e6456dd753a61a9456f1d14a87861ef418100e32dbf",
+  "providerBodySha256": "f9020a860a0f4c9325bf69aa4268cc22f4467a9730ec54ec2e950b655d44dd66",
+  "providerBodyCanonicalSha256": "b2eec01f59b8b898fccdcffbfec4ff853354ff8d1cf63b93ce247affbf076400",
+  "facts": [
+    {
+      "factId": "order-021",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-021-ORDER",
+      "observedValues": [
+        "DCF-021-ORDER"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "total-021",
+      "classification": "PRESERVED",
+      "expectedValue": 55.25,
+      "observedValues": [
+        55.25
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

@@ -1,0 +1,32 @@
+
+> p018-dualchannel@0.1.0 test:correlation
+> npm run build && node --test tests/capture/correlation.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.70s
+✔ stable key: same five fields give the same key, any field change changes it (2.060842ms)
+✔ missing request id is explicitly flagged, never silently linked (0.392279ms)
+✔ missing tool name / fixture / run / client each get their own status (0.248853ms)
+✔ duplicate request id: registry flags every sharing entry, none stays linked (0.472259ms)
+✔ missing request ids group together but stay unlinked (no guessed pairing) (0.243395ms)
+✔ matchSides: matched only when both ids present and equal (0.237687ms)
+✔ S0 capture set: all 64 combinations correlate with stable, distinct, linked keys (20.085523ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 148.524071

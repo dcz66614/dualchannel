@@ -1,0 +1,11 @@
+
+    __( O)>  ● new session · openai dualchannel-deterministic-v1
+   \____)    20261108_1 · /home/hatch/workspace/p018-dualchannel
+     L L     goose is ready
+
+  ────────────────────────────────────────
+  ▸ get_fixture dualchannel-mock
+    fixture_id: DC-029
+
+    -32602: MCP error -32602: Invalid params: fixture_id DC-029 is not accepted by this synthetic tool (simulated).({"fixture_id":"DC-029"})
+Tool result received for DC-029. DUALCHANNEL-DONE.

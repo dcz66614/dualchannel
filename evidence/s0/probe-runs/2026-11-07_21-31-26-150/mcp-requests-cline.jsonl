@@ -1,0 +1,4 @@
+{"ts":"2026-11-07T21:31:32.027Z","jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2024-11-05","capabilities":{},"clientInfo":{"name":"@cline/core","version":"0.0.0"}}}
+{"ts":"2026-11-07T21:31:32.030Z","jsonrpc":"2.0","method":"notifications/initialized"}
+{"ts":"2026-11-07T21:31:32.030Z","jsonrpc":"2.0","id":2,"method":"tools/list"}
+{"ts":"2026-11-07T21:31:32.431Z","jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"get_fixture","arguments":{"fixture_id":"DC-T001"}}}

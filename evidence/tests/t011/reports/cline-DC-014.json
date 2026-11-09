@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "dualchannel.analysis-report.v1",
+  "reportId": "cline-DC-014",
+  "kind": "capture",
+  "clientId": "cline",
+  "clientVersion": "3.0.74",
+  "fixtureId": "DC-014",
+  "fixtureCategory": "image",
+  "expectedDisposition": "MODEL_VISIBLE",
+  "fixtureSha256": "7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804",
+  "sourceTraceHash": "645129cf63815f2c44585fac12a7dabaad18dfd78224b7433642699b7ddfb488",
+  "providerTraceHash": "8b2ab17d9de4efacfcfdf4d46cde5a3b78599fea124fe08ae0f5eea321e143c8",
+  "providerBodyCanonicalSha256": "8f94e46de41a87a069e73ea41ec210f2b7b98d27c47fc709e852d55847e05a2f",
+  "analysisSha256": "2395d2b1e0c9c2d691b0928e06621d8ec06cd4038641c5bffeb354e4aaca5aa8",
+  "envelopeCanonicalSha256": "5313835ca3faac82b4e80452d3f9008942a09f65875a5a2716c7bdca1acd1537",
+  "sourceRunId": "T009-cline-DC-014-2026-11-08_03-18-47-480",
+  "counts": {
+    "PRESERVED": 4,
+    "MISSING": 0,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "requiredTotal": 4,
+  "preservedRequired": 4,
+  "retentionRate": 1,
+  "predictionAgreement": "4/4",
+  "oracle": {
+    "factsChecked": 4,
+    "agreed": 4,
+    "disagreed": 0,
+    "notChecked": 0,
+    "agreement": "4/4"
+  },
+  "facts": [
+    {
+      "factId": "image-014-a",
+      "classification": "PRESERVED",
+      "expectedValue": "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5",
+      "observedValues": [
+        "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].data"
+      ],
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].data"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (image block)"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804",
+      "sourceTraceHash": "645129cf63815f2c44585fac12a7dabaad18dfd78224b7433642699b7ddfb488",
+      "providerTraceHash": "8b2ab17d9de4efacfcfdf4d46cde5a3b78599fea124fe08ae0f5eea321e143c8"
+    },
+    {
+      "factId": "image-014-b",
+      "classification": "PRESERVED",
+      "expectedValue": "6a34118ba2e0bf5da5ab14cb63b121e2e8b2987a876668a9b2f9c30e1357470b",
+      "observedValues": [
+        "6a34118ba2e0bf5da5ab14cb63b121e2e8b2987a876668a9b2f9c30e1357470b"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[1].data"
+      ],
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[1].data"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (image block)"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804",
+      "sourceTraceHash": "645129cf63815f2c44585fac12a7dabaad18dfd78224b7433642699b7ddfb488",
+      "providerTraceHash": "8b2ab17d9de4efacfcfdf4d46cde5a3b78599fea124fe08ae0f5eea321e143c8"
+    },
+    {
+      "factId": "image-id-014-a",
+      "classification": "PRESERVED",
+      "expectedValue": "IMG-DC-014-A",
+      "observedValues": [
+        "IMG-DC-014-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.image_ids[0]"
+      ],
+      "providerPaths": [
+        "$.structuredContent.image_ids[0]"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.image_ids[0]"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.image_ids[0]"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804",
+      "sourceTraceHash": "645129cf63815f2c44585fac12a7dabaad18dfd78224b7433642699b7ddfb488",
+      "providerTraceHash": "8b2ab17d9de4efacfcfdf4d46cde5a3b78599fea124fe08ae0f5eea321e143c8"
+    },
+    {
+      "factId": "image-id-014-b",
+      "classification": "PRESERVED",
+      "expectedValue": "IMG-DC-014-B",
+      "observedValues": [
+        "IMG-DC-014-B"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.image_ids[1]"
+      ],
+      "providerPaths": [
+        "$.structuredContent.image_ids[1]"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.image_ids[1]"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.image_ids[1]"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804",
+      "sourceTraceHash": "645129cf63815f2c44585fac12a7dabaad18dfd78224b7433642699b7ddfb488",
+      "providerTraceHash": "8b2ab17d9de4efacfcfdf4d46cde5a3b78599fea124fe08ae0f5eea321e143c8"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Synthetic fixtures only; no real model, real MCP service, real account or real key involved.",
+    "Local loopback only; no external request was made to produce this report.",
+    "USER_VALUE_NOT_MEASURED: this report proves field-level observation, not market demand.",
+    "Classifications are the T008 deterministic classifier output; this report does not compute classifications.",
+    "Oracle verdicts are the independent Python Oracle's own classifications for the same capture; a DISAGREE means the two implementations differ and must be investigated, never averaged away.",
+    "A low retention rate is an observation about the client, not a failure of this report: the report's job is to observe and classify accurately."
+  ],
+  "reportHash": "114aaa8e8ae882c6192748685c9a51a37c7157d031896e0609658d69cbe65af9"
+}

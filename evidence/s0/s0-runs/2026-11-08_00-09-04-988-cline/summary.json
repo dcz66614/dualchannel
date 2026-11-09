@@ -1,0 +1,26 @@
+{
+  "client": "cline",
+  "runId": "2026-11-08_00-09-04-988",
+  "runDir": "/home/hatch/workspace/p018-dualchannel/evidence/s0/s0-runs/2026-11-08_00-09-04-988-cline",
+  "pass": true,
+  "checks": {
+    "authExit0": true,
+    "mcpAddExit0": true,
+    "mockReceivedChatCompletions": 3,
+    "mockReceivedToolResultPost": 2,
+    "mockRequestsTotal": 3,
+    "mockModelsGets": 0,
+    "mockNonLoopbackRequests": 0,
+    "mcpReceivedToolsCall": 1,
+    "mcpInitialize": 1,
+    "mcpToolsList": 1,
+    "mcpResponses": 3,
+    "mcpTraceTotal": 7,
+    "stdoutContainsCanary": true,
+    "runResultNotError": true,
+    "runTimedOut": false,
+    "runKilledAfterResult": false,
+    "runExitCode": 0,
+    "runMs": 3741
+  }
+}

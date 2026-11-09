@@ -1,0 +1,22 @@
+{
+  "client": "goose",
+  "runId": "2026-11-08_00-00-07-001",
+  "runDir": "/home/hatch/workspace/p018-dualchannel/evidence/s0/s0-runs/2026-11-08_00-00-07-001-goose",
+  "pass": true,
+  "checks": {
+    "mockReceivedChatCompletions": 3,
+    "mockReceivedToolResultPost": 1,
+    "mockRequestsTotal": 4,
+    "mockModelsGets": 1,
+    "mockNonLoopbackRequests": 0,
+    "mcpReceivedToolsCall": 1,
+    "mcpInitialize": 1,
+    "mcpToolsList": 1,
+    "mcpResponses": 4,
+    "mcpTraceTotal": 9,
+    "outputContainsCanary": true,
+    "runTimedOut": false,
+    "runExitCode": 0,
+    "runMs": 1553
+  }
+}

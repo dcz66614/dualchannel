@@ -1,0 +1,467 @@
+=== build ===
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+EXIT_build=0
+=== test:proxy ===
+
+> p018-dualchannel@0.1.0 test:proxy
+> npm run build && node --test tests/proxy/*.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ splits frames across arbitrary chunk boundaries, raw bytes preserved (2.890075ms)
+✔ CRLF: content strips CRLF, raw keeps it, hash is over raw (0.491527ms)
+✔ partial frame at end of stream is emitted on flush, flagged, raw kept (0.776465ms)
+✔ oversize frame is emitted with flag, no bytes dropped (0.477336ms)
+✔ oversize frame without a newline is emitted immediately, incomplete (1.39985ms)
+✔ invalid UTF-8: text null, raw bytes preserved, parse error recorded (0.554762ms)
+✔ empty input yields no frames; empty line is a complete empty frame (0.438948ms)
+✔ parseJsonRpc extracts request correlation fields (0.377937ms)
+✔ parseJsonRpc classifies notification, response, error-response (0.55337ms)
+✔ parseJsonRpc records unknown frames and invalid JSON-RPC as capture errors (0.832459ms)
+✔ constructor rejects non-positive maxFrameBytes (0.949284ms)
+✔ pass-through golden (echo server): stdout bytes identical to input, hash equal (1277.820741ms)
+✔ unknown frames / invalid JSON-RPC are recorded as capture errors, not dropped (1275.256475ms)
+✔ pass-through golden (real fixture server): proxy output byte-identical to direct server output (2492.859781ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5244.969364
+EXIT_proxy=0
+=== test:capture ===
+
+> p018-dualchannel@0.1.0 test:capture
+> npm run build && node --test tests/capture/*.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ envelope records raw hashes that recompute from the exact bytes (4.442224ms)
+✔ request id correlates MCP request/response with the Provider request (0.496435ms)
+✔ canonical hash excludes runId, ports, timings and absolute paths (0.798478ms)
+✔ canonical hash is deterministic across key order and repeated builds (0.446559ms)
+✔ redaction summary never contains a secret value (0.576574ms)
+✔ capture errors are carried in the envelope and affect the canonical hash (1.048483ms)
+✔ hash check detects a tampered provider body file (2.8403ms)
+✔ missing MCP response / provider still builds a well-formed envelope (0.335163ms)
+✔ raw bytes hashed as bytes: invalid UTF-8 provider body keeps its hash (2.200871ms)
+✔ stable key: same five fields give the same key, any field change changes it (2.414091ms)
+✔ missing request id is explicitly flagged, never silently linked (0.508172ms)
+✔ missing tool name / fixture / run / client each get their own status (0.253971ms)
+✔ duplicate request id: registry flags every sharing entry, none stays linked (0.471808ms)
+✔ missing request ids group together but stay unlinked (no guessed pairing) (0.358558ms)
+✔ matchSides: matched only when both ids present and equal (0.29961ms)
+✔ S0 capture set: all 64 combinations correlate with stable, distinct, linked keys (67.222604ms)
+✔ canary sweep: Bearer api-key and token canaries leave 0 residuals (4.156444ms)
+✔ redaction is irreversible replacement, not deletion: names stay, values are <REDACTED> (0.614582ms)
+✔ fixed dummy key is redacted wherever it appears in text and bodies (0.512689ms)
+✔ redactHeaders: array values keep their length, each element redacted (0.277115ms)
+✔ redactText: Bearer/Basic schemes, assignments, paths and env values are scrubbed (0.412809ms)
+✔ redactText: envValuesToScrub only keeps values of length >= 8 (0.275884ms)
+✔ redactValue: deep objects, arrays and non-string scalars (0.266039ms)
+✔ isSensitiveName covers Authorization / api-key / token families, not ordinary names (0.169163ms)
+✔ summarizeRedaction never contains a secret value (0.838948ms)
+✔ non-JSON provider body is scrubbed as text; hashes and model text survive (0.844497ms)
+✔ store writes runs, lists them, and counts files (11.195493ms)
+✔ clearRun deletes only that run; deletion log has relative names only, 0 remaining (4.847551ms)
+✔ clearAll removes the whole store: root gone, scan finds 0 files (1.345799ms)
+✔ path traversal is rejected for run ids and file names (2.133631ms)
+✔ storage path never enters the canonical hash: same envelope, two stores, same hash (1.889655ms)
+✔ store refuses an envelope whose content contains the absolute store path (0.433761ms)
+✔ explicit root is honoured and removed by clearAll; dispose is an alias (0.62675ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 476.40263
+EXIT_capture=0
+=== test:correlation ===
+
+> p018-dualchannel@0.1.0 test:correlation
+> npm run build && node --test tests/capture/correlation.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ stable key: same five fields give the same key, any field change changes it (2.211387ms)
+✔ missing request id is explicitly flagged, never silently linked (0.638728ms)
+✔ missing tool name / fixture / run / client each get their own status (0.285809ms)
+✔ duplicate request id: registry flags every sharing entry, none stays linked (0.500751ms)
+✔ missing request ids group together but stay unlinked (no guessed pairing) (0.239809ms)
+✔ matchSides: matched only when both ids present and equal (0.235503ms)
+✔ S0 capture set: all 64 combinations correlate with stable, distinct, linked keys (5.312769ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 135.811537
+EXIT_correlation=0
+=== test:redaction ===
+
+> p018-dualchannel@0.1.0 test:redaction
+> npm run build && node --test tests/capture/redaction.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ canary sweep: Bearer api-key and token canaries leave 0 residuals (3.604507ms)
+✔ redaction is irreversible replacement, not deletion: names stay, values are <REDACTED> (0.612979ms)
+✔ fixed dummy key is redacted wherever it appears in text and bodies (0.417546ms)
+✔ redactHeaders: array values keep their length, each element redacted (0.337436ms)
+✔ redactText: Bearer/Basic schemes, assignments, paths and env values are scrubbed (0.316355ms)
+✔ redactText: envValuesToScrub only keeps values of length >= 8 (0.20005ms)
+✔ redactValue: deep objects, arrays and non-string scalars (0.265658ms)
+✔ isSensitiveName covers Authorization / api-key / token families, not ordinary names (0.175743ms)
+✔ summarizeRedaction never contains a secret value (0.374823ms)
+✔ non-JSON provider body is scrubbed as text; hashes and model text survive (0.590856ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 147.144285
+EXIT_redaction=0
+=== test:retention ===
+
+> p018-dualchannel@0.1.0 test:retention
+> npm run build && node --test tests/capture/retention.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ store writes runs, lists them, and counts files (6.243856ms)
+✔ clearRun deletes only that run; deletion log has relative names only, 0 remaining (2.577005ms)
+✔ clearAll removes the whole store: root gone, scan finds 0 files (1.618207ms)
+✔ path traversal is rejected for run ids and file names (1.021753ms)
+✔ storage path never enters the canonical hash: same envelope, two stores, same hash (2.219439ms)
+✔ store refuses an envelope whose content contains the absolute store path (0.658899ms)
+✔ explicit root is honoured and removed by clearAll; dispose is an alias (0.943064ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 145.905598
+EXIT_retention=0
+=== test:path-extractor ===
+
+> p018-dualchannel@0.1.0 test:path-extractor
+> npm run build && node --test tests/analysis/path-extractor.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ plain paths: nested objects, arrays, indexes (2.957467ms)
+✔ null is found, never missing; missing keys and out-of-range indexes are missing (0.348703ms)
+✔ number vs numeric string are different values at extraction time (0.284867ms)
+✔ Unicode keys: dot form and bracket-quoted form both work (0.425989ms)
+✔ array order is significant: [0] and [1] are different facts (0.180721ms)
+✔ unresolved: malformed paths, unsupported constructs, traversal through scalars (0.463004ms)
+✔ extractAll: wildcard and recursive descent, minimal implementation (1.522764ms)
+✔ renderPath round-trips parse for plain and quoted paths (0.439469ms)
+✔ listLeaves: sorted keys, deterministic, null is a leaf (0.584066ms)
+✔ every fixture sourcePath parses and extracts from its own mcpResponse (4.40664ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 138.482973
+EXIT_path=0
+=== test:projection ===
+
+> p018-dualchannel@0.1.0 test:projection
+> npm run build && node --test tests/analysis/projection.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ projection contracts are frozen and independent (1.404677ms)
+✔ all 64 S0 captures project to exactly one tool message with the contracted form (100.174672ms)
+✔ Cline DC-019: all five structured facts extract as matched JSON (5.265258ms)
+✔ Goose DC-019: structured facts are honestly absent, not reconstructed (2.422524ms)
+✔ Cline DC-013: image fact matches by data SHA-256; Goose DC-013: image honestly absent (2.74002ms)
+✔ DC-025: source conflict is flagged on both clients before any provider check (2.044136ms)
+✔ DC-029/030/032: protocol-error facts extract from both clients' error renderings (2.062764ms)
+✔ DC-021/DC-026: declared mirrors are matched at the contract multiplicity on both clients (2.176004ms)
+✔ DC-023: explicit null is matched on Cline and absent on Goose; optional absence is consistent (1.517436ms)
+✔ every fact of every capture extracts to a defined outcome (no crash, no undefined status) (22.016385ms)
+✔ projection of a body without tool messages reports the problem instead of guessing (0.41344ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 279.922502
+EXIT_proj=0
+=== test:representations ===
+
+> p018-dualchannel@0.1.0 test:representations
+> npm run build && node --test tests/analysis/representations.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ strictEqual: number vs numeric string, bool vs number, null, order (1.519199ms)
+✔ json: direct structured comparison at the declared path (1.902644ms)
+✔ json: declared path carries a different value -> different-value (1.409444ms)
+✔ json: number 42 in the payload does not match expected string '42' and vice versa (0.882694ms)
+✔ json-text: a content JSON string carries nested values; a bare scalar string does not (0.811737ms)
+✔ text: substring for strings, standalone tokens for numbers (0.917376ms)
+✔ mirror multiplicity: allowed mirrors are matched, excess is exceeds-allowed (0.483585ms)
+✔ same-valued sibling field is not a second copy (width:1 vs height:1) (0.486199ms)
+✔ image-data: base64 bytes compared by SHA-256, MIME mismatch is different-value (0.805959ms)
+✔ image-placeholder: MIME retained in text counts only when allowed; Goose placeholder has no MIME (0.509024ms)
+✔ null vs missing: explicit null matches, dropped null is absent (0.465178ms)
+✔ optional fact absent in the source: consistent absence vs invented value (0.338167ms)
+✔ source conflict: two source paths, two different carried values (0.408803ms)
+✔ text slot test: filled slot is different-value, empty slot is absent (0.509845ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 142.27442
+EXIT_repr=0
+=== test:classify ===
+
+> p018-dualchannel@0.1.0 test:classify
+> npm run build && node --test tests/analysis/classify.test.mjs tests/analysis/canonicalize.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ canonicalJson sorts keys recursively and is insensitive to key order (1.419549ms)
+✔ stripVolatile removes runId / timestamps / ports / PIDs, keeps evidence hashes (1.201783ms)
+✔ normalizeProviderBodyText applies N1–N6 and leaves fact content alone (0.870836ms)
+✔ normalizeProviderBody deep-copies, normalizes only string leaves, never mutates input (0.725678ms)
+✔ providerBodyCanonicalSha256 is stable when only a timestamp differs (1.139729ms)
+✔ canonicalAnalysis sorts facts by factId and canonicalHash is order-stable (0.595463ms)
+✔ canonicalSetHash is order-stable across captures (10.844587ms)
+✔ PRESERVED: structured fact at a declared JSON path (Cline form) (6.514852ms)
+✔ MISSING: JSON payload without structuredContent (Cline form) (2.008503ms)
+✔ MISSING: text form without the value (Goose form) (1.058688ms)
+✔ PRESERVED: text fact present in flattened text (Goose form) (0.402354ms)
+✔ REWRITTEN: declared JSON path holds a different value (incl. number-vs-string type change) (0.491027ms)
+✔ REWRITTEN: text slot filled with a different token; MISSING: slot left empty (0.855794ms)
+✔ DUPLICATED: value copied to an extra provider path; PRESERVED: declared mirror within the allowed count (3.67339ms)
+✔ CONFLICTED (source): DC-025 real captures — source conflict recorded separately, never merged (6.81338ms)
+✔ CONFLICTED (client): Provider carries two different values while the source agrees with itself (0.7465ms)
+✔ EXPECTED_CLIENT_HANDLED: no post-tool request + disposition says so (0.448563ms)
+✔ CAPTURE_INCOMPLETE: no post-tool request while MODEL_VISIBLE; null body; null source (0.722233ms)
+✔ CAPTURE_INCOMPLETE: required fact whose declared source path cannot be resolved (0.659349ms)
+✔ optional fact: consistent absence is PRESERVED, an invented value is REWRITTEN (6.297556ms)
+✔ protocol-error trap: DC-029/030/032 sourcePaths are raw-response-relative — all facts PRESERVED on both clients (2.332739ms)
+✔ declared-path audit: a rewrite inside a JSON-text mirror is CONFLICTED (MUT-CONFLICT-002) (6.492849ms)
+✔ every anomaly carries a field path and an original evidence location (56.466609ms)
+✔ determinism: classifying the same capture twice gives byte-identical canonical output (2.047762ms)
+✔ clean golden false positives: all 166 facts on the 64 real captures match the fixture prediction (0 false positives) (23.71322ms)
+✔ classifyFactForClient maps each MatchOutcome status to exactly one class (0.378288ms)
+✔ providerEvidenceLocation names pathless forms explicitly (0.119519ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 304.885076
+EXIT_classify=0
+=== test:mutations ===
+
+> p018-dualchannel@0.1.0 test:mutations
+> npm run build && node scripts/t008/test-mutations.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+  [PASS] MUT-CONFLICT-001: CONFLICT_VALUE on cline-DC-005 fact marker-005: classifier=CONFLICTED (want CONFLICTED); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-CONFLICT-002: CONFLICT_VALUE on cline-DC-021 fact order-021: classifier=CONFLICTED (want CONFLICTED); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-DROP-001: DROP_FIELD on cline-DC-019 fact value-019-a: classifier=MISSING (want MISSING); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-DROP-002: DROP_FIELD on goose-DC-002 fact line-002-second: classifier=MISSING (want MISSING); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-DUP-001: DUPLICATE_FACT on cline-DC-019 fact id-019-a: classifier=DUPLICATED (want DUPLICATED); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-DUP-002: DUPLICATE_FACT on goose-DC-002 fact line-002-second: classifier=DUPLICATED (want DUPLICATED); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-REWRITE-001: REWRITE_VALUE on cline-DC-010 fact count-int-010: classifier=REWRITTEN (want REWRITTEN); parent control=PRESERVED (want PRESERVED)
+  [PASS] MUT-REWRITE-002: REWRITE_VALUE on goose-DC-002 fact line-002-second: classifier=REWRITTEN (want REWRITTEN); parent control=PRESERVED (want PRESERVED)
+
+detection rate per mutation type (must be 100%):
+  CONFLICT_VALUE: 2/2 = 100%
+  DROP_FIELD: 2/2 = 100%
+  DUPLICATE_FACT: 2/2 = 100%
+  REWRITE_VALUE: 2/2 = 100%
+overall: 8/8 mutations detected
+report: /home/hatch/workspace/p018-dualchannel/evidence/tests/t008/mutations.json
+EXIT_mutations=0
+=== fixtures:validate ===
+
+> p018-dualchannel@0.1.0 fixtures:validate
+> node scripts/t006/validate.mjs
+
+fixtures:validate: 32/32 fixtures pass all checks
+=== fixtures:validate PASS ===
+fixtures:validate: s0 32/32, ajv-schema 32/32, manifest 32/32, hashes 32/32, mutations 8/8
+=== fixtures:validate PASS ===
+EXIT_fv=0
+=== fixtures:coverage ===
+
+> p018-dualchannel@0.1.0 fixtures:coverage
+> node scripts/t006/coverage.mjs
+
+fixtures:coverage
+  fixtures: 32/32
+  categories: text 6/6, nested-json 6/6, image 6/6, structured 8/8, error 6/6
+  facts: 83 total, 81 required, 2 optional
+  expectedDisposition: MODEL_VISIBLE 32, EXPECTED_CLIENT_HANDLED 0 (no frozen fixture expects internal handling — S0 honest caveat, see evidence/tests/t006/T006_REPORT.md)
+  per-fact expected classification (cline, 83 facts): PRESERVED 82, MISSING 0, DUPLICATED 0, REWRITTEN 0, CONFLICTED 1, EXPECTED_CLIENT_HANDLED 0, CAPTURE_INCOMPLETE 0
+  fixture-level summary (cline): PRESERVED 31, MIXED 1
+  per-fact expected classification (goose, 83 facts): PRESERVED 26, MISSING 56, DUPLICATED 0, REWRITTEN 0, CONFLICTED 1, EXPECTED_CLIENT_HANDLED 0, CAPTURE_INCOMPLETE 0
+  fixture-level summary (goose): PRESERVED 10, MIXED 7, MISSING 15
+  mutation suite (not counted in the 32): 4 operations x 2 = 8 (see fixtures/mutations/index.json)
+=== fixtures:coverage PASS ===
+EXIT_fc=0
+=== fixtures:hash ===
+
+> p018-dualchannel@0.1.0 fixtures:hash
+> node scripts/t006/hash.mjs
+
+  DC-001  292c25664db2664add3931936913b403cbd4023471f84056aafefdfe5b5365a5
+  DC-002  84955501c4bc765802984a79c141f0b857ff17f5bc14b7ec44a19894abd55829
+  DC-003  15fc494d223525a7d3426ced31c365cd1cebf335d4d7545acae5b639430b0ba6
+  DC-004  3efcf679fb4f2bc4a501808fd84d7ca28671c86432d272e743a31c08d508905f
+  DC-005  0b7507ae1b2ce2ff7d2be19983158f954325c80d1c764e88115b393c9c06dfbd
+  DC-006  dc985c4441cc055a5406679e2015e174bccb4ed58f8744195685c5ca5f78be17
+  DC-007  008ed356b12f188a7d7e1f404db18e392ad4ffe49e74879d780f628bbc101b40
+  DC-008  0a253495b672fc77b44ebcb7169c258d00e88f49c99a5e6be6cc33db88c6e822
+  DC-009  ec6b47660c6999fa48dffca87dead5d5e8caefd22715a8f0c4303dd0c53c393c
+  DC-010  4b3b07df03f0e99cedfa908123534b0c43a20523e7bdeff27227a68dc8d9d8e4
+  DC-011  4db7f8ad55f9f5d6417c562add695ef7dd5340c231b09936e05e0a5e471e84d3
+  DC-012  2eef621a6d5e15f71023dddb7413ca8da860e7f9bbcc98b9bce3e2cec3d36c2d
+  DC-013  022bc061c1082c3b471d7ae3f52206583f8c31b564975069acf07c0f6b6b1d9c
+  DC-014  7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804
+  DC-015  0c4b8737322501981e2c5f6494abc1b3155e492d61e8bdc783c7880d9fed72b3
+  DC-016  d95ae0d8ff0e516d926478a11084a962cb21cb93cbc48238fdc78388eb77100c
+  DC-017  c781a998b27cb74d801ce402b86568c29546d654c4519431ce1eaf2b5dec5974
+  DC-018  243371bfe19c3233ceb2404bc806dbe05c849fcc33b7c9c002798ebacb979442
+  DC-019  6f01ec40b09fd29effaa3f564470d6909baa27a0d64792a9cee614dab9cece7f
+  DC-020  a2678363f5ff2c72f194762e33a32f267619524a221b13f2436dea22a1fe3ac8
+  DC-021  9c2195de15ceb37a53cf43412537bbb5e20da1fe8929c9da57ac91ba7169632e
+  DC-022  7e042be4f6792551e06f174af521654d313f030acd8e1c43dcb045487ed22e73
+  DC-023  ae94dc960ead76e4acac329474ac4a76c421807d1d1dffcb9b83956ec2751b4e
+  DC-024  d2454c2fd774e7b8b9e09633ae1992d62f606e24f261333524534a3767370eb7
+  DC-025  9b0f80301d27b2d44191c4f1f3e0c92d6e3f16665ffb61e7aa1d7175ccff86b4
+  DC-026  bcb3fa6f4cb3972da8811e7ec8da036536f16d3f4b4596e9fc11ee3b1afeb5cf
+  DC-027  5595e8a0ff732ff4e145ff714c417a16155f6a1bee8d33f4d0c42f8f685f73ac
+  DC-028  e43f35bbffc37ee5687c829f55ed47bfc627cfc048ff5dc136c8027161f211fe
+  DC-029  7dc2fabdfc5ea74bfb60b962e3b17b88a50c78a74907082e9282b033572353f8
+  DC-030  d3fa0cf3685eb60827988313680081f8a76d10d9bad8b15bc4d42368668dece7
+  DC-031  6bc3e961571aad31d9c2d2cec1cfeaf0f45b91b15977d0e2fc1f406fb35880e6
+  DC-032  ab8dc15742ff59b6a60bd81e021d286728e0a4cdcba46cf6d1b3974a79ddc3c3
+fixtures:hash: 32/32 fixtures stable across 2 recompute passes and matching field + SHA256SUMS.txt + manifest
+=== fixtures:hash PASS (stable) ===
+EXIT_fh=0
+=== verify:oracle-agreement ===
+
+> p018-dualchannel@0.1.0 verify:oracle-agreement
+> npm run build && node scripts/t008/verify-oracle-agreement.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+running Oracle: python3 oracle/python/oracle.py --verify fixtures/ evidence/s0/captures/
+captures: 64  facts: 166  prediction agreement: 166/166
+  retention cline: 80/81 = 0.988 (32 captures)
+  retention goose: 25/81 = 0.309 (32 captures)
+CANONICAL_SHA256=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b
+
+captures: 64  facts: 166
+classification agreement with Oracle: 166/166
+multiplicity agreement with Oracle: 166/166
+clean-golden agreement with fixture predictions: 166/166
+canonical Provider-body hash agreement: 64/64
+set canonical hash: classifier=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b oracle=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b match=true
+classifier counts: {"PRESERVED":108,"CONFLICTED":2,"MISSING":56}
+report: /home/hatch/workspace/p018-dualchannel/evidence/tests/t008/oracle-agreement.json
+EXIT_oa=0
+=== oracle_tests ===
+  PASS preserved/json/count: PRESERVED
+  PASS preserved/json/value: PRESERVED
+  PASS missing/json/count: MISSING
+  PASS missing/json/value: MISSING
+  PASS missing/text/value: MISSING
+  PASS preserved/text/token: PRESERVED
+  PASS duplicated/json: DUPLICATED
+  PASS duplicated/text: DUPLICATED
+  PASS preserved/mirror-allowed-2: PRESERVED
+  PASS rewritten/json/count-2-to-3: REWRITTEN
+  PASS rewritten/text/slot-filled: REWRITTEN
+  PASS missing/text/slot-empty: MISSING
+  PASS missing/text/whole-block-dropped: MISSING
+  PASS rewritten/text/whole-block-replaced: REWRITTEN
+  PASS conflicted/source: CONFLICTED
+  PASS conflicted/source/goose: CONFLICTED
+  PASS conflicted/provider: CONFLICTED
+  PASS expected-client-handled: EXPECTED_CLIENT_HANDLED
+  PASS capture-incomplete: CAPTURE_INCOMPLETE
+  PASS preserved/number-42: PRESERVED
+  PASS preserved/string-42: PRESERVED
+  PASS rewritten/number-to-string: REWRITTEN
+  PASS preserved/explicit-null: PRESERVED
+  PASS missing/null-dropped: MISSING
+  PASS preserved/optional-absent: PRESERVED
+  PASS rewritten/optional-invented: REWRITTEN
+  PASS preserved/image-data: PRESERVED
+  PASS missing/image-omitted: MISSING
+  PASS preserved/image-placeholder-mime: PRESERVED
+  PASS rewritten/image-data-changed: REWRITTEN
+  PASS preserved/error/cline-render: PRESERVED
+  PASS preserved/error/goose-render: PRESERVED
+  PASS preserved/same-valued-sibling: PRESERVED
+  PASS duplicated/added-copy-same-value: DUPLICATED
+  PASS preserved/json-text-number-mirror: PRESERVED
+  PASS missing/digit-inside-token: MISSING
+  PASS preserved/standalone-number-in-text: PRESERVED
+  PASS norm/goose-current-time-across-runs: 272dc320eeb77497036e63bfb542b6f4b68abb590a2c876476cfc6b48ba70cb6
+  PASS norm/goose-working-directory: 272dc320eeb77497036e63bfb542b6f4b68abb590a2c876476cfc6b48ba70cb6
+  PASS norm/goose-turn-budget-value: 09f4dce181a8c138079ff46af8599ac32d8aaaf9d8d0d8dac7de8c23d04f9195
+  PASS norm/cline-env-date-next-day: 1c46a236d516ba5208e60871d56919a9ff64bc441f090405f95236605f54f12b
+  PASS norm/cline-env-working-directory: 1c46a236d516ba5208e60871d56919a9ff64bc441f090405f95236605f54f12b
+  PASS sensitivity/fact-value-change-differs: True
+  PASS sensitivity/date-outside-env-differs: True
+  PASS norm/does-not-mutate-input: {'model': 'dualchannel-deterministic-v1', 'messages': [{'role': 'user', 'content': 'Call the MCP tool get_fixture with fixture_id DC-001, then reply with the exact value field from the tool result.\n<turn-context>\n<current-time>2026-11-07 23:25:00 +00:00</current-time>\n<working-directory>/home/hatch/workspace/p018-dualchannel</working-directory>\n</turn-context>'}, {'role': 'assistant', 'content': None, 'tool_calls': [{'id': 'call_dc_dc_001', 'type': 'function', 'function': {'name': 'dualchannel-mock__get_fixture', 'arguments': '{"fixture_id":"DC-001"}'}}]}, {'role': 'tool', 'content': 'The synthetic record value is SYNTHETIC-VALUE-001-ALPHA.', 'tool_call_id': 'call_dc_dc_001'}], 'tools': [{'type': 'function', 'function': {'name': 'dualchannel-mock__get_fixture'}}]}
+
+golden tests: 45 passed, 0 failed
+EXIT_ot=0

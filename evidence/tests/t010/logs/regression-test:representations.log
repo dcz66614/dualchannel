@@ -1,0 +1,39 @@
+
+> p018-dualchannel@0.1.0 test:representations
+> npm run build && node --test tests/analysis/representations.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.81s
+✔ strictEqual: number vs numeric string, bool vs number, null, order (2.837728ms)
+✔ json: direct structured comparison at the declared path (3.305861ms)
+✔ json: declared path carries a different value -> different-value (2.284398ms)
+✔ json: number 42 in the payload does not match expected string '42' and vice versa (1.093581ms)
+✔ json-text: a content JSON string carries nested values; a bare scalar string does not (1.615064ms)
+✔ text: substring for strings, standalone tokens for numbers (0.871468ms)
+✔ mirror multiplicity: allowed mirrors are matched, excess is exceeds-allowed (2.221424ms)
+✔ same-valued sibling field is not a second copy (width:1 vs height:1) (1.125318ms)
+✔ image-data: base64 bytes compared by SHA-256, MIME mismatch is different-value (1.516085ms)
+✔ image-placeholder: MIME retained in text counts only when allowed; Goose placeholder has no MIME (1.633342ms)
+✔ null vs missing: explicit null matches, dropped null is absent (0.823346ms)
+✔ optional fact absent in the source: consistent absence vs invented value (0.598418ms)
+✔ source conflict: two source paths, two different carried values (0.68682ms)
+✔ text slot test: filled slot is different-value, empty slot is absent (1.074022ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 195.679948

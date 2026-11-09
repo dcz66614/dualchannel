@@ -1,0 +1,26 @@
+
+> p018-dualchannel@0.1.0 test:redaction
+> npm run build && node --test tests/capture/redaction.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ canary sweep: Bearer api-key and token canaries leave 0 residuals (3.702875ms)
+✔ redaction is irreversible replacement, not deletion: names stay, values are <REDACTED> (0.552679ms)
+✔ fixed dummy key is redacted wherever it appears in text and bodies (0.384717ms)
+✔ redactHeaders: array values keep their length, each element redacted (0.235203ms)
+✔ redactText: Bearer/Basic schemes, assignments, paths and env values are scrubbed (0.334452ms)
+✔ redactText: envValuesToScrub only keeps values of length >= 8 (0.234361ms)
+✔ redactValue: deep objects, arrays and non-string scalars (0.245989ms)
+✔ isSensitiveName covers Authorization / api-key / token families, not ordinary names (0.171988ms)
+✔ summarizeRedaction never contains a secret value (0.399239ms)
+✔ non-JSON provider body is scrubbed as text; hashes and model text survive (0.501673ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 140.053649

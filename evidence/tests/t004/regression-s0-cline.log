@@ -1,0 +1,8 @@
+
+> p018-dualchannel@0.1.0 test:s0:cline
+> node scripts/s0/run-cline.mjs
+
+[s0:cline] mock LLM on 127.0.0.1:43565
+[s0:cline] PASS {"authExit0":true,"mcpAddExit0":true,"mockReceivedChatCompletions":3,"mockReceivedToolResultPost":2,"mockRequestsTotal":3,"mockModelsGets":0,"mockNonLoopbackRequests":0,"mcpReceivedToolsCall":1,"mcpInitialize":1,"mcpToolsList":1,"mcpResponses":3,"mcpTraceTotal":7,"stdoutContainsCanary":true,"runResultNotError":true,"runTimedOut":false,"runKilledAfterResult":false,"runExitCode":0,"runMs":4005}
+[s0:cline] home cleanup: removed 0 file(s) created during run
+[s0:cline] evidence: evidence/s0/s0-runs/2026-11-08_00-18-00-527-cline/ and evidence/s0/minimal-loop-cline.log

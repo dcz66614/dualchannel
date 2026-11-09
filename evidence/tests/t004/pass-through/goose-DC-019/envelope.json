@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "dualchannel.capture.v1",
+  "runId": "T004-goose-DC-019-2026-11-08_03-35-07-872",
+  "fixtureId": "DC-019",
+  "client": {
+    "id": "goose",
+    "version": "1.57.0"
+  },
+  "protocolVersion": "2025-11-25",
+  "mcpTrace": {
+    "requestId": "3",
+    "method": "tools/call",
+    "toolName": "get_fixture",
+    "fixtureId": "DC-019",
+    "rawRequestSha256": "1dc7e2833016af801caccf8168d736712644f1a34d15bed4ee4b77b70aa3e71a",
+    "rawResponseSha256": "563797ea23255a7b6ab160067a466deb86adfa469d3ada189d18938a04b8b042",
+    "rawRequestFile": "mcp-request.json",
+    "rawResponseFile": "mcp-response.json",
+    "responseSeen": true,
+    "captureErrorCount": 0
+  },
+  "providerTrace": {
+    "endpoint": "127.0.0.1",
+    "path": "/v1/chat/completions",
+    "requestIndex": 3,
+    "lastRequestIndex": 3,
+    "containsToolResult": true,
+    "rawBodySha256": "32cace4d8cadcb554bf905cb1a2582f2e8bc4d6362db95da675c08d2f658eac9",
+    "bodyFile": "provider-request.json",
+    "requestId": "3"
+  },
+  "correlation": {
+    "mcpRequestId": "3",
+    "providerRequestIndex": 3,
+    "providerContainsToolResult": true,
+    "linkable": true
+  },
+  "captureErrors": [],
+  "redaction": {
+    "authorization": "<REDACTED>",
+    "redactedHeaders": [
+      "authorization"
+    ],
+    "note": "Authorization and other credential headers are redacted in the mock log; the only key used is the fixed dummy key (value redacted); no real keys, accounts or user paths are recorded."
+  },
+  "analysisFile": "analysis.json",
+  "clientOutcome": {
+    "mockPort": 46697,
+    "runMs": 1290,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false
+  },
+  "canonicalSha256": "b858020545777a594964f2bc380803a825f3bc6f9d7f6a5791e0e371d16fe280"
+}

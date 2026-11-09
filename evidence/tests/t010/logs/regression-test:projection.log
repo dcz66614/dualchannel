@@ -1,0 +1,36 @@
+
+> p018-dualchannel@0.1.0 test:projection
+> npm run build && node --test tests/analysis/projection.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.71s
+✔ projection contracts are frozen and independent (1.335194ms)
+✔ all 64 S0 captures project to exactly one tool message with the contracted form (182.279909ms)
+✔ Cline DC-019: all five structured facts extract as matched JSON (3.864469ms)
+✔ Goose DC-019: structured facts are honestly absent, not reconstructed (2.098049ms)
+✔ Cline DC-013: image fact matches by data SHA-256; Goose DC-013: image honestly absent (1.864638ms)
+✔ DC-025: source conflict is flagged on both clients before any provider check (2.068084ms)
+✔ DC-029/030/032: protocol-error facts extract from both clients' error renderings (1.816847ms)
+✔ DC-021/DC-026: declared mirrors are matched at the contract multiplicity on both clients (1.794643ms)
+✔ DC-023: explicit null is matched on Cline and absent on Goose; optional absence is consistent (1.247012ms)
+✔ every fact of every capture extracts to a defined outcome (no crash, no undefined status) (21.833696ms)
+✔ projection of a body without tool messages reports the problem instead of guessing (0.401202ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 374.601196

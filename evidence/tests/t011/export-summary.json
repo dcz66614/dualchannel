@@ -1,0 +1,71 @@
+{
+  "task": "T011",
+  "combos": 64,
+  "factsTotal": 166,
+  "classificationCounts": {
+    "PRESERVED": 108,
+    "MISSING": 56,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 2,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "oracleAgreement": "166/166",
+  "clients": {
+    "cline": {
+      "version": "3.0.74",
+      "fixtures": 32,
+      "captures": 32,
+      "linkable": 32,
+      "factsTotal": 83,
+      "requiredTotal": 81,
+      "preservedRequired": 80,
+      "retentionRate": 0.9876543209876543,
+      "classificationCounts": {
+        "PRESERVED": 82,
+        "MISSING": 0,
+        "DUPLICATED": 0,
+        "REWRITTEN": 0,
+        "CONFLICTED": 1,
+        "EXPECTED_CLIENT_HANDLED": 0,
+        "CAPTURE_INCOMPLETE": 0
+      }
+    },
+    "goose": {
+      "version": "1.57.0",
+      "fixtures": 32,
+      "captures": 32,
+      "linkable": 32,
+      "factsTotal": 83,
+      "requiredTotal": 81,
+      "preservedRequired": 25,
+      "retentionRate": 0.30864197530864196,
+      "classificationCounts": {
+        "PRESERVED": 26,
+        "MISSING": 56,
+        "DUPLICATED": 0,
+        "REWRITTEN": 0,
+        "CONFLICTED": 1,
+        "EXPECTED_CLIENT_HANDLED": 0,
+        "CAPTURE_INCOMPLETE": 0
+      }
+    }
+  },
+  "matrixHash": "6c0b23f084ecac8f1695133faf3af2d9bc98d3d686ce486995a66c58b264803c",
+  "roundTrip": {
+    "fieldsCompared": 5086,
+    "mismatchedFields": 0
+  },
+  "markdown": {
+    "checks": 1816,
+    "missing": 0
+  },
+  "hashes": {
+    "reportHashOk": 65,
+    "reportHashTotal": 65,
+    "evidenceOk": 64,
+    "evidenceTotal": 64
+  },
+  "failures": []
+}

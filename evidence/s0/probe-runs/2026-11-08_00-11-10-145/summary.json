@@ -1,0 +1,49 @@
+{
+  "runId": "2026-11-08_00-11-10-145",
+  "runDir": "/home/hatch/workspace/p018-dualchannel/evidence/s0/probe-runs/2026-11-08_00-11-10-145",
+  "tmpRoot": "/home/hatch/workspace/p018-dualchannel/tmp/probe-2026-11-08_00-11-10-145",
+  "model": "dualchannel-deterministic-v1",
+  "fakeKey": "<REDACTED>",
+  "prompt": "Call the MCP tool get_fixture with fixture_id DC-T001, then reply with the exact value field from the tool result.",
+  "results": [
+    {
+      "client": "cline",
+      "pass": true,
+      "checks": {
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "mockReceivedChatCompletions": 3,
+        "mockReceivedToolResultPost": 2,
+        "mockRequestsTotal": 3,
+        "mcpReceivedToolsCall": 1,
+        "mcpInitialize": 1,
+        "mcpToolsList": 1,
+        "stdoutContainsCanary": true,
+        "runResultNotError": true,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runExitCode": 0,
+        "runMs": 2849
+      },
+      "note": "cline --json run_result observed; process may linger after result (killedAfterResult) — see evidence."
+    },
+    {
+      "client": "goose",
+      "pass": true,
+      "checks": {
+        "mockReceivedChatCompletions": 3,
+        "mockReceivedToolResultPost": 1,
+        "mockRequestsTotal": 4,
+        "mcpReceivedToolsCall": 1,
+        "mcpInitialize": 1,
+        "mcpToolsList": 1,
+        "outputContainsCanary": true,
+        "runTimedOut": false,
+        "runExitCode": 0,
+        "runMs": 907
+      },
+      "note": ""
+    }
+  ],
+  "overall": "PASS"
+}

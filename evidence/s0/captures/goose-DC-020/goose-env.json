@@ -1,0 +1,6 @@
+{
+  "GOOSE_PROVIDER": "openai",
+  "GOOSE_MODEL": "dualchannel-deterministic-v1",
+  "OPENAI_HOST": "http://127.0.0.1:42539",
+  "OPENAI_API_KEY": "<REDACTED>"
+}

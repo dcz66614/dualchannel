@@ -1,0 +1,35 @@
+
+> p018-dualchannel@0.1.0 test:redaction
+> npm run build && node --test tests/capture/redaction.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.79s
+✔ canary sweep: Bearer api-key and token canaries leave 0 residuals (3.43867ms)
+✔ redaction is irreversible replacement, not deletion: names stay, values are <REDACTED> (0.529145ms)
+✔ fixed dummy key is redacted wherever it appears in text and bodies (0.349024ms)
+✔ redactHeaders: array values keep their length, each element redacted (0.222384ms)
+✔ redactText: Bearer/Basic schemes, assignments, paths and env values are scrubbed (0.287912ms)
+✔ redactText: envValuesToScrub only keeps values of length >= 8 (0.197316ms)
+✔ redactValue: deep objects, arrays and non-string scalars (0.245228ms)
+✔ isSensitiveName covers Authorization / api-key / token families, not ordinary names (0.158699ms)
+✔ summarizeRedaction never contains a secret value (0.374282ms)
+✔ non-JSON provider body is scrubbed as text; hashes and model text survive (0.451337ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 136.390391

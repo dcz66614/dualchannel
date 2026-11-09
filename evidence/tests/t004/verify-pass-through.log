@@ -1,0 +1,53 @@
+
+> p018-dualchannel@0.1.0 verify:pass-through
+> npm run build && node scripts/t004/verify-pass-through.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+[verify:pass-through 1/4] cline DC-001 ...
+  [verify] PASS linkable (mcp response seen + >=1 provider chat completion) — mcpResp=true chatPosts=3
+  [verify] PASS envelope hashes recompute from saved raw files
+  [verify] PASS request id links mcp request/response/provider request — mcpRequestId=3 providerRequestId=3
+  [verify] PASS provider request carries the tool result — containsToolResult=true
+  [verify] PASS zero capture errors on the clean run — 0 error(s)
+  [verify] PASS no proxy diagnostics on client stdout
+  [verify] PASS no proxy diagnostics inside the mcp trace
+  [verify] PASS canonicalSha256 present and well-formed — 3389208fe7e85567e32e2d90aea3539860e0c52678fe46a85a84c51ddb2ab2ca
+  [verify] cline DC-001: LINKABLE 10424ms
+[verify:pass-through 2/4] goose DC-001 ...
+  [verify] PASS linkable (mcp response seen + >=1 provider chat completion) — mcpResp=true chatPosts=3
+  [verify] PASS envelope hashes recompute from saved raw files
+  [verify] PASS request id links mcp request/response/provider request — mcpRequestId=3 providerRequestId=3
+  [verify] PASS provider request carries the tool result — containsToolResult=true
+  [verify] PASS zero capture errors on the clean run — 0 error(s)
+  [verify] PASS no proxy diagnostics on client stdout
+  [verify] PASS no proxy diagnostics inside the mcp trace
+  [verify] PASS canonicalSha256 present and well-formed — 5f6bdd00dad54b897530b93a7bbd2379a7b5448a4bcd073dc0812d35dba6465b
+  [verify] goose DC-001: LINKABLE 3434ms
+[verify:pass-through 3/4] cline DC-019 ...
+  [verify] PASS linkable (mcp response seen + >=1 provider chat completion) — mcpResp=true chatPosts=3
+  [verify] PASS envelope hashes recompute from saved raw files
+  [verify] PASS request id links mcp request/response/provider request — mcpRequestId=3 providerRequestId=3
+  [verify] PASS provider request carries the tool result — containsToolResult=true
+  [verify] PASS zero capture errors on the clean run — 0 error(s)
+  [verify] PASS no proxy diagnostics on client stdout
+  [verify] PASS no proxy diagnostics inside the mcp trace
+  [verify] PASS canonicalSha256 present and well-formed — f40731c1a8b3547a7d2eadf9d93c16d14d2e50736b2c3bdd4f79b463000e5795
+  [verify] cline DC-019: LINKABLE 8954ms
+[verify:pass-through 4/4] goose DC-019 ...
+  [verify] PASS linkable (mcp response seen + >=1 provider chat completion) — mcpResp=true chatPosts=3
+  [verify] PASS envelope hashes recompute from saved raw files
+  [verify] PASS request id links mcp request/response/provider request — mcpRequestId=3 providerRequestId=3
+  [verify] PASS provider request carries the tool result — containsToolResult=true
+  [verify] PASS zero capture errors on the clean run — 0 error(s)
+  [verify] PASS no proxy diagnostics on client stdout
+  [verify] PASS no proxy diagnostics inside the mcp trace
+  [verify] PASS canonicalSha256 present and well-formed — 0af7985dcc98b3b1d2eac1634c081e3190f5fad5c037c86f86b0e66b943bb769
+  [verify] goose DC-019: LINKABLE 3019ms
+[verify:pass-through] running direct-vs-proxy golden ...
+  [verify] PASS golden: proxy output byte-identical to direct fixture-server output — directSha256=31f9b07dee7b6b8b37b0614e8ba57ddeffe161dd790364d3d19a7217411cf2d1 proxySha256=31f9b07dee7b6b8b37b0614e8ba57ddeffe161dd790364d3d19a7217411cf2d1 frames=3 bytes=668
+
+[verify:pass-through] 4/4 linkable, 32/32 checks passed, golden PASS — overall PASS
+[verify:pass-through] report: evidence/tests/t004/pass-through/PASS_THROUGH_REPORT.md

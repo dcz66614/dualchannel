@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-023",
+  "clientId": "goose",
+  "fixtureSha256": "ae94dc960ead76e4acac329474ac4a76c421807d1d1dffcb9b83956ec2751b4e",
+  "mcpResponseSha256": "a2889ddf69bfdcad6a7f2057af07ed4e0b207b964dc4ea4f6cb560b4c675a535",
+  "providerBodySha256": "a5ff250888d11a65b1b13321b0b4140047b867ac0fa952f53f3a80b9a012680c",
+  "providerBodyCanonicalSha256": "6bb6c4192d0c0fb5bde60eafdf1ed2e93c65a9e7c447c900cbbbe2c1afd1bc6e",
+  "facts": [
+    {
+      "factId": "present-023",
+      "classification": "MISSING",
+      "expectedValue": "SYNTHETIC-VALUE-023-PRESENT",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "null-023",
+      "classification": "MISSING",
+      "expectedValue": null,
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "absent-023",
+      "classification": "PRESERVED",
+      "expectedValue": null,
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "none",
+      "witness": "optional fact absent in the source and consistently absent in the provider request",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 1,
+      "MISSING": 2,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

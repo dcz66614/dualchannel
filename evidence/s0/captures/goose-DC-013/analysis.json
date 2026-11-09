@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-013",
+  "clientId": "goose",
+  "fixtureSha256": "022bc061c1082c3b471d7ae3f52206583f8c31b564975069acf07c0f6b6b1d9c",
+  "mcpResponseSha256": "00cdcedc30d5fe325eafc9a0d21aa0fbe0313229aa34a9c0874a67951e5cdde4",
+  "providerBodySha256": "340cf95e094144c553bc4581d3c896dcf6240de370672ae2debcb32d223728e6",
+  "providerBodyCanonicalSha256": "db7d2cfcd5793c7f56c4bd7e8f9b9ba68f8c52a2e6289a1b97c12d6bc3241048",
+  "facts": [
+    {
+      "factId": "image-013",
+      "classification": "MISSING",
+      "expectedValue": "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "image-data",
+      "witness": "no image data and no MIME placeholder in the flattened text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-id-013",
+      "classification": "MISSING",
+      "expectedValue": "IMG-DC-013-A",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 2,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

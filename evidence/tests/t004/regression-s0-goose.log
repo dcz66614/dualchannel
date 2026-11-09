@@ -1,0 +1,8 @@
+
+> p018-dualchannel@0.1.0 test:s0:goose
+> node scripts/s0/run-goose.mjs
+
+[s0:goose] mock LLM on 127.0.0.1:38901
+[s0:goose] PASS {"mockReceivedChatCompletions":3,"mockReceivedToolResultPost":1,"mockRequestsTotal":4,"mockModelsGets":1,"mockNonLoopbackRequests":0,"mcpReceivedToolsCall":1,"mcpInitialize":1,"mcpToolsList":1,"mcpResponses":4,"mcpTraceTotal":9,"outputContainsCanary":true,"runTimedOut":false,"runExitCode":0,"runMs":1772}
+[s0:goose] home cleanup: removed 0 file(s) created during run
+[s0:goose] evidence: evidence/s0/s0-runs/2026-11-08_00-18-09-950-goose/ and evidence/s0/minimal-loop-goose.log

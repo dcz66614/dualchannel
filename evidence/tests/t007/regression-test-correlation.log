@@ -1,0 +1,23 @@
+
+> p018-dualchannel@0.1.0 test:correlation
+> npm run build && node --test tests/capture/correlation.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ stable key: same five fields give the same key, any field change changes it (2.319609ms)
+✔ missing request id is explicitly flagged, never silently linked (0.42004ms)
+✔ missing tool name / fixture / run / client each get their own status (0.288013ms)
+✔ duplicate request id: registry flags every sharing entry, none stays linked (0.443605ms)
+✔ missing request ids group together but stay unlinked (no guessed pairing) (0.244046ms)
+✔ matchSides: matched only when both ids present and equal (0.268853ms)
+✔ S0 capture set: all 64 combinations correlate with stable, distinct, linked keys (4.514832ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 136.378467

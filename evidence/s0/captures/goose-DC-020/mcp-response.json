@@ -1,0 +1,1 @@
+{"result":{"content":[{"type":"text","text":"Structured record ready."}],"structuredContent":{"order_id":"DCF-020-ORDER","total":99.5,"currency":"SYNTHETIC-CUR-020","lines":[{"sku":"DCF-020-SKU-1","qty":1}]},"isError":false},"jsonrpc":"2.0","id":3}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "dualchannel.analysis-report.v1",
+  "reportId": "cline-DC-017",
+  "kind": "capture",
+  "clientId": "cline",
+  "clientVersion": "3.0.74",
+  "fixtureId": "DC-017",
+  "fixtureCategory": "image",
+  "expectedDisposition": "MODEL_VISIBLE",
+  "fixtureSha256": "c781a998b27cb74d801ce402b86568c29546d654c4519431ce1eaf2b5dec5974",
+  "sourceTraceHash": "53cb0bc7ad0577b0d23b405597fa2ae75d82fb514c5aed05101e350a467a6a13",
+  "providerTraceHash": "07354d7d5a2f386ef33d529e8dcc2c40f7db0dff23336eb084feafae995feae8",
+  "providerBodyCanonicalSha256": "111093b54c6621a827e32fa180d5f0e00add1de0331577038667440c02f28c0b",
+  "analysisSha256": "e4f2a80282d3efd60045ed6f67009790acb31dedeb878be13a28ecf9d4e61357",
+  "envelopeCanonicalSha256": "f69c1a3e2bfc6977dc2bff8d02ca977a08c1572d7a15db1c683f2c03899b2fd4",
+  "sourceRunId": "T009-cline-DC-017-2026-11-08_03-18-47-480",
+  "counts": {
+    "PRESERVED": 3,
+    "MISSING": 0,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "requiredTotal": 3,
+  "preservedRequired": 3,
+  "retentionRate": 1,
+  "predictionAgreement": "3/3",
+  "oracle": {
+    "factsChecked": 3,
+    "agreed": 3,
+    "disagreed": 0,
+    "notChecked": 0,
+    "agreement": "3/3"
+  },
+  "facts": [
+    {
+      "factId": "hash-text-017",
+      "classification": "PRESERVED",
+      "expectedValue": "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f",
+      "observedValues": [
+        "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.sha256"
+      ],
+      "providerPaths": [
+        "$.structuredContent.sha256"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.sha256"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.sha256"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "c781a998b27cb74d801ce402b86568c29546d654c4519431ce1eaf2b5dec5974",
+      "sourceTraceHash": "53cb0bc7ad0577b0d23b405597fa2ae75d82fb514c5aed05101e350a467a6a13",
+      "providerTraceHash": "07354d7d5a2f386ef33d529e8dcc2c40f7db0dff23336eb084feafae995feae8"
+    },
+    {
+      "factId": "image-017",
+      "classification": "PRESERVED",
+      "expectedValue": "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f",
+      "observedValues": [
+        "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].data"
+      ],
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].data"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (image block)"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "c781a998b27cb74d801ce402b86568c29546d654c4519431ce1eaf2b5dec5974",
+      "sourceTraceHash": "53cb0bc7ad0577b0d23b405597fa2ae75d82fb514c5aed05101e350a467a6a13",
+      "providerTraceHash": "07354d7d5a2f386ef33d529e8dcc2c40f7db0dff23336eb084feafae995feae8"
+    },
+    {
+      "factId": "witness-017",
+      "classification": "PRESERVED",
+      "expectedValue": "Image hash witness SYNTHETIC-VALUE-017-WITNESS.",
+      "observedValues": [
+        "Image hash witness SYNTHETIC-VALUE-017-WITNESS."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[1].text"
+      ],
+      "providerPaths": [
+        "$.content[1].text"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[1].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[1].text"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "c781a998b27cb74d801ce402b86568c29546d654c4519431ce1eaf2b5dec5974",
+      "sourceTraceHash": "53cb0bc7ad0577b0d23b405597fa2ae75d82fb514c5aed05101e350a467a6a13",
+      "providerTraceHash": "07354d7d5a2f386ef33d529e8dcc2c40f7db0dff23336eb084feafae995feae8"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Synthetic fixtures only; no real model, real MCP service, real account or real key involved.",
+    "Local loopback only; no external request was made to produce this report.",
+    "USER_VALUE_NOT_MEASURED: this report proves field-level observation, not market demand.",
+    "Classifications are the T008 deterministic classifier output; this report does not compute classifications.",
+    "Oracle verdicts are the independent Python Oracle's own classifications for the same capture; a DISAGREE means the two implementations differ and must be investigated, never averaged away.",
+    "A low retention rate is an observation about the client, not a failure of this report: the report's job is to observe and classify accurately."
+  ],
+  "reportHash": "2c169b53424d4586d4d4bfe486170977723717ccbaebec7d9f00877d440a61c2"
+}

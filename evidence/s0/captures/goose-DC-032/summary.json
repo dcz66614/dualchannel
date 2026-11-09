@@ -1,0 +1,18 @@
+{
+  "client": "goose",
+  "fixtureId": "DC-032",
+  "runId": "T003-goose-DC-032-2026-11-08_03-26-34-319",
+  "captureDir": "evidence/s0/captures/goose-DC-032",
+  "linkable": true,
+  "wallMs": 6304,
+  "mcpResponseSeen": true,
+  "providerContainsToolResult": true,
+  "providerChatCompletions": 3,
+  "clientOutcome": {
+    "mockPort": 42751,
+    "runMs": 4403,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false
+  }
+}

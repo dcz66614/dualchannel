@@ -1,0 +1,1288 @@
+{
+  "stamp": "2026-11-08_03-26-34-319",
+  "total": 64,
+  "linkable": 64,
+  "pass": true,
+  "results": [
+    {
+      "client": "cline",
+      "fixtureId": "DC-001",
+      "runId": "T003-cline-DC-001-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-001",
+      "linkable": true,
+      "wallMs": 13210,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 39683,
+        "runMs": 6008,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": null,
+        "runTimedOut": false,
+        "runKilledAfterResult": true,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-001",
+      "runId": "T003-goose-DC-001-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-001",
+      "linkable": true,
+      "wallMs": 3632,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 42977,
+        "runMs": 1717,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-002",
+      "runId": "T003-cline-DC-002-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-002",
+      "linkable": true,
+      "wallMs": 17030,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 33529,
+        "runMs": 12053,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": null,
+        "runTimedOut": false,
+        "runKilledAfterResult": true,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-002",
+      "runId": "T003-goose-DC-002-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-002",
+      "linkable": true,
+      "wallMs": 5007,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 35985,
+        "runMs": 2893,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-003",
+      "runId": "T003-cline-DC-003-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-003",
+      "linkable": true,
+      "wallMs": 13260,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 34469,
+        "runMs": 4569,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-003",
+      "runId": "T003-goose-DC-003-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-003",
+      "linkable": true,
+      "wallMs": 3130,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 44409,
+        "runMs": 1243,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-004",
+      "runId": "T003-cline-DC-004-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-004",
+      "linkable": true,
+      "wallMs": 8859,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 33341,
+        "runMs": 3934,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-004",
+      "runId": "T003-goose-DC-004-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-004",
+      "linkable": true,
+      "wallMs": 3054,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 34099,
+        "runMs": 1162,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-005",
+      "runId": "T003-cline-DC-005-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-005",
+      "linkable": true,
+      "wallMs": 8915,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 36239,
+        "runMs": 3966,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-005",
+      "runId": "T003-goose-DC-005-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-005",
+      "linkable": true,
+      "wallMs": 3177,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 37105,
+        "runMs": 1289,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-006",
+      "runId": "T003-cline-DC-006-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-006",
+      "linkable": true,
+      "wallMs": 9405,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 33443,
+        "runMs": 4297,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-006",
+      "runId": "T003-goose-DC-006-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-006",
+      "linkable": true,
+      "wallMs": 2982,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 39085,
+        "runMs": 1093,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-007",
+      "runId": "T003-cline-DC-007-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-007",
+      "linkable": true,
+      "wallMs": 9008,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 42289,
+        "runMs": 3888,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-007",
+      "runId": "T003-goose-DC-007-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-007",
+      "linkable": true,
+      "wallMs": 3083,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 44931,
+        "runMs": 1193,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-008",
+      "runId": "T003-cline-DC-008-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-008",
+      "linkable": true,
+      "wallMs": 8623,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 41905,
+        "runMs": 3649,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-008",
+      "runId": "T003-goose-DC-008-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-008",
+      "linkable": true,
+      "wallMs": 3001,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 36489,
+        "runMs": 1098,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-009",
+      "runId": "T003-cline-DC-009-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-009",
+      "linkable": true,
+      "wallMs": 8448,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 38825,
+        "runMs": 3579,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-009",
+      "runId": "T003-goose-DC-009-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-009",
+      "linkable": true,
+      "wallMs": 3096,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 40799,
+        "runMs": 1197,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-010",
+      "runId": "T003-cline-DC-010-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-010",
+      "linkable": true,
+      "wallMs": 8695,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 42605,
+        "runMs": 3739,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-010",
+      "runId": "T003-goose-DC-010-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-010",
+      "linkable": true,
+      "wallMs": 3017,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 44523,
+        "runMs": 1118,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-011",
+      "runId": "T003-cline-DC-011-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-011",
+      "linkable": true,
+      "wallMs": 9037,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 38877,
+        "runMs": 3969,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-011",
+      "runId": "T003-goose-DC-011-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-011",
+      "linkable": true,
+      "wallMs": 3141,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 37253,
+        "runMs": 1249,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-012",
+      "runId": "T003-cline-DC-012-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-012",
+      "linkable": true,
+      "wallMs": 11787,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 44817,
+        "runMs": 5529,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-012",
+      "runId": "T003-goose-DC-012-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-012",
+      "linkable": true,
+      "wallMs": 3687,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 39023,
+        "runMs": 1765,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-013",
+      "runId": "T003-cline-DC-013-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-013",
+      "linkable": true,
+      "wallMs": 10199,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 33757,
+        "runMs": 4025,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": null,
+        "runTimedOut": false,
+        "runKilledAfterResult": true,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-013",
+      "runId": "T003-goose-DC-013-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-013",
+      "linkable": true,
+      "wallMs": 3061,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 35259,
+        "runMs": 1164,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-014",
+      "runId": "T003-cline-DC-014-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-014",
+      "linkable": true,
+      "wallMs": 9308,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 39525,
+        "runMs": 4241,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-014",
+      "runId": "T003-goose-DC-014-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-014",
+      "linkable": true,
+      "wallMs": 3915,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 36287,
+        "runMs": 1980,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-015",
+      "runId": "T003-cline-DC-015-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-015",
+      "linkable": true,
+      "wallMs": 11700,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 43273,
+        "runMs": 5017,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": null,
+        "runTimedOut": false,
+        "runKilledAfterResult": true,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-015",
+      "runId": "T003-goose-DC-015-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-015",
+      "linkable": true,
+      "wallMs": 3103,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 36407,
+        "runMs": 1198,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-016",
+      "runId": "T003-cline-DC-016-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-016",
+      "linkable": true,
+      "wallMs": 9429,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 33067,
+        "runMs": 4216,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-016",
+      "runId": "T003-goose-DC-016-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-016",
+      "linkable": true,
+      "wallMs": 3594,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 46679,
+        "runMs": 1662,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-017",
+      "runId": "T003-cline-DC-017-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-017",
+      "linkable": true,
+      "wallMs": 11573,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 36827,
+        "runMs": 5284,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-017",
+      "runId": "T003-goose-DC-017-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-017",
+      "linkable": true,
+      "wallMs": 3624,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 37017,
+        "runMs": 1681,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-018",
+      "runId": "T003-cline-DC-018-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-018",
+      "linkable": true,
+      "wallMs": 12449,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 43563,
+        "runMs": 5578,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-018",
+      "runId": "T003-goose-DC-018-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-018",
+      "linkable": true,
+      "wallMs": 3632,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 44405,
+        "runMs": 1743,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-019",
+      "runId": "T003-cline-DC-019-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-019",
+      "linkable": true,
+      "wallMs": 11736,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 44165,
+        "runMs": 5426,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-019",
+      "runId": "T003-goose-DC-019-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-019",
+      "linkable": true,
+      "wallMs": 3671,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 45011,
+        "runMs": 1763,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-020",
+      "runId": "T003-cline-DC-020-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-020",
+      "linkable": true,
+      "wallMs": 12076,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 34621,
+        "runMs": 5358,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-020",
+      "runId": "T003-goose-DC-020-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-020",
+      "linkable": true,
+      "wallMs": 3809,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 42539,
+        "runMs": 1886,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-021",
+      "runId": "T003-cline-DC-021-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-021",
+      "linkable": true,
+      "wallMs": 10567,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 37815,
+        "runMs": 4603,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-021",
+      "runId": "T003-goose-DC-021-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-021",
+      "linkable": true,
+      "wallMs": 3996,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 42299,
+        "runMs": 2016,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-022",
+      "runId": "T003-cline-DC-022-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-022",
+      "linkable": true,
+      "wallMs": 11758,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 41843,
+        "runMs": 4990,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-022",
+      "runId": "T003-goose-DC-022-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-022",
+      "linkable": true,
+      "wallMs": 3331,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 32831,
+        "runMs": 1428,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-023",
+      "runId": "T003-cline-DC-023-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-023",
+      "linkable": true,
+      "wallMs": 9439,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 36301,
+        "runMs": 4398,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-023",
+      "runId": "T003-goose-DC-023-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-023",
+      "linkable": true,
+      "wallMs": 3859,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 38203,
+        "runMs": 1934,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-024",
+      "runId": "T003-cline-DC-024-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-024",
+      "linkable": true,
+      "wallMs": 12747,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 37607,
+        "runMs": 6017,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": null,
+        "runTimedOut": false,
+        "runKilledAfterResult": true,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-024",
+      "runId": "T003-goose-DC-024-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-024",
+      "linkable": true,
+      "wallMs": 3974,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 41807,
+        "runMs": 2063,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-025",
+      "runId": "T003-cline-DC-025-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-025",
+      "linkable": true,
+      "wallMs": 13984,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 41881,
+        "runMs": 6872,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-025",
+      "runId": "T003-goose-DC-025-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-025",
+      "linkable": true,
+      "wallMs": 4162,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 38219,
+        "runMs": 2228,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-026",
+      "runId": "T003-cline-DC-026-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-026",
+      "linkable": true,
+      "wallMs": 12656,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 36995,
+        "runMs": 6064,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": null,
+        "runTimedOut": false,
+        "runKilledAfterResult": true,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-026",
+      "runId": "T003-goose-DC-026-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-026",
+      "linkable": true,
+      "wallMs": 3954,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 33003,
+        "runMs": 2030,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-027",
+      "runId": "T003-cline-DC-027-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-027",
+      "linkable": true,
+      "wallMs": 13238,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 37377,
+        "runMs": 6230,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-027",
+      "runId": "T003-goose-DC-027-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-027",
+      "linkable": true,
+      "wallMs": 3893,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 41811,
+        "runMs": 1964,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-028",
+      "runId": "T003-cline-DC-028-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-028",
+      "linkable": true,
+      "wallMs": 13441,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 39759,
+        "runMs": 6477,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-028",
+      "runId": "T003-goose-DC-028-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-028",
+      "linkable": true,
+      "wallMs": 8627,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 44559,
+        "runMs": 6579,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-029",
+      "runId": "T003-cline-DC-029-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-029",
+      "linkable": true,
+      "wallMs": 15381,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 42197,
+        "runMs": 7381,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-029",
+      "runId": "T003-goose-DC-029-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-029",
+      "linkable": true,
+      "wallMs": 3507,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 34019,
+        "runMs": 1609,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-030",
+      "runId": "T003-cline-DC-030-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-030",
+      "linkable": true,
+      "wallMs": 12130,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 33723,
+        "runMs": 5450,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-030",
+      "runId": "T003-goose-DC-030-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-030",
+      "linkable": true,
+      "wallMs": 3854,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 32809,
+        "runMs": 1904,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-031",
+      "runId": "T003-cline-DC-031-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-031",
+      "linkable": true,
+      "wallMs": 12361,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 42189,
+        "runMs": 5602,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-031",
+      "runId": "T003-goose-DC-031-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-031",
+      "linkable": true,
+      "wallMs": 5812,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 34485,
+        "runMs": 3766,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    },
+    {
+      "client": "cline",
+      "fixtureId": "DC-032",
+      "runId": "T003-cline-DC-032-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/cline-DC-032",
+      "linkable": true,
+      "wallMs": 20807,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 46141,
+        "runMs": 11793,
+        "authExit0": true,
+        "mcpAddExit0": true,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false,
+        "runResultSeen": true,
+        "runResultNotError": true
+      }
+    },
+    {
+      "client": "goose",
+      "fixtureId": "DC-032",
+      "runId": "T003-goose-DC-032-2026-11-08_03-26-34-319",
+      "captureDir": "evidence/s0/captures/goose-DC-032",
+      "linkable": true,
+      "wallMs": 6304,
+      "mcpResponseSeen": true,
+      "providerContainsToolResult": true,
+      "providerChatCompletions": 3,
+      "clientOutcome": {
+        "mockPort": 42751,
+        "runMs": 4403,
+        "runExitCode": 0,
+        "runTimedOut": false,
+        "runKilledAfterResult": false
+      }
+    }
+  ]
+}

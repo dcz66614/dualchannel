@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "dualchannel.report.v1",
+  "reportId": "RUN-cline-DC-002-2026-11-08_024019-002",
+  "runId": "T009-cline-DC-002-2026-11-08_02-29-31-904",
+  "client": "cline",
+  "fixtureId": "DC-002",
+  "clientVersion": "3.0.74",
+  "fixtureSha256": "84955501c4bc765802984a79c141f0b857ff17f5bc14b7ec44a19894abd55829",
+  "mcpResponseSha256": "75d442eac5351f0459b65c72c72e964865acd198d071af22c89ae2743c05b6ca",
+  "providerBodySha256": "560e6e80102fbe10cf46b513ab774df9aff684bff4dc71e7c7af4e65bcf6f79d",
+  "analysisSha256": "804cb4e94cd96c2ea90aa976719a948ab7711e7217ef1dc6c0b3ea059a6056d4",
+  "counts": {
+    "PRESERVED": 3,
+    "MISSING": 0,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "retentionRate": 1,
+  "predictionAgreement": "3/3",
+  "facts": [
+    {
+      "factId": "line-002-first",
+      "classification": "PRESERVED",
+      "expectedValue": "First synthetic line SYNTHETIC-VALUE-002-FIRST.",
+      "observedValues": [
+        "First synthetic line SYNTHETIC-VALUE-002-FIRST."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "providerPaths": [
+        "$.content[0].text"
+      ],
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[0].text"
+        ]
+      },
+      "witness": "expected value present at a declared path with matching type"
+    },
+    {
+      "factId": "line-002-second",
+      "classification": "PRESERVED",
+      "expectedValue": "Second synthetic line SYNTHETIC-VALUE-002-SECOND.",
+      "observedValues": [
+        "Second synthetic line SYNTHETIC-VALUE-002-SECOND."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[1].text"
+      ],
+      "providerPaths": [
+        "$.content[1].text"
+      ],
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[1].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[1].text"
+        ]
+      },
+      "witness": "expected value present at a declared path with matching type"
+    },
+    {
+      "factId": "line-002-third",
+      "classification": "PRESERVED",
+      "expectedValue": "Third synthetic line SYNTHETIC-VALUE-002-THIRD.",
+      "observedValues": [
+        "Third synthetic line SYNTHETIC-VALUE-002-THIRD."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[2].text"
+      ],
+      "providerPaths": [
+        "$.content[2].text"
+      ],
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[2].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[2].text"
+        ]
+      },
+      "witness": "expected value present at a declared path with matching type"
+    }
+  ],
+  "notes": [
+    "Synthetic fixtures only; no real model, real MCP service, real account or real key involved.",
+    "Local loopback only; no external request was made to produce this report.",
+    "USER_VALUE_NOT_MEASURED: this report proves field-level observation, not market demand.",
+    "Classifications are the T008 deterministic classifier output; the UI and this report do not compute classifications."
+  ],
+  "runHash": "fb3d5bb42b9f42ef0281090874f33db52effca7c463a3be9c6b91dc75b2eae51"
+}

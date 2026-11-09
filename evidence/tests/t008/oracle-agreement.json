@@ -1,0 +1,1076 @@
+{
+  "schemaVersion": "dualchannel.t008-oracle-agreement.v1",
+  "sets": [
+    {
+      "set": "s0",
+      "capturesDir": "evidence/s0/captures",
+      "captures": 64,
+      "totalFacts": 166,
+      "classificationAgreement": "166/166",
+      "multiplicityAgreement": "166/166",
+      "cleanGoldenAgreement": "166/166",
+      "providerBodyCanonicalHashAgreement": "64/64",
+      "classifierSetHash": "77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b",
+      "oracleSetHash": "77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b",
+      "setHashMatches": true,
+      "classifierCounts": {
+        "PRESERVED": 108,
+        "CONFLICTED": 2,
+        "MISSING": 56
+      },
+      "pass": true,
+      "perCapture": [
+        {
+          "capture": "cline-DC-001",
+          "client": "cline",
+          "fixtureId": "DC-001",
+          "facts": 1,
+          "agreed": 1,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-002",
+          "client": "cline",
+          "fixtureId": "DC-002",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-003",
+          "client": "cline",
+          "fixtureId": "DC-003",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-004",
+          "client": "cline",
+          "fixtureId": "DC-004",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-005",
+          "client": "cline",
+          "fixtureId": "DC-005",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-006",
+          "client": "cline",
+          "fixtureId": "DC-006",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-007",
+          "client": "cline",
+          "fixtureId": "DC-007",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-008",
+          "client": "cline",
+          "fixtureId": "DC-008",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-009",
+          "client": "cline",
+          "fixtureId": "DC-009",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-010",
+          "client": "cline",
+          "fixtureId": "DC-010",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-011",
+          "client": "cline",
+          "fixtureId": "DC-011",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-012",
+          "client": "cline",
+          "fixtureId": "DC-012",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-013",
+          "client": "cline",
+          "fixtureId": "DC-013",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-014",
+          "client": "cline",
+          "fixtureId": "DC-014",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-015",
+          "client": "cline",
+          "fixtureId": "DC-015",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-016",
+          "client": "cline",
+          "fixtureId": "DC-016",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-017",
+          "client": "cline",
+          "fixtureId": "DC-017",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-018",
+          "client": "cline",
+          "fixtureId": "DC-018",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-019",
+          "client": "cline",
+          "fixtureId": "DC-019",
+          "facts": 5,
+          "agreed": 5,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-020",
+          "client": "cline",
+          "fixtureId": "DC-020",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-021",
+          "client": "cline",
+          "fixtureId": "DC-021",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-022",
+          "client": "cline",
+          "fixtureId": "DC-022",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-023",
+          "client": "cline",
+          "fixtureId": "DC-023",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-024",
+          "client": "cline",
+          "fixtureId": "DC-024",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-025",
+          "client": "cline",
+          "fixtureId": "DC-025",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-026",
+          "client": "cline",
+          "fixtureId": "DC-026",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-027",
+          "client": "cline",
+          "fixtureId": "DC-027",
+          "facts": 1,
+          "agreed": 1,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-028",
+          "client": "cline",
+          "fixtureId": "DC-028",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-029",
+          "client": "cline",
+          "fixtureId": "DC-029",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-030",
+          "client": "cline",
+          "fixtureId": "DC-030",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-031",
+          "client": "cline",
+          "fixtureId": "DC-031",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-032",
+          "client": "cline",
+          "fixtureId": "DC-032",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-001",
+          "client": "goose",
+          "fixtureId": "DC-001",
+          "facts": 1,
+          "agreed": 1,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-002",
+          "client": "goose",
+          "fixtureId": "DC-002",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-003",
+          "client": "goose",
+          "fixtureId": "DC-003",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-004",
+          "client": "goose",
+          "fixtureId": "DC-004",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-005",
+          "client": "goose",
+          "fixtureId": "DC-005",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-006",
+          "client": "goose",
+          "fixtureId": "DC-006",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-007",
+          "client": "goose",
+          "fixtureId": "DC-007",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-008",
+          "client": "goose",
+          "fixtureId": "DC-008",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-009",
+          "client": "goose",
+          "fixtureId": "DC-009",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-010",
+          "client": "goose",
+          "fixtureId": "DC-010",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-011",
+          "client": "goose",
+          "fixtureId": "DC-011",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-012",
+          "client": "goose",
+          "fixtureId": "DC-012",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-013",
+          "client": "goose",
+          "fixtureId": "DC-013",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-014",
+          "client": "goose",
+          "fixtureId": "DC-014",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-015",
+          "client": "goose",
+          "fixtureId": "DC-015",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-016",
+          "client": "goose",
+          "fixtureId": "DC-016",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-017",
+          "client": "goose",
+          "fixtureId": "DC-017",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-018",
+          "client": "goose",
+          "fixtureId": "DC-018",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-019",
+          "client": "goose",
+          "fixtureId": "DC-019",
+          "facts": 5,
+          "agreed": 5,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-020",
+          "client": "goose",
+          "fixtureId": "DC-020",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-021",
+          "client": "goose",
+          "fixtureId": "DC-021",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-022",
+          "client": "goose",
+          "fixtureId": "DC-022",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-023",
+          "client": "goose",
+          "fixtureId": "DC-023",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-024",
+          "client": "goose",
+          "fixtureId": "DC-024",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-025",
+          "client": "goose",
+          "fixtureId": "DC-025",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-026",
+          "client": "goose",
+          "fixtureId": "DC-026",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-027",
+          "client": "goose",
+          "fixtureId": "DC-027",
+          "facts": 1,
+          "agreed": 1,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-028",
+          "client": "goose",
+          "fixtureId": "DC-028",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-029",
+          "client": "goose",
+          "fixtureId": "DC-029",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-030",
+          "client": "goose",
+          "fixtureId": "DC-030",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-031",
+          "client": "goose",
+          "fixtureId": "DC-031",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-032",
+          "client": "goose",
+          "fixtureId": "DC-032",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        }
+      ],
+      "mismatches": []
+    },
+    {
+      "set": "t009",
+      "capturesDir": "evidence/clients/captures",
+      "captures": 64,
+      "totalFacts": 166,
+      "classificationAgreement": "166/166",
+      "multiplicityAgreement": "166/166",
+      "cleanGoldenAgreement": "166/166",
+      "providerBodyCanonicalHashAgreement": "64/64",
+      "classifierSetHash": "77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b",
+      "oracleSetHash": "77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b",
+      "setHashMatches": true,
+      "classifierCounts": {
+        "PRESERVED": 108,
+        "CONFLICTED": 2,
+        "MISSING": 56
+      },
+      "pass": true,
+      "perCapture": [
+        {
+          "capture": "cline-DC-001",
+          "client": "cline",
+          "fixtureId": "DC-001",
+          "facts": 1,
+          "agreed": 1,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-002",
+          "client": "cline",
+          "fixtureId": "DC-002",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-003",
+          "client": "cline",
+          "fixtureId": "DC-003",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-004",
+          "client": "cline",
+          "fixtureId": "DC-004",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-005",
+          "client": "cline",
+          "fixtureId": "DC-005",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-006",
+          "client": "cline",
+          "fixtureId": "DC-006",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-007",
+          "client": "cline",
+          "fixtureId": "DC-007",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-008",
+          "client": "cline",
+          "fixtureId": "DC-008",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-009",
+          "client": "cline",
+          "fixtureId": "DC-009",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-010",
+          "client": "cline",
+          "fixtureId": "DC-010",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-011",
+          "client": "cline",
+          "fixtureId": "DC-011",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-012",
+          "client": "cline",
+          "fixtureId": "DC-012",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-013",
+          "client": "cline",
+          "fixtureId": "DC-013",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-014",
+          "client": "cline",
+          "fixtureId": "DC-014",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-015",
+          "client": "cline",
+          "fixtureId": "DC-015",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-016",
+          "client": "cline",
+          "fixtureId": "DC-016",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-017",
+          "client": "cline",
+          "fixtureId": "DC-017",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-018",
+          "client": "cline",
+          "fixtureId": "DC-018",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-019",
+          "client": "cline",
+          "fixtureId": "DC-019",
+          "facts": 5,
+          "agreed": 5,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-020",
+          "client": "cline",
+          "fixtureId": "DC-020",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-021",
+          "client": "cline",
+          "fixtureId": "DC-021",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-022",
+          "client": "cline",
+          "fixtureId": "DC-022",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-023",
+          "client": "cline",
+          "fixtureId": "DC-023",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-024",
+          "client": "cline",
+          "fixtureId": "DC-024",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-025",
+          "client": "cline",
+          "fixtureId": "DC-025",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-026",
+          "client": "cline",
+          "fixtureId": "DC-026",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-027",
+          "client": "cline",
+          "fixtureId": "DC-027",
+          "facts": 1,
+          "agreed": 1,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-028",
+          "client": "cline",
+          "fixtureId": "DC-028",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-029",
+          "client": "cline",
+          "fixtureId": "DC-029",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-030",
+          "client": "cline",
+          "fixtureId": "DC-030",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-031",
+          "client": "cline",
+          "fixtureId": "DC-031",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "cline-DC-032",
+          "client": "cline",
+          "fixtureId": "DC-032",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-001",
+          "client": "goose",
+          "fixtureId": "DC-001",
+          "facts": 1,
+          "agreed": 1,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-002",
+          "client": "goose",
+          "fixtureId": "DC-002",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-003",
+          "client": "goose",
+          "fixtureId": "DC-003",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-004",
+          "client": "goose",
+          "fixtureId": "DC-004",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-005",
+          "client": "goose",
+          "fixtureId": "DC-005",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-006",
+          "client": "goose",
+          "fixtureId": "DC-006",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-007",
+          "client": "goose",
+          "fixtureId": "DC-007",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-008",
+          "client": "goose",
+          "fixtureId": "DC-008",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-009",
+          "client": "goose",
+          "fixtureId": "DC-009",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-010",
+          "client": "goose",
+          "fixtureId": "DC-010",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-011",
+          "client": "goose",
+          "fixtureId": "DC-011",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-012",
+          "client": "goose",
+          "fixtureId": "DC-012",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-013",
+          "client": "goose",
+          "fixtureId": "DC-013",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-014",
+          "client": "goose",
+          "fixtureId": "DC-014",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-015",
+          "client": "goose",
+          "fixtureId": "DC-015",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-016",
+          "client": "goose",
+          "fixtureId": "DC-016",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-017",
+          "client": "goose",
+          "fixtureId": "DC-017",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-018",
+          "client": "goose",
+          "fixtureId": "DC-018",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-019",
+          "client": "goose",
+          "fixtureId": "DC-019",
+          "facts": 5,
+          "agreed": 5,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-020",
+          "client": "goose",
+          "fixtureId": "DC-020",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-021",
+          "client": "goose",
+          "fixtureId": "DC-021",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-022",
+          "client": "goose",
+          "fixtureId": "DC-022",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-023",
+          "client": "goose",
+          "fixtureId": "DC-023",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-024",
+          "client": "goose",
+          "fixtureId": "DC-024",
+          "facts": 4,
+          "agreed": 4,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-025",
+          "client": "goose",
+          "fixtureId": "DC-025",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-026",
+          "client": "goose",
+          "fixtureId": "DC-026",
+          "facts": 3,
+          "agreed": 3,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-027",
+          "client": "goose",
+          "fixtureId": "DC-027",
+          "facts": 1,
+          "agreed": 1,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-028",
+          "client": "goose",
+          "fixtureId": "DC-028",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-029",
+          "client": "goose",
+          "fixtureId": "DC-029",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-030",
+          "client": "goose",
+          "fixtureId": "DC-030",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-031",
+          "client": "goose",
+          "fixtureId": "DC-031",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        },
+        {
+          "capture": "goose-DC-032",
+          "client": "goose",
+          "fixtureId": "DC-032",
+          "facts": 2,
+          "agreed": 2,
+          "providerBodyCanonicalSha256Agrees": true
+        }
+      ],
+      "mismatches": []
+    }
+  ],
+  "totalFacts": 332,
+  "pass": true,
+  "mismatches": []
+}

@@ -1,0 +1,90 @@
+=== npm run test:proxy ===
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5373.883946
+EXIT=0
+=== npm run test:capture ===
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 692.769393
+EXIT=0
+=== npm run test:correlation ===
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 210.330894
+EXIT=0
+=== npm run test:redaction ===
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 272.910027
+EXIT=0
+=== npm run test:retention ===
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 267.266078
+EXIT=0
+=== npm run test:path-extractor ===
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 291.805054
+EXIT=0
+=== npm run test:projection ===
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 488.408898
+EXIT=0
+=== npm run test:representations ===
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 153.917645
+EXIT=0
+=== npm run test:classify ===
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 693.24121
+EXIT=0
+=== npm run test:mutations ===
+  DUPLICATE_FACT: 2/2 = 100%
+  REWRITE_VALUE: 2/2 = 100%
+overall: 8/8 mutations detected
+report: /home/hatch/workspace/p018-dualchannel/evidence/tests/t008/mutations.json
+EXIT=0
+=== npm run fixtures:validate ===
+fixtures:validate: 32/32 fixtures pass all checks
+=== fixtures:validate PASS ===
+fixtures:validate: s0 32/32, ajv-schema 32/32, manifest 32/32, hashes 32/32, mutations 8/8
+=== fixtures:validate PASS ===
+EXIT=0
+=== npm run fixtures:coverage ===
+  per-fact expected classification (goose, 83 facts): PRESERVED 26, MISSING 56, DUPLICATED 0, REWRITTEN 0, CONFLICTED 1, EXPECTED_CLIENT_HANDLED 0, CAPTURE_INCOMPLETE 0
+  fixture-level summary (goose): PRESERVED 10, MIXED 7, MISSING 15
+  mutation suite (not counted in the 32): 4 operations x 2 = 8 (see fixtures/mutations/index.json)
+=== fixtures:coverage PASS ===
+EXIT=0
+=== npm run fixtures:hash ===
+  DC-031  6bc3e961571aad31d9c2d2cec1cfeaf0f45b91b15977d0e2fc1f406fb35880e6
+  DC-032  ab8dc15742ff59b6a60bd81e021d286728e0a4cdcba46cf6d1b3974a79ddc3c3
+fixtures:hash: 32/32 fixtures stable across 2 recompute passes and matching field + SHA256SUMS.txt + manifest
+=== fixtures:hash PASS (stable) ===
+EXIT=0
+=== npm run verify:oracle-agreement ===
+canonical Provider-body hash agreement: 64/64
+set canonical hash: classifier=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b oracle=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b match=true
+classifier counts: {"PRESERVED":108,"CONFLICTED":2,"MISSING":56}
+report: /home/hatch/workspace/p018-dualchannel/evidence/tests/t008/oracle-agreement.json
+EXIT=0
+=== python3 oracle/python/oracle_tests.py ===
+  PASS sensitivity/date-outside-env-differs: True
+  PASS norm/does-not-mutate-input: {'model': 'dualchannel-deterministic-v1', 'messages': [{'role': 'user', 'content': 'Call the MCP tool get_fixture with fixture_id DC-001, then reply with the exact value field from the tool result.\n<turn-context>\n<current-time>2026-11-07 23:25:00 +00:00</current-time>\n<working-directory>/home/hatch/workspace/p018-dualchannel</working-directory>\n</turn-context>'}, {'role': 'assistant', 'content': None, 'tool_calls': [{'id': 'call_dc_dc_001', 'type': 'function', 'function': {'name': 'dualchannel-mock__get_fixture', 'arguments': '{"fixture_id":"DC-001"}'}}]}, {'role': 'tool', 'content': 'The synthetic record value is SYNTHETIC-VALUE-001-ALPHA.', 'tool_call_id': 'call_dc_dc_001'}], 'tools': [{'type': 'function', 'function': {'name': 'dualchannel-mock__get_fixture'}}]}
+
+golden tests: 45 passed, 0 failed
+EXIT=0

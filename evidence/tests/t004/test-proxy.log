@@ -1,0 +1,30 @@
+
+> p018-dualchannel@0.1.0 test:proxy
+> npm run build && node --test tests/proxy/*.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ splits frames across arbitrary chunk boundaries, raw bytes preserved (2.369575ms)
+✔ CRLF: content strips CRLF, raw keeps it, hash is over raw (0.348503ms)
+✔ partial frame at end of stream is emitted on flush, flagged, raw kept (0.545177ms)
+✔ oversize frame is emitted with flag, no bytes dropped (0.376916ms)
+✔ oversize frame without a newline is emitted immediately, incomplete (1.056816ms)
+✔ invalid UTF-8: text null, raw bytes preserved, parse error recorded (0.418127ms)
+✔ empty input yields no frames; empty line is a complete empty frame (0.238077ms)
+✔ parseJsonRpc extracts request correlation fields (0.229935ms)
+✔ parseJsonRpc classifies notification, response, error-response (0.345748ms)
+✔ parseJsonRpc records unknown frames and invalid JSON-RPC as capture errors (0.462063ms)
+✔ constructor rejects non-positive maxFrameBytes (0.978488ms)
+✔ pass-through golden (echo server): stdout bytes identical to input, hash equal (1281.114683ms)
+✔ unknown frames / invalid JSON-RPC are recorded as capture errors, not dropped (1277.290786ms)
+✔ pass-through golden (real fixture server): proxy output byte-identical to direct server output (2490.191388ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5252.258057

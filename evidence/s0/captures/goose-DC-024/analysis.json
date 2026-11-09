@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-024",
+  "clientId": "goose",
+  "fixtureSha256": "d2454c2fd774e7b8b9e09633ae1992d62f606e24f261333524534a3767370eb7",
+  "mcpResponseSha256": "f0e5d80bae3cd8ad65029ff3c92f2c920043304500fded74611400709482b8d0",
+  "providerBodySha256": "0d2a4f068e2afb36cad06700b4b3ddba0d0255b69420bc19b4ec2bfdea0b8996",
+  "providerBodyCanonicalSha256": "e98fd552c57aad794e1e81d1f1d599e258cacc8baff17268deb22271a7543ac0",
+  "facts": [
+    {
+      "factId": "sku-024-1",
+      "classification": "MISSING",
+      "expectedValue": "DCF-024-SKU-1",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "qty-024-1",
+      "classification": "MISSING",
+      "expectedValue": 3,
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "sku-024-2",
+      "classification": "MISSING",
+      "expectedValue": "DCF-024-SKU-2",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "total-024",
+      "classification": "MISSING",
+      "expectedValue": 8,
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 4,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 4,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "4/4"
+  },
+  "problems": []
+}

@@ -1,0 +1,30 @@
+
+> p018-dualchannel@0.1.0 test:representations
+> npm run build && node --test tests/analysis/representations.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ strictEqual: number vs numeric string, bool vs number, null, order (1.534962ms)
+✔ json: direct structured comparison at the declared path (1.902023ms)
+✔ json: declared path carries a different value -> different-value (2.055023ms)
+✔ json: number 42 in the payload does not match expected string '42' and vice versa (0.637406ms)
+✔ json-text: a content JSON string carries nested values; a bare scalar string does not (0.802944ms)
+✔ text: substring for strings, standalone tokens for numbers (0.733991ms)
+✔ mirror multiplicity: allowed mirrors are matched, excess is exceeds-allowed (0.458177ms)
+✔ same-valued sibling field is not a second copy (width:1 vs height:1) (0.290415ms)
+✔ image-data: base64 bytes compared by SHA-256, MIME mismatch is different-value (2.014331ms)
+✔ image-placeholder: MIME retained in text counts only when allowed; Goose placeholder has no MIME (0.551157ms)
+✔ null vs missing: explicit null matches, dropped null is absent (0.38675ms)
+✔ optional fact absent in the source: consistent absence vs invented value (0.311086ms)
+✔ source conflict: two source paths, two different carried values (0.389875ms)
+✔ text slot test: filled slot is different-value, empty slot is absent (0.540371ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 146.025197

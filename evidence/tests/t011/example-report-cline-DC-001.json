@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "dualchannel.analysis-report.v1",
+  "reportId": "cline-DC-001",
+  "kind": "capture",
+  "clientId": "cline",
+  "clientVersion": "3.0.74",
+  "fixtureId": "DC-001",
+  "fixtureCategory": "text",
+  "expectedDisposition": "MODEL_VISIBLE",
+  "fixtureSha256": "292c25664db2664add3931936913b403cbd4023471f84056aafefdfe5b5365a5",
+  "sourceTraceHash": "3974d35fc33da7c02a41192b219bbc3af9f521ae41b4b064c1500ea7bfd4aab5",
+  "providerTraceHash": "8d2fe05cdac06b6542662ec71679d6119aadcc98b8bc308b917ccf0a66fd866a",
+  "providerBodyCanonicalSha256": "7b24149c18ec2d8bf153f5bc9bfa7662efcc55f8179e493415a3224b03a52dd3",
+  "analysisSha256": "f8a28c6a1f56e87ecd310afd283ffb98788d96fdd6c41397b57252623df2ad04",
+  "envelopeCanonicalSha256": "3389208fe7e85567e32e2d90aea3539860e0c52678fe46a85a84c51ddb2ab2ca",
+  "sourceRunId": "T009-cline-DC-001-2026-11-08_03-18-47-480",
+  "counts": {
+    "PRESERVED": 1,
+    "MISSING": 0,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "requiredTotal": 1,
+  "preservedRequired": 1,
+  "retentionRate": 1,
+  "predictionAgreement": "1/1",
+  "oracle": {
+    "factsChecked": 1,
+    "agreed": 1,
+    "disagreed": 0,
+    "notChecked": 0,
+    "agreement": "1/1"
+  },
+  "facts": [
+    {
+      "factId": "text-001",
+      "classification": "PRESERVED",
+      "expectedValue": "The synthetic record value is SYNTHETIC-VALUE-001-ALPHA.",
+      "observedValues": [
+        "The synthetic record value is SYNTHETIC-VALUE-001-ALPHA."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "providerPaths": [
+        "$.content[0].text"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[0].text"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "292c25664db2664add3931936913b403cbd4023471f84056aafefdfe5b5365a5",
+      "sourceTraceHash": "3974d35fc33da7c02a41192b219bbc3af9f521ae41b4b064c1500ea7bfd4aab5",
+      "providerTraceHash": "8d2fe05cdac06b6542662ec71679d6119aadcc98b8bc308b917ccf0a66fd866a"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Synthetic fixtures only; no real model, real MCP service, real account or real key involved.",
+    "Local loopback only; no external request was made to produce this report.",
+    "USER_VALUE_NOT_MEASURED: this report proves field-level observation, not market demand.",
+    "Classifications are the T008 deterministic classifier output; this report does not compute classifications.",
+    "Oracle verdicts are the independent Python Oracle's own classifications for the same capture; a DISAGREE means the two implementations differ and must be investigated, never averaged away.",
+    "A low retention rate is an observation about the client, not a failure of this report: the report's job is to observe and classify accurately."
+  ],
+  "reportHash": "1d0772c4710d4c3ae21fe250f63a0b87c78ad41a1753136a0356102cebe12199"
+}

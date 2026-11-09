@@ -1,0 +1,10 @@
+
+    __( O)>  ● new session · openai dualchannel-deterministic-v1
+   \____)    20261108_1 · /home/hatch/workspace/p018-dualchannel
+     L L     goose is ready
+
+  ────────────────────────────────────────
+  ▸ get_fixture dualchannel-mock
+    fixture_id: DC-001
+
+The synthetic record value is SYNTHETIC-VALUE-001-ALPHA.Tool result received for DC-001. DUALCHANNEL-DONE.

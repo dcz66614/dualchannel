@@ -1,0 +1,23 @@
+
+> p018-dualchannel@0.1.0 test:retention
+> npm run build && node --test tests/capture/retention.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json
+
+✔ store writes runs, lists them, and counts files (7.502544ms)
+✔ clearRun deletes only that run; deletion log has relative names only, 0 remaining (4.192679ms)
+✔ clearAll removes the whole store: root gone, scan finds 0 files (1.744577ms)
+✔ path traversal is rejected for run ids and file names (1.037786ms)
+✔ storage path never enters the canonical hash: same envelope, two stores, same hash (2.091568ms)
+✔ store refuses an envelope whose content contains the absolute store path (0.529834ms)
+✔ explicit root is honoured and removed by clearAll; dispose is an alias (0.845028ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 158.88728

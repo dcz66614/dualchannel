@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "dualchannel-mock": {
+      "transport": {
+        "type": "stdio",
+        "command": "node",
+        "args": [
+          "/home/hatch/workspace/p018-dualchannel/scripts/probe/mcp-stub.mjs",
+          "--log",
+          "/home/hatch/workspace/p018-dualchannel/evidence/s0/probe-runs/2026-11-08_00-11-10-145/mcp-requests-cline.jsonl"
+        ]
+      }
+    }
+  }
+}
