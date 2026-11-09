@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-013",
+  "clientId": "cline",
+  "fixtureSha256": "022bc061c1082c3b471d7ae3f52206583f8c31b564975069acf07c0f6b6b1d9c",
+  "mcpResponseSha256": "00cdcedc30d5fe325eafc9a0d21aa0fbe0313229aa34a9c0874a67951e5cdde4",
+  "providerBodySha256": "1bfff2a8be6e0e0632c270c9de4db98591142b0d2dc3d50e2355b18becd6c807",
+  "providerBodyCanonicalSha256": "231314558524275110a94ba242c7ed2bf4c57817b071b9fcf3a59810ed1256d4",
+  "facts": [
+    {
+      "factId": "image-013",
+      "classification": "PRESERVED",
+      "expectedValue": "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5",
+      "observedValues": [
+        "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-id-013",
+      "classification": "PRESERVED",
+      "expectedValue": "IMG-DC-013-A",
+      "observedValues": [
+        "IMG-DC-013-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.image_id"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

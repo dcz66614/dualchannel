@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":3,"error":{"code":-32000,"message":"MCP error -32000: Timeout: tool call cancelled after 5000ms (simulated bounded timeout; server delays 3000ms before replying).","data":{"fixture_id":"DC-032"}}}

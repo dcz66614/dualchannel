@@ -1,0 +1,16 @@
+
+> p018-dualchannel@0.1.0 verify:release
+> node scripts/t013/verify-release.mjs
+
+PASS  git-head — HEAD=d0c512f1fdbcf0d7f0e484dbc8ecc25740c9c4bf
+FAIL  git-worktree-clean — 2 dirty entries:
+M package.json
+?? scripts/t013/
+PASS  source-tree-hash — 165 tracked source/config files, tree-sha256=9547928adf5a59eaa2c3931133a76526b987df9e8a740678aee9779bd5f9657e
+PASS  build — tsc + vite build ok
+FAIL  evidence-no-dummy-key-literal — 191 files contain it, e.g. evidence/clients/captures/cline-DC-001/envelope.json, evidence/clients/captures/cline-DC-002/envelope.json, evidence/clients/captures/cline-DC-003/envelope.json, evidence/clients/captures/cline-DC-004/envelope.json, evidence/clients/captures/cline-DC-005/envelope.json
+PASS  mock-log-authorization-redacted — 224 mock-log lines checked; all Authorization values are <REDACTED>
+FAIL  license-present — LICENSE missing (PROJECT_BOOK §11.3: project license Apache-2.0 suggested)
+FAIL  third-party-notices-present — THIRD_PARTY_NOTICES.md missing (PROJECT_BOOK §9.2 / §11.3: dependency license list)
+
+verify:release: 4/8 checks passed — FAILING: git-worktree-clean, evidence-no-dummy-key-literal, license-present, third-party-notices-present

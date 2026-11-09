@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-015",
+  "clientId": "cline",
+  "fixtureSha256": "0c4b8737322501981e2c5f6494abc1b3155e492d61e8bdc783c7880d9fed72b3",
+  "mcpResponseSha256": "d2bdb33584b4f7e1349963f7da5cbefe10d06989f408b69a245533ee692609ae",
+  "providerBodySha256": "9a24f5e6623ab00cf25279ee8ddf9fc04104d9250433a4dd0d5979888764b9a9",
+  "providerBodyCanonicalSha256": "3f774da7a80c06c167158d3db11d68c4e51c61160b6a0045b2235d246aabe72f",
+  "facts": [
+    {
+      "factId": "caption-015",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-015-CAPTION",
+      "observedValues": [
+        "SYNTHETIC-VALUE-015-CAPTION"
+      ],
+      "multiplicity": 2,
+      "allowedMultiplicity": 2,
+      "providerPaths": [
+        "$.content[0].text",
+        "$.structuredContent.caption"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-015",
+      "classification": "PRESERVED",
+      "expectedValue": "619b0e8b0c8741604b8628c64323444df334846a0dfe13963662586a3603f14c",
+      "observedValues": [
+        "619b0e8b0c8741604b8628c64323444df334846a0dfe13963662586a3603f14c"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-id-015",
+      "classification": "PRESERVED",
+      "expectedValue": "IMG-DC-015-A",
+      "observedValues": [
+        "IMG-DC-015-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.image_id"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

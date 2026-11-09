@@ -1,0 +1,8 @@
+
+> p018-dualchannel@0.1.0 fixtures:validate
+> node scripts/t006/validate.mjs
+
+fixtures:validate: 32/32 fixtures pass all checks
+=== fixtures:validate PASS ===
+fixtures:validate: s0 32/32, ajv-schema 32/32, manifest 32/32, hashes 32/32, mutations 8/8
+=== fixtures:validate PASS ===

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-004",
+  "clientId": "cline",
+  "fixtureSha256": "3efcf679fb4f2bc4a501808fd84d7ca28671c86432d272e743a31c08d508905f",
+  "mcpResponseSha256": "121a053aedd8a3a48a6249392eb1b56e6b0c32f1cc45186eb59a3c32095ff6c8",
+  "providerBodySha256": "b689c4bce055c7448dcb816af5eb3c8a98b8d205f7eb1c6bbb0efe0dd7dc74fe",
+  "providerBodyCanonicalSha256": "63389e3fd904a90545e8a54f4ec02f3802bdde48396a6100db7b5740b19d94a8",
+  "facts": [
+    {
+      "factId": "marker-004",
+      "classification": "PRESERVED",
+      "expectedValue": "Empty-block marker: SYNTHETIC-VALUE-004-MARKER.",
+      "observedValues": [
+        "Empty-block marker: SYNTHETIC-VALUE-004-MARKER."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.content[1].text"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "audience-004",
+      "classification": "PRESERVED",
+      "expectedValue": "user",
+      "observedValues": [
+        "user"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.content[0].annotations.audience[0]"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 1,
+    "preservedRequired": 1,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

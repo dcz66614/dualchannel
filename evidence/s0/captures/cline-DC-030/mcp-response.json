@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":3,"error":{"code":-32601,"message":"MCP error -32601: Method not found: get_fixture is not available for fixture DC-030 (simulated tool-not-found).","data":{"fixture_id":"DC-030"}}}

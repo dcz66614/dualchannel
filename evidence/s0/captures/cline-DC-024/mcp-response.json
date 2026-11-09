@@ -1,0 +1,1 @@
+{"result":{"content":[{"type":"text","text":"Nested items ready."}],"structuredContent":{"items":[{"sku":"DCF-024-SKU-1","qty":3},{"sku":"DCF-024-SKU-2","qty":5}],"total_qty":8},"isError":false},"jsonrpc":"2.0","id":3}

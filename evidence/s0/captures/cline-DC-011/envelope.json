@@ -1,0 +1,46 @@
+{
+  "schemaVersion": "dualchannel.capture.v1",
+  "runId": "T003-cline-DC-011-2026-11-08_03-26-34-319",
+  "fixtureId": "DC-011",
+  "client": {
+    "id": "cline",
+    "version": "3.0.74"
+  },
+  "protocolVersion": "2024-11-05",
+  "mcpTrace": {
+    "requestId": "3",
+    "method": "tools/call",
+    "toolName": "get_fixture",
+    "fixtureId": "DC-011",
+    "rawResponseSha256": "789afdd144dbba4a00cdb53b95ad2efd0ec49e644e4a24c4df582b2cab4d422b",
+    "rawResponseFile": "mcp-response.json",
+    "rawRequestFile": "mcp-request.json",
+    "responseSeen": true
+  },
+  "providerTrace": {
+    "endpoint": "127.0.0.1",
+    "port": 38877,
+    "path": "/v1/chat/completions",
+    "requestIndex": 2,
+    "lastRequestIndex": 3,
+    "containsToolResult": true,
+    "rawBodySha256": "65b3ee2632e3099a433eadfcc60371f8b7b57b13fd54ee3f99beaab3c0eafe5a",
+    "bodyFile": "provider-request.json"
+  },
+  "redaction": {
+    "authorization": "<REDACTED>",
+    "note": "Authorization headers are redacted in the mock log; the only key used is the fixed dummy key (value redacted); no real keys, accounts or user paths are recorded."
+  },
+  "analysisFile": "analysis.json",
+  "clientOutcome": {
+    "mockPort": 38877,
+    "runMs": 3969,
+    "authExit0": true,
+    "mcpAddExit0": true,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false,
+    "runResultSeen": true,
+    "runResultNotError": true
+  }
+}

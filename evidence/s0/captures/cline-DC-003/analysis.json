@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-003",
+  "clientId": "cline",
+  "fixtureSha256": "15fc494d223525a7d3426ced31c365cd1cebf335d4d7545acae5b639430b0ba6",
+  "mcpResponseSha256": "692e02c6abcbaeca309a1dc26c6da8007151476f0e03af0f09a094d1cdeae80a",
+  "providerBodySha256": "d64d906ed03667081b7b8b2ed92cf6328e4273560fafe39fea26a3aeaa648b75",
+  "providerBodyCanonicalSha256": "993ecfae2994f1fde349c8816a7eea754b546fd28941aa8d51412b923858240a",
+  "facts": [
+    {
+      "factId": "text-003-full",
+      "classification": "PRESERVED",
+      "expectedValue": "中文合成记录：SYNTHETIC-VALUE-003-中文，café — naïve — ☃ snowman，标点！！",
+      "observedValues": [
+        "中文合成记录：SYNTHETIC-VALUE-003-中文，café — naïve — ☃ snowman，标点！！"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.content[0].text"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "token-003",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-003-中文",
+      "observedValues": [
+        "SYNTHETIC-VALUE-003-中文"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.content[0].text"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

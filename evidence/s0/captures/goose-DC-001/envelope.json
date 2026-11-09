@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "dualchannel.capture.v1",
+  "runId": "T003-goose-DC-001-2026-11-08_03-26-34-319",
+  "fixtureId": "DC-001",
+  "client": {
+    "id": "goose",
+    "version": "1.57.0"
+  },
+  "protocolVersion": "2025-11-25",
+  "mcpTrace": {
+    "requestId": "3",
+    "method": "tools/call",
+    "toolName": "get_fixture",
+    "fixtureId": "DC-001",
+    "rawResponseSha256": "3974d35fc33da7c02a41192b219bbc3af9f521ae41b4b064c1500ea7bfd4aab5",
+    "rawResponseFile": "mcp-response.json",
+    "rawRequestFile": "mcp-request.json",
+    "responseSeen": true
+  },
+  "providerTrace": {
+    "endpoint": "127.0.0.1",
+    "port": 42977,
+    "path": "/v1/chat/completions",
+    "requestIndex": 3,
+    "lastRequestIndex": 3,
+    "containsToolResult": true,
+    "rawBodySha256": "7d377e01616a9678e031b6cc70cb8c2fd60547bb4872e24bd82f109f57a997ce",
+    "bodyFile": "provider-request.json"
+  },
+  "redaction": {
+    "authorization": "<REDACTED>",
+    "note": "Authorization headers are redacted in the mock log; the only key used is the fixed dummy key (value redacted); no real keys, accounts or user paths are recorded."
+  },
+  "analysisFile": "analysis.json",
+  "clientOutcome": {
+    "mockPort": 42977,
+    "runMs": 1717,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false
+  }
+}

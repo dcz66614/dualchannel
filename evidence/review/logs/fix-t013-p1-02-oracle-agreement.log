@@ -1,0 +1,48 @@
+
+> p018-dualchannel@0.1.0 verify:oracle-agreement
+> npm run build && node scripts/t008/verify-oracle-agreement.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.95s
+
+[s0] running Oracle: python3 oracle/python/oracle.py --verify fixtures/ evidence/s0/captures/
+captures: 64  facts: 166  prediction agreement: 166/166
+  retention cline: 80/81 = 0.988 (32 captures)
+  retention goose: 25/81 = 0.309 (32 captures)
+CANONICAL_SHA256=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b
+
+[s0] captures: 64  facts: 166
+[s0] classification agreement with Oracle: 166/166
+[s0] multiplicity agreement with Oracle: 166/166
+[s0] clean-golden agreement with fixture predictions: 166/166
+[s0] canonical Provider-body hash agreement: 64/64
+[s0] set canonical hash: classifier=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b oracle=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b match=true
+[s0] classifier counts: {"PRESERVED":108,"CONFLICTED":2,"MISSING":56}
+
+[t009] running Oracle: python3 oracle/python/oracle.py --verify fixtures/ evidence/clients/captures/
+captures: 64  facts: 166  prediction agreement: 166/166
+  retention cline: 80/81 = 0.988 (32 captures)
+  retention goose: 25/81 = 0.309 (32 captures)
+CANONICAL_SHA256=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b
+
+[t009] captures: 64  facts: 166
+[t009] classification agreement with Oracle: 166/166
+[t009] multiplicity agreement with Oracle: 166/166
+[t009] clean-golden agreement with fixture predictions: 166/166
+[t009] canonical Provider-body hash agreement: 64/64
+[t009] set canonical hash: classifier=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b oracle=77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b match=true
+[t009] classifier counts: {"PRESERVED":108,"CONFLICTED":2,"MISSING":56}
+
+report: /home/hatch/workspace/p018-dualchannel/evidence/tests/t008/oracle-agreement.json
+overall: s0 PASS / t009 PASS — ALL SETS PASS

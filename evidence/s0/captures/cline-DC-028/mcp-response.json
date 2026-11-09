@@ -1,0 +1,1 @@
+{"result":{"content":[{"type":"text","text":"Error: synthetic structured failure."}],"structuredContent":{"error":{"code":"SYNTHETIC-ERR-028","message":"Synthetic structured failure SYNTHETIC-ERROR-028."}},"isError":true},"jsonrpc":"2.0","id":3}

@@ -1,0 +1,18 @@
+=== re-review: npm run verify:release ===
+
+> p018-dualchannel@0.1.0 verify:release
+> node scripts/t013/verify-release.mjs
+
+PASS  git-head — HEAD=fb83c0fccecdd7745f1ffc3655a3243f04d2a146
+FAIL  git-worktree-clean — 1 dirty entries:
+?? evidence/review/logs/re-review-verify-release.log
+PASS  source-tree-hash — 166 tracked source/config files, tree-sha256=9dabc45e38b3c20cf4e6def10bfa6e3cf4ac652b2886c067ff6dc81aca6dfdda
+PASS  build — tsc + vite build ok
+PASS  evidence-no-dummy-key-literal — 0 files in evidence/ contain the dummy key literal
+PASS  mock-log-authorization-redacted — 224 mock-log lines checked; all Authorization values are <REDACTED>
+PASS  license-present — LICENSE exists
+PASS  third-party-notices-present — THIRD_PARTY_NOTICES.md exists
+PASS  matrix-analysis-is-oracle-output — 64/64 analysis.json are Oracle output
+
+verify:release: 8/9 checks passed — FAILING: git-worktree-clean
+exit=1

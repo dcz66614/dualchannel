@@ -1,0 +1,17 @@
+{"ts":"2026-11-08T03:27:23.908Z","type":"agent_event","event":{"type":"iteration_start","iteration":1}}
+{"ts":"2026-11-08T03:27:24.264Z","type":"agent_event","event":{"type":"usage","inputTokens":0,"outputTokens":0,"totalInputTokens":0,"totalOutputTokens":0,"totalCost":0}}
+{"ts":"2026-11-08T03:27:24.270Z","type":"agent_event","event":{"type":"content_start","contentType":"tool","toolName":"dualchannel-mock__get_fixture","toolCallId":"call_dc_dc_003","input":{"fixture_id":"DC-003"}}}
+{"ts":"2026-11-08T03:27:24.277Z","type":"agent_event","event":{"type":"content_end","contentType":"tool","toolName":"dualchannel-mock__get_fixture","toolCallId":"call_dc_dc_003","output":{"content":[{"type":"text","text":"中文合成记录：SYNTHETIC-VALUE-003-中文，café — naïve — ☃ snowman，标点！！"}],"isError":false},"durationMs":6}}
+{"ts":"2026-11-08T03:27:24.277Z","type":"agent_event","event":{"type":"iteration_end","iteration":1,"hadToolCalls":true,"toolCallCount":1}}
+{"ts":"2026-11-08T03:27:24.278Z","type":"agent_event","event":{"type":"iteration_start","iteration":2}}
+{"ts":"2026-11-08T03:27:24.290Z","type":"agent_event","event":{"type":"content_start","contentType":"text","text":"Tool result received for DC-003. DUALCHANNEL-DONE.","accumulated":"Tool result received for DC-003. DUALCHANNEL-DONE."}}
+{"ts":"2026-11-08T03:27:24.291Z","type":"agent_event","event":{"type":"usage","inputTokens":0,"outputTokens":0,"totalInputTokens":0,"totalOutputTokens":0,"totalCost":0}}
+{"ts":"2026-11-08T03:27:24.292Z","type":"agent_event","event":{"type":"content_end","contentType":"text","text":"Tool result received for DC-003. DUALCHANNEL-DONE."}}
+{"ts":"2026-11-08T03:27:24.293Z","type":"agent_event","event":{"type":"iteration_end","iteration":2,"hadToolCalls":false,"toolCallCount":0}}
+{"ts":"2026-11-08T03:27:24.294Z","type":"agent_event","event":{"type":"iteration_start","iteration":3}}
+{"ts":"2026-11-08T03:27:24.303Z","type":"agent_event","event":{"type":"usage","inputTokens":0,"outputTokens":0,"totalInputTokens":0,"totalOutputTokens":0,"totalCost":0}}
+{"ts":"2026-11-08T03:27:24.304Z","type":"agent_event","event":{"type":"content_start","contentType":"tool","toolName":"submit_and_exit","toolCallId":"call_dc_dc_003_submit","input":{"summary":"Tool get_fixture returned a result for DC-003. Task complete.","verified":true}}}
+{"ts":"2026-11-08T03:27:24.306Z","type":"agent_event","event":{"type":"content_end","contentType":"tool","toolName":"submit_and_exit","toolCallId":"call_dc_dc_003_submit","output":"Submission recorded (verified): Tool get_fixture returned a result for DC-003. Task complete.","durationMs":2}}
+{"ts":"2026-11-08T03:27:24.306Z","type":"agent_event","event":{"type":"iteration_end","iteration":3,"hadToolCalls":true,"toolCallCount":1}}
+{"ts":"2026-11-08T03:27:24.308Z","type":"agent_event","event":{"type":"done","reason":"completed","text":"Submission recorded (verified): Tool get_fixture returned a result for DC-003. Task complete.","iterations":3,"usage":{"inputTokens":0,"outputTokens":0,"totalCost":0}}}
+{"ts":"2026-11-08T03:27:24.564Z","type":"run_result","finishReason":"completed","iterations":3,"usage":{"inputTokens":0,"outputTokens":0,"cacheReadTokens":0,"cacheWriteTokens":0,"totalCost":0},"aggregateUsage":{"inputTokens":0,"outputTokens":0,"cacheReadTokens":0,"cacheWriteTokens":0,"totalCost":0},"durationMs":411,"text":"Submission recorded (verified): Tool get_fixture returned a result for DC-003. Task complete.","model":{"id":"dualchannel-deterministic-v1","provider":"openai-compatible"}}

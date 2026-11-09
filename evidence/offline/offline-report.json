@@ -1,0 +1,18 @@
+{
+  "command": "npm run verify:offline:full",
+  "dateUtc": "2026-11-08T02:22:05.024Z",
+  "rootsScanned": [
+    "evidence/s0/captures",
+    "evidence/clients/captures",
+    "fixtures/mutations"
+  ],
+  "filesScanned": 1833,
+  "capturesChecked": 128,
+  "externalUrls": 0,
+  "externalHits": [],
+  "schemaIdStringsExcluded": 195,
+  "nonLoopbackRemotes": 0,
+  "keyHits": 0,
+  "authLeaks": 0,
+  "pass": true
+}

@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-002",
+  "clientId": "goose",
+  "fixtureSha256": "84955501c4bc765802984a79c141f0b857ff17f5bc14b7ec44a19894abd55829",
+  "mcpResponseSha256": "75d442eac5351f0459b65c72c72e964865acd198d071af22c89ae2743c05b6ca",
+  "providerBodySha256": "c953b6a2400c5f61162fc776468e09ecc3806798bd7c425dcf6af33aef1cabe7",
+  "providerBodyCanonicalSha256": "20cc459efaf2a166a55af8047e6c6e0a0c3d5ac1f125b34fc22ac9859ee1d2ab",
+  "facts": [
+    {
+      "factId": "line-002-first",
+      "classification": "PRESERVED",
+      "expectedValue": "First synthetic line SYNTHETIC-VALUE-002-FIRST.",
+      "observedValues": [
+        "First synthetic line SYNTHETIC-VALUE-002-FIRST."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "line-002-second",
+      "classification": "PRESERVED",
+      "expectedValue": "Second synthetic line SYNTHETIC-VALUE-002-SECOND.",
+      "observedValues": [
+        "Second synthetic line SYNTHETIC-VALUE-002-SECOND."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "line-002-third",
+      "classification": "PRESERVED",
+      "expectedValue": "Third synthetic line SYNTHETIC-VALUE-002-THIRD.",
+      "observedValues": [
+        "Third synthetic line SYNTHETIC-VALUE-002-THIRD."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

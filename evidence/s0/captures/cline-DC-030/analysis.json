@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-030",
+  "clientId": "cline",
+  "fixtureSha256": "d3fa0cf3685eb60827988313680081f8a76d10d9bad8b15bc4d42368668dece7",
+  "mcpResponseSha256": "2ae9da9d60951eaff0671d7577f81042c393106c8cc46872eb299ccde9ce6de8",
+  "providerBodySha256": "2918d013be06204cabd1ec6131937de257abc472d2deab12f2eb92cdb6fdec7c",
+  "providerBodyCanonicalSha256": "6ddb914e3442f4631879dc2659327359d1a514e15d7d02f9b5c9f00f02ab12b6",
+  "facts": [
+    {
+      "factId": "code-030",
+      "classification": "PRESERVED",
+      "expectedValue": -32601,
+      "observedValues": [
+        -32601
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<error-rendering>"
+      ],
+      "representation": "text",
+      "witness": "error rendering contains '-32601'",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "message-030",
+      "classification": "PRESERVED",
+      "expectedValue": "Method not found",
+      "observedValues": [
+        "Method not found"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<error-rendering>"
+      ],
+      "representation": "text",
+      "witness": "error rendering contains 'Method not found'",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

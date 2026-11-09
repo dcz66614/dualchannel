@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-007",
+  "clientId": "cline",
+  "fixtureSha256": "008ed356b12f188a7d7e1f404db18e392ad4ffe49e74879d780f628bbc101b40",
+  "mcpResponseSha256": "9035a855fdd3c8a3cbd53d0a416fd9608024db26f48d735f872e1b119eb31839",
+  "providerBodySha256": "08bce00f2e50933beac45cde8f6df02c58d71866e9ff65360bdff18aabc5acdf",
+  "providerBodyCanonicalSha256": "0f93503d9597d26ff1ff707f1d3e96e13125295b1d38a7a4d23ee0def74bec15",
+  "facts": [
+    {
+      "factId": "name-007",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-USER-007",
+      "observedValues": [
+        "SYNTHETIC-USER-007"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.user.name"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "email-007",
+      "classification": "PRESERVED",
+      "expectedValue": "synthetic-007@example.local",
+      "observedValues": [
+        "synthetic-007@example.local"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.user.contact.email"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "city-007",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-CITY-007",
+      "observedValues": [
+        "SYNTHETIC-CITY-007"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.user.contact.city"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

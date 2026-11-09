@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-028",
+  "clientId": "cline",
+  "fixtureSha256": "e43f35bbffc37ee5687c829f55ed47bfc627cfc048ff5dc136c8027161f211fe",
+  "mcpResponseSha256": "ec459b5844db16fe15c1ac5f782f6a091e622246e20da55b82244313e370e4d3",
+  "providerBodySha256": "13832aab55a7f1f3073917c6acd040d3c2bce17db1a528cb88707001374f9365",
+  "providerBodyCanonicalSha256": "a89e8a59c86bc977dc71e5ef29a89f83f7e1cb351c84e4213557d9f80036937f",
+  "facts": [
+    {
+      "factId": "code-028",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-ERR-028",
+      "observedValues": [
+        "SYNTHETIC-ERR-028"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.error.code"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "message-028",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-ERROR-028",
+      "observedValues": [
+        "SYNTHETIC-ERROR-028"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.error.message"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

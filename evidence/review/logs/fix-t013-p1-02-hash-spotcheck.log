@@ -1,0 +1,9 @@
+evidence/clients/captures/cline-DC-001: rawHashes=OK canonical=match noteClean=true
+evidence/clients/captures/goose-DC-025: rawHashes=OK canonical=match noteClean=true
+evidence/clients/captures/cline-DC-029: rawHashes=OK canonical=match noteClean=true
+evidence/clients/captures/goose-DC-032: rawHashes=OK canonical=match noteClean=true
+evidence/s0/captures/cline-DC-001: rawHashes=OK canonical=n/a (S0 envelope carries no canonicalSha256 field, same as HEAD) noteClean=true
+evidence/s0/captures/goose-DC-025: rawHashes=OK canonical=n/a (S0 envelope carries no canonicalSha256 field, same as HEAD) noteClean=true
+evidence/s0/captures/cline-DC-029: rawHashes=OK canonical=n/a (S0 envelope carries no canonicalSha256 field, same as HEAD) noteClean=true
+evidence/s0/captures/goose-DC-032: rawHashes=OK canonical=n/a (S0 envelope carries no canonicalSha256 field, same as HEAD) noteClean=true
+SPOTCHECK: rawHashes 8/8 OK; canonicalStoredMatch 4/4 (clients set only)

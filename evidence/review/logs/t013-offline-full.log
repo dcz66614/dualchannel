@@ -1,0 +1,14 @@
+
+> p018-dualchannel@0.1.0 verify:offline:full
+> node scripts/t012/verify-offline-full.mjs
+
+  scanned evidence/s0/captures: 864 files
+  scanned evidence/clients/captures: 928 files
+  scanned fixtures/mutations: 41 files
+  [OK ] external URLs (non-loopback, excl. json-schema.org dialect ids) — externalUrls=0
+  [OK ] non-loopback Mock remotes — nonLoopbackRemotes=0
+  [OK ] real API key patterns (sk-...) — keyHits=0
+  [OK ] Authorization leaks — authLeaks=0
+  files scanned: 1833; captures checked: 128; json-schema.org dialect ids excluded: 195
+
+=== verify:offline:full PASS (external successful requests: 0) ===

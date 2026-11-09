@@ -1,0 +1,1 @@
+{"result":{"content":[{"type":"text","text":"Nested record ready."}],"structuredContent":{"user":{"name":"SYNTHETIC-USER-007","id":"DCF-007-U1","contact":{"email":"synthetic-007@example.local","city":"SYNTHETIC-CITY-007"}}},"isError":false},"jsonrpc":"2.0","id":3}

@@ -1,0 +1,22 @@
+{
+  "client": "cline",
+  "fixtureId": "DC-003",
+  "runId": "T003-cline-DC-003-2026-11-08_03-26-34-319",
+  "captureDir": "evidence/s0/captures/cline-DC-003",
+  "linkable": true,
+  "wallMs": 13260,
+  "mcpResponseSeen": true,
+  "providerContainsToolResult": true,
+  "providerChatCompletions": 3,
+  "clientOutcome": {
+    "mockPort": 34469,
+    "runMs": 4569,
+    "authExit0": true,
+    "mcpAddExit0": true,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false,
+    "runResultSeen": true,
+    "runResultNotError": true
+  }
+}

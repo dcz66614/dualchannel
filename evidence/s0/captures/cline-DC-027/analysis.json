@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-027",
+  "clientId": "cline",
+  "fixtureSha256": "5595e8a0ff732ff4e145ff714c417a16155f6a1bee8d33f4d0c42f8f685f73ac",
+  "mcpResponseSha256": "2adee544c5a8bd0ea89f9e2ebbac04963dc28ca353aed054198665db509a9133",
+  "providerBodySha256": "44df1657aa5b96e135fdb913815fbca9bef487594c0929cd919f27ab1c8f3545",
+  "providerBodyCanonicalSha256": "49e3262f932e3ca2110e73d3c5698da2682a3efc333b983262655240814a6a48",
+  "facts": [
+    {
+      "factId": "error-027",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-ERROR-027",
+      "observedValues": [
+        "SYNTHETIC-ERROR-027"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.content[0].text"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 1,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 1,
+    "preservedRequired": 1,
+    "retentionRate": 1.0,
+    "predictionAgreement": "1/1"
+  },
+  "problems": []
+}

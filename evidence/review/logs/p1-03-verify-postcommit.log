@@ -1,0 +1,24 @@
+command: npm run verify:release
+commit: 82a0594e048fac727a06dc883d513795960d7d4a (82a0594 T014 evidence supplement: raw logs (verify:release 9/9 x2 + verify-freeze 4/4) + git bundle for R3)
+tree_at_run: clean
+date_utc: 2026-11-08T05:10:34Z
+purpose: post-commit verify:release run (covers FIX-P1-03 post-commit state; tree contains fb83c0f unchanged)
+note: original /tmp log was lost in VM restarts; this is a faithful re-run on the frozen tree
+--- stdout+stderr ---
+
+> p018-dualchannel@0.1.0 verify:release
+> node scripts/t013/verify-release.mjs
+
+PASS  git-head — HEAD=82a0594e048fac727a06dc883d513795960d7d4a
+PASS  git-worktree-clean — clean
+PASS  source-tree-hash — 167 tracked source/config files, tree-sha256=84d53b154a24068d67e1b8f899b96e06ec5ba9e22dbf459661c1c7d7a76c8616
+PASS  build — tsc + vite build ok
+PASS  evidence-no-dummy-key-literal — 0 files in evidence/ contain the dummy key literal
+PASS  mock-log-authorization-redacted — 224 mock-log lines checked; all Authorization values are <REDACTED>
+PASS  license-present — LICENSE exists
+PASS  third-party-notices-present — THIRD_PARTY_NOTICES.md exists
+PASS  matrix-analysis-is-oracle-output — 64/64 analysis.json are Oracle output
+
+verify:release: 9/9 checks passed
+exit_code: 0
+date_utc_end: 2026-11-08T05:10:34Z

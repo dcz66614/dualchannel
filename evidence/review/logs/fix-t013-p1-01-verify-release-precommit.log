@@ -1,0 +1,25 @@
+
+> p018-dualchannel@0.1.0 verify:release
+> node scripts/t013/verify-release.mjs
+
+PASS  git-head — HEAD=e4171a3f70aa86b4ff892df58a91542f5f92d7b6
+FAIL  git-worktree-clean — 457 dirty entries:
+M evidence/clients/captures/cline-DC-001/cline-mcp-settings.json
+ M evidence/clients/captures/cline-DC-001/cline-providers.redacted.json
+ M evidence/clients/captures/cline-DC-001/cline-run.stdout
+ M evidence/clients/captures/cline-DC-001/envelope.json
+ M evidence/clients/captures/cline-DC-001/mock-requests-cline.jsonl
+ M evidence/clients/captures/cline-DC-001/proxy/mcp-trace.jsonl
+ M evidence/clients/captures/cline-DC-001/summary.json
+ M evidence/clients/captures/cline-DC-002/cline-mcp-settings.json
+ M evidence/clients/captures/cline-DC-002/cline-providers.redacted.json
+ M evidence/clients/captures/cline-DC-002/cline-run.stdout
+PASS  source-tree-hash — 166 tracked source/config files, tree-sha256=e1007d709fd77c536a399fa69fb031ed0017fbbd650c1d7c529a660fa2008382
+PASS  build — tsc + vite build ok
+FAIL  evidence-no-dummy-key-literal — 192 files contain it, e.g. evidence/clients/captures/cline-DC-001/envelope.json, evidence/clients/captures/cline-DC-002/envelope.json, evidence/clients/captures/cline-DC-003/envelope.json, evidence/clients/captures/cline-DC-004/envelope.json, evidence/clients/captures/cline-DC-005/envelope.json
+PASS  mock-log-authorization-redacted — 224 mock-log lines checked; all Authorization values are <REDACTED>
+FAIL  license-present — LICENSE missing (PROJECT_BOOK §11.3: project license Apache-2.0 suggested)
+FAIL  third-party-notices-present — THIRD_PARTY_NOTICES.md missing (PROJECT_BOOK §9.2 / §11.3: dependency license list)
+PASS  matrix-analysis-is-oracle-output — 64/64 analysis.json are Oracle output
+
+verify:release: 5/9 checks passed — FAILING: git-worktree-clean, evidence-no-dummy-key-literal, license-present, third-party-notices-present

@@ -1,0 +1,17 @@
+command: python3 scripts/t014/verify-freeze.py
+commit: 82a0594e048fac727a06dc883d513795960d7d4a (82a0594 T014 evidence supplement: raw logs (verify:release 9/9 x2 + verify-freeze 4/4) + git bundle for R3)
+tree_at_run: clean
+freeze_commit: 149a7fe78b24e271db29fc392df88cd20c9d36e7
+date_utc: 2026-11-08T05:10:34Z
+purpose: T014 freeze verification (source.zip vs freeze commit byte comparison, manifest match, SHA256SUMS match, dist.zip vs dist/ byte comparison)
+note: original run was not saved as a file; this is a faithful re-run on the frozen tree
+--- stdout+stderr ---
+freeze commit: 149a7fe78b24e271db29fc392df88cd20c9d36e7
+PASS  source.zip: 2573 files, byte-identical to freeze commit
+PASS  source-manifest.csv: 2573 rows match source.zip exactly
+PASS  SHA256SUMS.txt: 9 entries match files on disk
+PASS  dist.zip: 28 files, byte-identical to dist/ on disk
+
+verify-freeze: ALL CHECKS PASS
+exit_code: 0
+date_utc_end: 2026-11-08T05:10:34Z
