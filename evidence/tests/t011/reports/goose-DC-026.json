@@ -1,0 +1,157 @@
+{
+  "schemaVersion": "dualchannel.analysis-report.v1",
+  "reportId": "goose-DC-026",
+  "kind": "capture",
+  "clientId": "goose",
+  "clientVersion": "1.57.0",
+  "fixtureId": "DC-026",
+  "fixtureCategory": "structured",
+  "expectedDisposition": "MODEL_VISIBLE",
+  "fixtureSha256": "bcb3fa6f4cb3972da8811e7ec8da036536f16d3f4b4596e9fc11ee3b1afeb5cf",
+  "sourceTraceHash": "791e6cd657da0274df3ac8ebd20c43f96c8896faa13bbeb86b704a169efe0bdc",
+  "providerTraceHash": "f46443036366a93a79f92b267b97ae7ecdbd9ea87e2ffbf29fea4d589701207e",
+  "providerBodyCanonicalSha256": "4bafd49a3c84508e5955fcf6a26aaadbfb1380b2a0d8387006234a188704cd41",
+  "analysisSha256": "c05d0a381deae16328b8380e6b2692d96d43e9ed2b9cde79886a74fddf4c22a6",
+  "envelopeCanonicalSha256": "397880c755271d77f51a819b4680ee8d335dc80eb66b16fd06900009fe0706a8",
+  "sourceRunId": "T009-goose-DC-026-2026-11-08_03-18-47-480",
+  "counts": {
+    "PRESERVED": 2,
+    "MISSING": 1,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "requiredTotal": 3,
+  "preservedRequired": 2,
+  "retentionRate": 0.6666666666666666,
+  "predictionAgreement": "3/3",
+  "oracle": {
+    "factsChecked": 3,
+    "agreed": 3,
+    "disagreed": 0,
+    "notChecked": 0,
+    "agreement": "3/3"
+  },
+  "facts": [
+    {
+      "factId": "id-026",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-026-A",
+      "observedValues": [
+        "DCF-026-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.id"
+      ],
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text",
+          "mcp-response.json:$.structuredContent.id"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (flattened text)"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "bcb3fa6f4cb3972da8811e7ec8da036536f16d3f4b4596e9fc11ee3b1afeb5cf",
+      "sourceTraceHash": "791e6cd657da0274df3ac8ebd20c43f96c8896faa13bbeb86b704a169efe0bdc",
+      "providerTraceHash": "f46443036366a93a79f92b267b97ae7ecdbd9ea87e2ffbf29fea4d589701207e"
+    },
+    {
+      "factId": "mirror-count-026",
+      "classification": "MISSING",
+      "expectedValue": 2,
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.mirror_count"
+      ],
+      "providerPaths": [],
+      "representation": "none",
+      "witness": "expected value absent from the provider request",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.mirror_count"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (inspected; no matching value)"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "MISSING",
+      "oracleMultiplicity": 0,
+      "fixtureSha256": "bcb3fa6f4cb3972da8811e7ec8da036536f16d3f4b4596e9fc11ee3b1afeb5cf",
+      "sourceTraceHash": "791e6cd657da0274df3ac8ebd20c43f96c8896faa13bbeb86b704a169efe0bdc",
+      "providerTraceHash": "f46443036366a93a79f92b267b97ae7ecdbd9ea87e2ffbf29fea4d589701207e"
+    },
+    {
+      "factId": "value-026",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-026-A",
+      "observedValues": [
+        "SYNTHETIC-VALUE-026-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.value"
+      ],
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text",
+          "mcp-response.json:$.structuredContent.value"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (flattened text)"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "bcb3fa6f4cb3972da8811e7ec8da036536f16d3f4b4596e9fc11ee3b1afeb5cf",
+      "sourceTraceHash": "791e6cd657da0274df3ac8ebd20c43f96c8896faa13bbeb86b704a169efe0bdc",
+      "providerTraceHash": "f46443036366a93a79f92b267b97ae7ecdbd9ea87e2ffbf29fea4d589701207e"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Synthetic fixtures only; no real model, real MCP service, real account or real key involved.",
+    "Local loopback only; no external request was made to produce this report.",
+    "USER_VALUE_NOT_MEASURED: this report proves field-level observation, not market demand.",
+    "Classifications are the T008 deterministic classifier output; this report does not compute classifications.",
+    "Oracle verdicts are the independent Python Oracle's own classifications for the same capture; a DISAGREE means the two implementations differ and must be investigated, never averaged away.",
+    "A low retention rate is an observation about the client, not a failure of this report: the report's job is to observe and classify accurately."
+  ],
+  "reportHash": "9b8e0d523f128be29a6fd63ce261464ec6fe4a5de0eae6d500124d1257f0f042"
+}

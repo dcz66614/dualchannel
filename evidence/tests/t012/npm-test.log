@@ -1,0 +1,504 @@
+===== test:proxy (exit=0, wallMs=16321) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:proxy
+> npm run build && node --test tests/proxy/*.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 3.01s
+✔ splits frames across arbitrary chunk boundaries, raw bytes preserved (2.514443ms)
+✔ CRLF: content strips CRLF, raw keeps it, hash is over raw (0.356786ms)
+✔ partial frame at end of stream is emitted on flush, flagged, raw kept (0.529856ms)
+✔ oversize frame is emitted with flag, no bytes dropped (0.376755ms)
+✔ oversize frame without a newline is emitted immediately, incomplete (1.024808ms)
+✔ invalid UTF-8: text null, raw bytes preserved, parse error recorded (0.427411ms)
+✔ empty input yields no frames; empty line is a complete empty frame (0.286099ms)
+✔ parseJsonRpc extracts request correlation fields (0.245579ms)
+✔ parseJsonRpc classifies notification, response, error-response (0.436185ms)
+✔ parseJsonRpc records unknown frames and invalid JSON-RPC as capture errors (0.502714ms)
+✔ constructor rejects non-positive maxFrameBytes (0.705048ms)
+✔ pass-through golden (echo server): stdout bytes identical to input, hash equal (1279.601434ms)
+✔ unknown frames / invalid JSON-RPC are recorded as capture errors, not dropped (1275.884687ms)
+✔ pass-through golden (real fixture server): proxy output byte-identical to direct server output (2503.698814ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5237.029699
+--- stderr ---
+
+===== test:capture (exit=0, wallMs=7512) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:capture
+> npm run build && node --test tests/capture/*.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.85s
+✔ envelope records raw hashes that recompute from the exact bytes (4.617219ms)
+✔ request id correlates MCP request/response with the Provider request (0.49953ms)
+✔ canonical hash excludes runId, ports, timings and absolute paths (0.612289ms)
+✔ canonical hash is deterministic across key order and repeated builds (0.472519ms)
+✔ redaction summary never contains a secret value (0.523406ms)
+✔ capture errors are carried in the envelope and affect the canonical hash (0.433ms)
+✔ hash check detects a tampered provider body file (0.546801ms)
+✔ missing MCP response / provider still builds a well-formed envelope (2.587183ms)
+✔ raw bytes hashed as bytes: invalid UTF-8 provider body keeps its hash (0.777066ms)
+✔ stable key: same five fields give the same key, any field change changes it (2.333863ms)
+✔ missing request id is explicitly flagged, never silently linked (0.443065ms)
+✔ missing tool name / fixture / run / client each get their own status (0.24627ms)
+✔ duplicate request id: registry flags every sharing entry, none stays linked (0.436084ms)
+✔ missing request ids group together but stay unlinked (no guessed pairing) (0.248032ms)
+✔ matchSides: matched only when both ids present and equal (0.245167ms)
+✔ S0 capture set: all 64 combinations correlate with stable, distinct, linked keys (94.944023ms)
+✔ canary sweep: Bearer api-key and token canaries leave 0 residuals (4.342877ms)
+✔ redaction is irreversible replacement, not deletion: names stay, values are <REDACTED> (0.744347ms)
+✔ fixed dummy key is redacted wherever it appears in text and bodies (0.44693ms)
+✔ redactHeaders: array values keep their length, each element redacted (0.376815ms)
+✔ redactText: Bearer/Basic schemes, assignments, paths and env values are scrubbed (0.424488ms)
+✔ redactText: envValuesToScrub only keeps values of length >= 8 (0.444316ms)
+✔ redactValue: deep objects, arrays and non-string scalars (0.269054ms)
+✔ isSensitiveName covers Authorization / api-key / token families, not ordinary names (0.168082ms)
+✔ summarizeRedaction never contains a secret value (0.824658ms)
+✔ non-JSON provider body is scrubbed as text; hashes and model text survive (0.480932ms)
+✔ store writes runs, lists them, and counts files (5.706203ms)
+✔ clearRun deletes only that run; deletion log has relative names only, 0 remaining (1.971228ms)
+✔ clearAll removes the whole store: root gone, scan finds 0 files (1.438689ms)
+✔ path traversal is rejected for run ids and file names (0.954512ms)
+✔ storage path never enters the canonical hash: same envelope, two stores, same hash (1.724909ms)
+✔ store refuses an envelope whose content contains the absolute store path (0.48019ms)
+✔ explicit root is honoured and removed by clearAll; dispose is an alias (0.600561ms)
+ℹ tests 33
+ℹ suites 0
+ℹ pass 33
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 458.300694
+--- stderr ---
+
+===== test:correlation (exit=0, wallMs=6696) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:correlation
+> npm run build && node --test tests/capture/correlation.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.68s
+✔ stable key: same five fields give the same key, any field change changes it (2.447783ms)
+✔ missing request id is explicitly flagged, never silently linked (0.428493ms)
+✔ missing tool name / fixture / run / client each get their own status (0.239359ms)
+✔ duplicate request id: registry flags every sharing entry, none stays linked (0.441223ms)
+✔ missing request ids group together but stay unlinked (no guessed pairing) (0.222915ms)
+✔ matchSides: matched only when both ids present and equal (0.237827ms)
+✔ S0 capture set: all 64 combinations correlate with stable, distinct, linked keys (4.534195ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 133.473394
+--- stderr ---
+
+===== test:redaction (exit=0, wallMs=6316) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:redaction
+> npm run build && node --test tests/capture/redaction.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.55s
+✔ canary sweep: Bearer api-key and token canaries leave 0 residuals (3.609647ms)
+✔ redaction is irreversible replacement, not deletion: names stay, values are <REDACTED> (0.596966ms)
+✔ fixed dummy key is redacted wherever it appears in text and bodies (0.336595ms)
+✔ redactHeaders: array values keep their length, each element redacted (0.267191ms)
+✔ redactText: Bearer/Basic schemes, assignments, paths and env values are scrubbed (0.291177ms)
+✔ redactText: envValuesToScrub only keeps values of length >= 8 (0.200731ms)
+✔ redactValue: deep objects, arrays and non-string scalars (0.263756ms)
+✔ isSensitiveName covers Authorization / api-key / token families, not ordinary names (0.211097ms)
+✔ summarizeRedaction never contains a secret value (0.343185ms)
+✔ non-JSON provider body is scrubbed as text; hashes and model text survive (0.481343ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 129.11273
+--- stderr ---
+
+===== test:retention (exit=0, wallMs=6975) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:retention
+> npm run build && node --test tests/capture/retention.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 2.06s
+✔ store writes runs, lists them, and counts files (5.546884ms)
+✔ clearRun deletes only that run; deletion log has relative names only, 0 remaining (3.270338ms)
+✔ clearAll removes the whole store: root gone, scan finds 0 files (1.352991ms)
+✔ path traversal is rejected for run ids and file names (0.976505ms)
+✔ storage path never enters the canonical hash: same envelope, two stores, same hash (1.666321ms)
+✔ store refuses an envelope whose content contains the absolute store path (0.461442ms)
+✔ explicit root is honoured and removed by clearAll; dispose is an alias (0.563826ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 264.182901
+--- stderr ---
+
+===== test:path-extractor (exit=0, wallMs=10184) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:path-extractor
+> npm run build && node --test tests/analysis/path-extractor.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 2.13s
+✔ plain paths: nested objects, arrays, indexes (2.766872ms)
+✔ null is found, never missing; missing keys and out-of-range indexes are missing (0.336335ms)
+✔ number vs numeric string are different values at extraction time (0.460471ms)
+✔ Unicode keys: dot form and bracket-quoted form both work (0.431608ms)
+✔ array order is significant: [0] and [1] are different facts (0.193941ms)
+✔ unresolved: malformed paths, unsupported constructs, traversal through scalars (0.341563ms)
+✔ extractAll: wildcard and recursive descent, minimal implementation (1.422334ms)
+✔ renderPath round-trips parse for plain and quoted paths (0.340281ms)
+✔ listLeaves: sorted keys, deterministic, null is a leaf (0.595264ms)
+✔ every fixture sourcePath parses and extracts from its own mcpResponse (23.053547ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 168.097485
+--- stderr ---
+
+===== test:projection (exit=0, wallMs=11841) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:projection
+> npm run build && node --test tests/analysis/projection.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 3.13s
+✔ projection contracts are frozen and independent (1.332129ms)
+✔ all 64 S0 captures project to exactly one tool message with the contracted form (274.623379ms)
+✔ Cline DC-019: all five structured facts extract as matched JSON (4.001005ms)
+✔ Goose DC-019: structured facts are honestly absent, not reconstructed (2.355264ms)
+✔ Cline DC-013: image fact matches by data SHA-256; Goose DC-013: image honestly absent (3.068364ms)
+✔ DC-025: source conflict is flagged on both clients before any provider check (1.388033ms)
+✔ DC-029/030/032: protocol-error facts extract from both clients' error renderings (2.02578ms)
+✔ DC-021/DC-026: declared mirrors are matched at the contract multiplicity on both clients (2.024999ms)
+✔ DC-023: explicit null is matched on Cline and absent on Goose; optional absence is consistent (1.263566ms)
+✔ every fact of every capture extracts to a defined outcome (no crash, no undefined status) (26.209483ms)
+✔ projection of a body without tool messages reports the problem instead of guessing (0.325048ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 452.346419
+--- stderr ---
+
+===== test:representations (exit=0, wallMs=6394) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:representations
+> npm run build && node --test tests/analysis/representations.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.59s
+✔ strictEqual: number vs numeric string, bool vs number, null, order (1.660162ms)
+✔ json: direct structured comparison at the declared path (1.950797ms)
+✔ json: declared path carries a different value -> different-value (1.418188ms)
+✔ json: number 42 in the payload does not match expected string '42' and vice versa (0.641082ms)
+✔ json-text: a content JSON string carries nested values; a bare scalar string does not (0.94667ms)
+✔ text: substring for strings, standalone tokens for numbers (0.81289ms)
+✔ mirror multiplicity: allowed mirrors are matched, excess is exceeds-allowed (1.849595ms)
+✔ same-valued sibling field is not a second copy (width:1 vs height:1) (0.48666ms)
+✔ image-data: base64 bytes compared by SHA-256, MIME mismatch is different-value (0.897868ms)
+✔ image-placeholder: MIME retained in text counts only when allowed; Goose placeholder has no MIME (0.581392ms)
+✔ null vs missing: explicit null matches, dropped null is absent (0.498909ms)
+✔ optional fact absent in the source: consistent absence vs invented value (0.364016ms)
+✔ source conflict: two source paths, two different carried values (0.463526ms)
+✔ text slot test: filled slot is different-value, empty slot is absent (0.540581ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 150.881199
+--- stderr ---
+
+===== test:classify (exit=0, wallMs=6515) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:classify
+> npm run build && node --test tests/analysis/classify.test.mjs tests/analysis/canonicalize.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.67s
+✔ canonicalJson sorts keys recursively and is insensitive to key order (1.27244ms)
+✔ stripVolatile removes runId / timestamps / ports / PIDs, keeps evidence hashes (1.458489ms)
+✔ normalizeProviderBodyText applies N1–N6 and leaves fact content alone (1.275444ms)
+✔ normalizeProviderBody deep-copies, normalizes only string leaves, never mutates input (0.697486ms)
+✔ providerBodyCanonicalSha256 is stable when only a timestamp differs (1.323176ms)
+✔ canonicalAnalysis sorts facts by factId and canonicalHash is order-stable (0.610997ms)
+✔ canonicalSetHash is order-stable across captures (55.641712ms)
+✔ PRESERVED: structured fact at a declared JSON path (Cline form) (8.257382ms)
+✔ MISSING: JSON payload without structuredContent (Cline form) (1.9791ms)
+✔ MISSING: text form without the value (Goose form) (1.01956ms)
+✔ PRESERVED: text fact present in flattened text (Goose form) (0.378488ms)
+✔ REWRITTEN: declared JSON path holds a different value (incl. number-vs-string type change) (0.557537ms)
+✔ REWRITTEN: text slot filled with a different token; MISSING: slot left empty (0.809865ms)
+✔ DUPLICATED: value copied to an extra provider path; PRESERVED: declared mirror within the allowed count (0.993131ms)
+✔ CONFLICTED (source): DC-025 real captures — source conflict recorded separately, never merged (2.278209ms)
+✔ CONFLICTED (client): Provider carries two different values while the source agrees with itself (0.553792ms)
+✔ EXPECTED_CLIENT_HANDLED: no post-tool request + disposition says so (0.429074ms)
+✔ CAPTURE_INCOMPLETE: no post-tool request while MODEL_VISIBLE; null body; null source (0.626781ms)
+✔ CAPTURE_INCOMPLETE: required fact whose declared source path cannot be resolved (3.960634ms)
+✔ optional fact: consistent absence is PRESERVED, an invented value is REWRITTEN (3.573523ms)
+✔ protocol-error trap: DC-029/030/032 sourcePaths are raw-response-relative — all facts PRESERVED on both clients (2.377718ms)
+✔ declared-path audit: a rewrite inside a JSON-text mirror is CONFLICTED (MUT-CONFLICT-002) (13.990336ms)
+✔ every anomaly carries a field path and an original evidence location (23.841038ms)
+✔ determinism: classifying the same capture twice gives byte-identical canonical output (1.795084ms)
+✔ clean golden false positives: all 166 facts on the 64 real captures match the fixture prediction (0 false positives) (35.55017ms)
+✔ classifyFactForClient maps each MatchOutcome status to exactly one class (0.43971ms)
+✔ providerEvidenceLocation names pathless forms explicitly (0.104326ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 314.639421
+--- stderr ---
+
+===== test:report (exit=0, wallMs=6268) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:report
+> npm run build && node --test tests/analysis/report.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.47s
+✔ synthetic build: §7.3 fact fields, hashes, oracle verdicts, deterministic reportId (5.461035ms)
+✔ oracle verdict: NOT_CHECKED when the Oracle has no fact; multiplicity mismatch is DISAGREE (0.559539ms)
+✔ JSON round-trip: serialize -> parse -> every field identical (7.119575ms)
+✔ parse rejects wrong schema, wrong kind, missing fields, malformed evidence (1.701273ms)
+✔ report hash: independent recompute matches; any tamper breaks it (7.344402ms)
+✔ Markdown: standalone-readable, every fact/classification/value/evidence location/hash present (2.553652ms)
+✔ evidence hashes: recomputed from raw bytes; tampered bytes detected (4.889407ms)
+✔ redaction guard: dummy key or absolute path in inputs refuses to build (1.315714ms)
+✔ real captures: all 64 build, oracle agreement 166/166, hashes verify (167.156973ms)
+✔ matrix report: aggregates 64 combos, sorted, hash verifies, tamper breaks it (35.629008ms)
+✔ templates: skeleton shapes match the generator output (no silent drift) (1.398639ms)
+✔ error capture (goose-DC-027): builds with EXPECTED/real classes and evidence locations (0.654943ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 384.093782
+--- stderr ---
+
+===== test:ui (exit=0, wallMs=1709) =====
+--- stdout ---
+
+> p018-dualchannel@0.1.0 test:ui
+> vitest run -c vitest.config.ts
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.12 [39m[90m/home/hatch/workspace/p018-dualchannel[39m
+
+ [32m✓[39m tests/ui/render.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[32m 27[2mms[22m[39m
+ [32m✓[39m tests/ui/api.test.ts [2m([22m[2m8 tests[22m[2m)[22m[33m 303[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m2 passed[39m[22m[90m (2)[39m
+[2m      Tests [22m [1m[32m11 passed[39m[22m[90m (11)[39m
+[2m   Start at [22m 02:29:22
+[2m   Duration [22m 876ms[2m (transform 426ms, setup 0ms, import 647ms, tests 330ms, environment 0ms)[22m
+
+--- stderr ---
+
+===== oracle_tests.py (exit=0, wallMs=107) =====
+--- stdout ---
+  PASS preserved/json/count: PRESERVED
+  PASS preserved/json/value: PRESERVED
+  PASS missing/json/count: MISSING
+  PASS missing/json/value: MISSING
+  PASS missing/text/value: MISSING
+  PASS preserved/text/token: PRESERVED
+  PASS duplicated/json: DUPLICATED
+  PASS duplicated/text: DUPLICATED
+  PASS preserved/mirror-allowed-2: PRESERVED
+  PASS rewritten/json/count-2-to-3: REWRITTEN
+  PASS rewritten/text/slot-filled: REWRITTEN
+  PASS missing/text/slot-empty: MISSING
+  PASS missing/text/whole-block-dropped: MISSING
+  PASS rewritten/text/whole-block-replaced: REWRITTEN
+  PASS conflicted/source: CONFLICTED
+  PASS conflicted/source/goose: CONFLICTED
+  PASS conflicted/provider: CONFLICTED
+  PASS expected-client-handled: EXPECTED_CLIENT_HANDLED
+  PASS capture-incomplete: CAPTURE_INCOMPLETE
+  PASS preserved/number-42: PRESERVED
+  PASS preserved/string-42: PRESERVED
+  PASS rewritten/number-to-string: REWRITTEN
+  PASS preserved/explicit-null: PRESERVED
+  PASS missing/null-dropped: MISSING
+  PASS preserved/optional-absent: PRESERVED
+  PASS rewritten/optional-invented: REWRITTEN
+  PASS preserved/image-data: PRESERVED
+  PASS missing/image-omitted: MISSING
+  PASS preserved/image-placeholder-mime: PRESERVED
+  PASS rewritten/image-data-changed: REWRITTEN
+  PASS preserved/error/cline-render: PRESERVED
+  PASS preserved/error/goose-render: PRESERVED
+  PASS preserved/same-valued-sibling: PRESERVED
+  PASS duplicated/added-copy-same-value: DUPLICATED
+  PASS preserved/json-text-number-mirror: PRESERVED
+  PASS missing/digit-inside-token: MISSING
+  PASS preserved/standalone-number-in-text: PRESERVED
+  PASS norm/goose-current-time-across-runs: 272dc320eeb77497036e63bfb542b6f4b68abb590a2c876476cfc6b48ba70cb6
+  PASS norm/goose-working-directory: 272dc320eeb77497036e63bfb542b6f4b68abb590a2c876476cfc6b48ba70cb6
+  PASS norm/goose-turn-budget-value: 09f4dce181a8c138079ff46af8599ac32d8aaaf9d8d0d8dac7de8c23d04f9195
+  PASS norm/cline-env-date-next-day: 1c46a236d516ba5208e60871d56919a9ff64bc441f090405f95236605f54f12b
+  PASS norm/cline-env-working-directory: 1c46a236d516ba5208e60871d56919a9ff64bc441f090405f95236605f54f12b
+  PASS sensitivity/fact-value-change-differs: True
+  PASS sensitivity/date-outside-env-differs: True
+  PASS norm/does-not-mutate-input: {'model': 'dualchannel-deterministic-v1', 'messages': [{'role': 'user', 'content': 'Call the MCP tool get_fixture with fixture_id DC-001, then reply with the exact value field from the tool result.\n<turn-context>\n<current-time>2026-11-07 23:25:00 +00:00</current-time>\n<working-directory>/home/hatch/workspace/p018-dualchannel</working-directory>\n</turn-context>'}, {'role': 'assistant', 'content': None, 'tool_calls': [{'id': 'call_dc_dc_001', 'type': 'function', 'function': {'name': 'dualchannel-mock__get_fixture', 'arguments': '{"fixture_id":"DC-001"}'}}]}, {'role': 'tool', 'content': 'The synthetic record value is SYNTHETIC-VALUE-001-ALPHA.', 'tool_call_id': 'call_dc_dc_001'}], 'tools': [{'type': 'function', 'function': {'name': 'dualchannel-mock__get_fixture'}}]}
+
+golden tests: 45 passed, 0 failed
+--- stderr ---

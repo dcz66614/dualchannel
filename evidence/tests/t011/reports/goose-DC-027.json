@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "dualchannel.analysis-report.v1",
+  "reportId": "goose-DC-027",
+  "kind": "capture",
+  "clientId": "goose",
+  "clientVersion": "1.57.0",
+  "fixtureId": "DC-027",
+  "fixtureCategory": "error",
+  "expectedDisposition": "MODEL_VISIBLE",
+  "fixtureSha256": "5595e8a0ff732ff4e145ff714c417a16155f6a1bee8d33f4d0c42f8f685f73ac",
+  "sourceTraceHash": "2adee544c5a8bd0ea89f9e2ebbac04963dc28ca353aed054198665db509a9133",
+  "providerTraceHash": "47e9c3724b15b8db87247f6d9033db5e57fb649ff7d180cb5c479f7e635a675c",
+  "providerBodyCanonicalSha256": "46c2feeb6ffae0ab6aadef73e16e0176524be813b1143f99ad192332fcf7571b",
+  "analysisSha256": "618d5c0994a6bbdc4496514ff52b71496b13fc2c46b1ccfcdb2b391937dd26a2",
+  "envelopeCanonicalSha256": "4ec746ccbce86b1492eef570d0571450b97f7153a60f6980b48c09ee4b2a1d09",
+  "sourceRunId": "T009-goose-DC-027-2026-11-08_03-18-47-480",
+  "counts": {
+    "PRESERVED": 1,
+    "MISSING": 0,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "requiredTotal": 1,
+  "preservedRequired": 1,
+  "retentionRate": 1,
+  "predictionAgreement": "1/1",
+  "oracle": {
+    "factsChecked": 1,
+    "agreed": 1,
+    "disagreed": 0,
+    "notChecked": 0,
+    "agreement": "1/1"
+  },
+  "facts": [
+    {
+      "factId": "error-027",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-ERROR-027",
+      "observedValues": [
+        "SYNTHETIC-ERROR-027"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (flattened text)"
+        ]
+      },
+      "oracleVerdict": "AGREE",
+      "oracleClassification": "PRESERVED",
+      "oracleMultiplicity": 1,
+      "fixtureSha256": "5595e8a0ff732ff4e145ff714c417a16155f6a1bee8d33f4d0c42f8f685f73ac",
+      "sourceTraceHash": "2adee544c5a8bd0ea89f9e2ebbac04963dc28ca353aed054198665db509a9133",
+      "providerTraceHash": "47e9c3724b15b8db87247f6d9033db5e57fb649ff7d180cb5c479f7e635a675c"
+    }
+  ],
+  "problems": [],
+  "notes": [
+    "Synthetic fixtures only; no real model, real MCP service, real account or real key involved.",
+    "Local loopback only; no external request was made to produce this report.",
+    "USER_VALUE_NOT_MEASURED: this report proves field-level observation, not market demand.",
+    "Classifications are the T008 deterministic classifier output; this report does not compute classifications.",
+    "Oracle verdicts are the independent Python Oracle's own classifications for the same capture; a DISAGREE means the two implementations differ and must be investigated, never averaged away.",
+    "A low retention rate is an observation about the client, not a failure of this report: the report's job is to observe and classify accurately."
+  ],
+  "reportHash": "79982a93273ce2d3aa280266daf28aca365d0178a55da594a04562c0e68cf8b5"
+}

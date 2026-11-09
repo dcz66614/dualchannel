@@ -1,0 +1,18 @@
+
+> p018-dualchannel@0.1.0 verify:offline
+> node scripts/s0/verify-offline.mjs
+
+captures checked: 64
+  [OK ] no non-loopback URL in matrix evidence — hits=0 (json-schema $schema identifiers excluded: 99)
+  [OK ] no non-loopback Mock LLM remote — hits=0
+  [OK ] no real-looking API key in matrix evidence — hits=0
+  [OK ] Authorization headers redacted — leaks=0
+
+counters (all must be 0):
+  externalUrls=0
+  nonLoopbackRemotes=0
+  keyHits=0
+  authLeaks=0
+  jsonSchemaDialectIdentifiers (excluded with reason, see header): 99
+
+=== verify:offline PASS ===

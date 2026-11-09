@@ -1,0 +1,39 @@
+
+> p018-dualchannel@0.1.0 test:proxy
+> npm run build && node --test tests/proxy/*.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.82s
+✔ splits frames across arbitrary chunk boundaries, raw bytes preserved (3.126552ms)
+✔ CRLF: content strips CRLF, raw keeps it, hash is over raw (0.370276ms)
+✔ partial frame at end of stream is emitted on flush, flagged, raw kept (0.566891ms)
+✔ oversize frame is emitted with flag, no bytes dropped (0.367491ms)
+✔ oversize frame without a newline is emitted immediately, incomplete (1.705349ms)
+✔ invalid UTF-8: text null, raw bytes preserved, parse error recorded (0.549835ms)
+✔ empty input yields no frames; empty line is a complete empty frame (0.341332ms)
+✔ parseJsonRpc extracts request correlation fields (0.294482ms)
+✔ parseJsonRpc classifies notification, response, error-response (0.562424ms)
+✔ parseJsonRpc records unknown frames and invalid JSON-RPC as capture errors (0.628734ms)
+✔ constructor rejects non-positive maxFrameBytes (0.740291ms)
+✔ pass-through golden (echo server): stdout bytes identical to input, hash equal (1313.39548ms)
+✔ unknown frames / invalid JSON-RPC are recorded as capture errors, not dropped (1277.316897ms)
+✔ pass-through golden (real fixture server): proxy output byte-identical to direct server output (2493.241541ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5298.906748

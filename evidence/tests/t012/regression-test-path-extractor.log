@@ -1,0 +1,35 @@
+
+> p018-dualchannel@0.1.0 test:path-extractor
+> npm run build && node --test tests/analysis/path-extractor.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 1.85s
+✔ plain paths: nested objects, arrays, indexes (2.94529ms)
+✔ null is found, never missing; missing keys and out-of-range indexes are missing (0.332238ms)
+✔ number vs numeric string are different values at extraction time (0.653781ms)
+✔ Unicode keys: dot form and bracket-quoted form both work (0.615854ms)
+✔ array order is significant: [0] and [1] are different facts (0.208122ms)
+✔ unresolved: malformed paths, unsupported constructs, traversal through scalars (0.372639ms)
+✔ extractAll: wildcard and recursive descent, minimal implementation (1.629566ms)
+✔ renderPath round-trips parse for plain and quoted paths (0.403005ms)
+✔ listLeaves: sorted keys, deterministic, null is a leaf (0.450045ms)
+✔ every fixture sourcePath parses and extracts from its own mcpResponse (4.646162ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 150.838985

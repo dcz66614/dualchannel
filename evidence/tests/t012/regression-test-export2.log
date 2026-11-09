@@ -1,0 +1,23 @@
+
+> p018-dualchannel@0.1.0 test:export
+> npm run build && node scripts/t011/export.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 3.22s
+export: 64/64 per-combo reports built, 166 facts
+export: matrix matrix-64, oracle agreement 166/166, matrix hash 3e22e3975b1ebade…
+export: round-trip fields compared 5086, mismatched 0
+export: Markdown coverage checks 1816, missing 0
+export: report hashes OK 65/65, evidence hashes OK 64/64
+=== test:export PASS ===

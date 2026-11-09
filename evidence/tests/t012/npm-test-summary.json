@@ -1,0 +1,80 @@
+{
+  "command": "npm test",
+  "suites": [
+    {
+      "suite": "test:proxy",
+      "exitCode": 0,
+      "wallMs": 16321,
+      "passed": 14
+    },
+    {
+      "suite": "test:capture",
+      "exitCode": 0,
+      "wallMs": 7512,
+      "passed": 33
+    },
+    {
+      "suite": "test:correlation",
+      "exitCode": 0,
+      "wallMs": 6696,
+      "passed": 7
+    },
+    {
+      "suite": "test:redaction",
+      "exitCode": 0,
+      "wallMs": 6316,
+      "passed": 10
+    },
+    {
+      "suite": "test:retention",
+      "exitCode": 0,
+      "wallMs": 6975,
+      "passed": 7
+    },
+    {
+      "suite": "test:path-extractor",
+      "exitCode": 0,
+      "wallMs": 10184,
+      "passed": 10
+    },
+    {
+      "suite": "test:projection",
+      "exitCode": 0,
+      "wallMs": 11841,
+      "passed": 11
+    },
+    {
+      "suite": "test:representations",
+      "exitCode": 0,
+      "wallMs": 6394,
+      "passed": 14
+    },
+    {
+      "suite": "test:classify",
+      "exitCode": 0,
+      "wallMs": 6515,
+      "passed": 27
+    },
+    {
+      "suite": "test:report",
+      "exitCode": 0,
+      "wallMs": 6268,
+      "passed": 12
+    },
+    {
+      "suite": "test:ui",
+      "exitCode": 0,
+      "wallMs": 1709,
+      "passed": 11
+    },
+    {
+      "suite": "oracle_tests.py",
+      "exitCode": 0,
+      "wallMs": 107,
+      "passed": 45
+    }
+  ],
+  "totalSuites": 12,
+  "failedSuites": [],
+  "pass": true
+}

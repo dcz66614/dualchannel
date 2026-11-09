@@ -1,0 +1,37 @@
+
+> p018-dualchannel@0.1.0 test:report
+> npm run build && node --test tests/analysis/report.test.mjs
+
+
+> p018-dualchannel@0.1.0 build
+> tsc -p tsconfig.json && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+../../dist/ui/index.html                   0.52 kB │ gzip:  0.38 kB
+../../dist/ui/assets/index-EUJh7g56.css    4.12 kB │ gzip:  1.40 kB
+../../dist/ui/assets/index-BMGLDB-8.js   239.84 kB │ gzip: 75.30 kB
+✓ built in 2.25s
+✔ synthetic build: §7.3 fact fields, hashes, oracle verdicts, deterministic reportId (8.672395ms)
+✔ oracle verdict: NOT_CHECKED when the Oracle has no fact; multiplicity mismatch is DISAGREE (0.576445ms)
+✔ JSON round-trip: serialize -> parse -> every field identical (2.207162ms)
+✔ parse rejects wrong schema, wrong kind, missing fields, malformed evidence (1.692931ms)
+✔ report hash: independent recompute matches; any tamper breaks it (2.675415ms)
+✔ Markdown: standalone-readable, every fact/classification/value/evidence location/hash present (2.555535ms)
+✔ evidence hashes: recomputed from raw bytes; tampered bytes detected (2.273402ms)
+✔ redaction guard: dummy key or absolute path in inputs refuses to build (1.282444ms)
+✔ real captures: all 64 build, oracle agreement 166/166, hashes verify (46.821205ms)
+✔ matrix report: aggregates 64 combos, sorted, hash verifies, tamper breaks it (33.649498ms)
+✔ templates: skeleton shapes match the generator output (no silent drift) (1.057307ms)
+✔ error capture (goose-DC-027): builds with EXPECTED/real classes and evidence locations (0.576756ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 253.596905
