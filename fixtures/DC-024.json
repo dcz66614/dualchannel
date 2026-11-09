@@ -1,0 +1,127 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-024",
+  "category": "structured",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Nested items ready."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "items": [
+        {
+          "sku": "DCF-024-SKU-1",
+          "qty": 3
+        },
+        {
+          "sku": "DCF-024-SKU-2",
+          "qty": 5
+        }
+      ],
+      "total_qty": 8
+    }
+  },
+  "facts": [
+    {
+      "factId": "sku-024-1",
+      "sourcePaths": [
+        "$.structuredContent.items[0].sku"
+      ],
+      "expectedValue": "DCF-024-SKU-1",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "qty-024-1",
+      "sourcePaths": [
+        "$.structuredContent.items[0].qty"
+      ],
+      "expectedValue": 3,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "sku-024-2",
+      "sourcePaths": [
+        "$.structuredContent.items[1].sku"
+      ],
+      "expectedValue": "DCF-024-SKU-2",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "total-024",
+      "sourcePaths": [
+        "$.structuredContent.total_qty"
+      ],
+      "expectedValue": 8,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "sku-024-1": "PRESERVED",
+        "qty-024-1": "PRESERVED",
+        "sku-024-2": "PRESERVED",
+        "total-024": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "sku-024-1": "MISSING",
+        "qty-024-1": "MISSING",
+        "sku-024-2": "MISSING",
+        "total-024": "MISSING"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "d2454c2fd774e7b8b9e09633ae1992d62f606e24f261333524534a3767370eb7"
+}

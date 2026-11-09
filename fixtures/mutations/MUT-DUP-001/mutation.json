@@ -1,0 +1,12 @@
+{
+  "mutationId": "MUT-DUP-001",
+  "parentFixtureId": "DC-019",
+  "parentClient": "cline",
+  "parentCaptureDir": "evidence/s0/captures/cline-DC-019",
+  "operation": "DUPLICATE_FACT",
+  "affectedFactId": "id-019-a",
+  "expectedClassification": "DUPLICATED",
+  "replacementValue": null,
+  "mutationHash": "34ba21c78e7b884ba52d52b494fedcd9707aa0a7e5e0a3115305b579a572f946",
+  "notes": "DUPLICATE_FACT applied to the captured Provider request body; MCP source copied verbatim."
+}

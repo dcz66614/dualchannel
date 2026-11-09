@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-001",
+  "category": "text",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "The synthetic record value is SYNTHETIC-VALUE-001-ALPHA."
+      }
+    ],
+    "isError": false
+  },
+  "facts": [
+    {
+      "factId": "text-001",
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "expectedValue": "The synthetic record value is SYNTHETIC-VALUE-001-ALPHA.",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "PRESERVED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "text-001": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "text-001": "PRESERVED"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "292c25664db2664add3931936913b403cbd4023471f84056aafefdfe5b5365a5"
+}

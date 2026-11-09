@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-026",
+  "category": "structured",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\": \"DCF-026-A\", \"value\": \"SYNTHETIC-VALUE-026-A\"}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "id": "DCF-026-A",
+      "value": "SYNTHETIC-VALUE-026-A",
+      "mirror_count": 2
+    }
+  },
+  "facts": [
+    {
+      "factId": "value-026",
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.value"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-026-A",
+      "required": true,
+      "expectedMultiplicity": 2,
+      "allowedRepresentations": [
+        "json",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "id-026",
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.id"
+      ],
+      "expectedValue": "DCF-026-A",
+      "required": true,
+      "expectedMultiplicity": 2,
+      "allowedRepresentations": [
+        "json",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "mirror-count-026",
+      "sourcePaths": [
+        "$.structuredContent.mirror_count"
+      ],
+      "expectedValue": 2,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MIXED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "value-026": "PRESERVED",
+        "id-026": "PRESERVED",
+        "mirror-count-026": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {
+        "value-026": 1,
+        "id-026": 1
+      },
+      "expectedClassificationByFact": {
+        "value-026": "PRESERVED",
+        "id-026": "PRESERVED",
+        "mirror-count-026": "MISSING"
+      }
+    },
+    "notes": "Duplicate fact with a declared allowed mirror: 2 occurrences on the Cline JSON form (content JSON mirror + structuredContent) are PRESERVED, not DUPLICATED; 1 on Goose text."
+  },
+  "sha256": "bcb3fa6f4cb3972da8811e7ec8da036536f16d3f4b4596e9fc11ee3b1afeb5cf"
+}

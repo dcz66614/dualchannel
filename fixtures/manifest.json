@@ -1,0 +1,612 @@
+{
+  "schemaVersion": "dualchannel.fixture-manifest.v1",
+  "baseCommit": "e012328",
+  "fixtureCount": 32,
+  "categoryCounts": {
+    "text": 6,
+    "nested-json": 6,
+    "image": 6,
+    "structured": 8,
+    "error": 6
+  },
+  "totalFacts": 83,
+  "requiredFacts": 81,
+  "optionalFacts": 2,
+  "fixtures": [
+    {
+      "fixtureId": "DC-001",
+      "file": "DC-001.json",
+      "category": "text",
+      "sha256": "292c25664db2664add3931936913b403cbd4023471f84056aafefdfe5b5365a5",
+      "fileSha256": "63314a21342fa83b0ba75b7cc27a63a33d9322b78000844c5a4b888a7534ab4b",
+      "facts": 1,
+      "factIds": [
+        "text-001"
+      ],
+      "requiredFacts": 1,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    },
+    {
+      "fixtureId": "DC-002",
+      "file": "DC-002.json",
+      "category": "text",
+      "sha256": "84955501c4bc765802984a79c141f0b857ff17f5bc14b7ec44a19894abd55829",
+      "fileSha256": "5a99b30c222c18f596b998061302436bb3606866b2346189c6faa8a1eeea0fd7",
+      "facts": 3,
+      "factIds": [
+        "line-002-first",
+        "line-002-second",
+        "line-002-third"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    },
+    {
+      "fixtureId": "DC-003",
+      "file": "DC-003.json",
+      "category": "text",
+      "sha256": "15fc494d223525a7d3426ced31c365cd1cebf335d4d7545acae5b639430b0ba6",
+      "fileSha256": "9514865de878557d7407338b15d2b4d51b8852ffe3da7f570215c71fec68ba84",
+      "facts": 2,
+      "factIds": [
+        "text-003-full",
+        "token-003"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    },
+    {
+      "fixtureId": "DC-004",
+      "file": "DC-004.json",
+      "category": "text",
+      "sha256": "3efcf679fb4f2bc4a501808fd84d7ca28671c86432d272e743a31c08d508905f",
+      "fileSha256": "e61d5493fe3a0205a6253ca6216292a177d8f07dd9f257b04882ad6586484315",
+      "facts": 2,
+      "factIds": [
+        "marker-004",
+        "audience-004"
+      ],
+      "requiredFacts": 1,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MIXED"
+      }
+    },
+    {
+      "fixtureId": "DC-005",
+      "file": "DC-005.json",
+      "category": "text",
+      "sha256": "0b7507ae1b2ce2ff7d2be19983158f954325c80d1c764e88115b393c9c06dfbd",
+      "fileSha256": "8e7fe2196d9ef6874127e73d7e26a90b811eb30422cb890c0dbfc13bebaa9cc5",
+      "facts": 2,
+      "factIds": [
+        "marker-005",
+        "record-005"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MIXED"
+      }
+    },
+    {
+      "fixtureId": "DC-006",
+      "file": "DC-006.json",
+      "category": "text",
+      "sha256": "dc985c4441cc055a5406679e2015e174bccb4ed58f8744195685c5ca5f78be17",
+      "fileSha256": "5625e1336bdd028dbd92dbaada66f13340ba96cad86809c87d9bf98c60760f5a",
+      "facts": 2,
+      "factIds": [
+        "head-006",
+        "tail-006"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    },
+    {
+      "fixtureId": "DC-007",
+      "file": "DC-007.json",
+      "category": "nested-json",
+      "sha256": "008ed356b12f188a7d7e1f404db18e392ad4ffe49e74879d780f628bbc101b40",
+      "fileSha256": "d8be9494086e28c63d575c0cd509e6f7ead961f045ff7252d7af3bf846a461bc",
+      "facts": 3,
+      "factIds": [
+        "name-007",
+        "email-007",
+        "city-007"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-008",
+      "file": "DC-008.json",
+      "category": "nested-json",
+      "sha256": "0a253495b672fc77b44ebcb7169c258d00e88f49c99a5e6be6cc33db88c6e822",
+      "fileSha256": "4ca38996aae6926dcdadfe11e183757945b5df5618155d72e7c4a4b5410ae7c2",
+      "facts": 3,
+      "factIds": [
+        "group-008-a",
+        "tag-008-m1",
+        "tag-008-m2"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-009",
+      "file": "DC-009.json",
+      "category": "nested-json",
+      "sha256": "ec6b47660c6999fa48dffca87dead5d5e8caefd22715a8f0c4303dd0c53c393c",
+      "fileSha256": "47844cf8500eb46b79781cfc4b2dd6bbb331aa351b4b7dc016e4fa3b2860ad1e",
+      "facts": 2,
+      "factIds": [
+        "value-009",
+        "id-009"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    },
+    {
+      "fixtureId": "DC-010",
+      "file": "DC-010.json",
+      "category": "nested-json",
+      "sha256": "4b3b07df03f0e99cedfa908123534b0c43a20523e7bdeff27227a68dc8d9d8e4",
+      "fileSha256": "21385cb154ceca5f1e10001843590e716b36514133be1eb4067f80084cf79b27",
+      "facts": 4,
+      "factIds": [
+        "count-int-010",
+        "count-str-010",
+        "price-010",
+        "price-str-010"
+      ],
+      "requiredFacts": 4,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-011",
+      "file": "DC-011.json",
+      "category": "nested-json",
+      "sha256": "4db7f8ad55f9f5d6417c562add695ef7dd5340c231b09936e05e0a5e471e84d3",
+      "fileSha256": "b4069b80b6ee053c76026fbf268859c99e95f54646cb6ad6af9defbe3aa344d3",
+      "facts": 3,
+      "factIds": [
+        "key-011",
+        "emoji-011",
+        "cafe-011"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-012",
+      "file": "DC-012.json",
+      "category": "nested-json",
+      "sha256": "2eef621a6d5e15f71023dddb7413ca8da860e7f9bbcc98b9bce3e2cec3d36c2d",
+      "fileSha256": "0262144464b5f8de35742b5e857a16577223c61c352928c1a8bc0df2f61559bb",
+      "facts": 3,
+      "factIds": [
+        "deep-012",
+        "empty-012",
+        "present-012"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-013",
+      "file": "DC-013.json",
+      "category": "image",
+      "sha256": "022bc061c1082c3b471d7ae3f52206583f8c31b564975069acf07c0f6b6b1d9c",
+      "fileSha256": "479b27884e6cd87a9a595a5303d9193bdfc9741b858ab3349206f85f59f9a38f",
+      "facts": 2,
+      "factIds": [
+        "image-013",
+        "image-id-013"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-014",
+      "file": "DC-014.json",
+      "category": "image",
+      "sha256": "7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804",
+      "fileSha256": "46ff15bf82045fb420186257a3788d3b06801f839009c751ebd9ff7af04ada76",
+      "facts": 4,
+      "factIds": [
+        "image-014-a",
+        "image-014-b",
+        "image-id-014-a",
+        "image-id-014-b"
+      ],
+      "requiredFacts": 4,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-015",
+      "file": "DC-015.json",
+      "category": "image",
+      "sha256": "0c4b8737322501981e2c5f6494abc1b3155e492d61e8bdc783c7880d9fed72b3",
+      "fileSha256": "0e74eefa0316556196ee52af38616905ea53fdc1a912b4ccb724acdd77744885",
+      "facts": 3,
+      "factIds": [
+        "caption-015",
+        "image-015",
+        "image-id-015"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MIXED"
+      }
+    },
+    {
+      "fixtureId": "DC-016",
+      "file": "DC-016.json",
+      "category": "image",
+      "sha256": "d95ae0d8ff0e516d926478a11084a962cb21cb93cbc48238fdc78388eb77100c",
+      "fileSha256": "68f20af45893463145e281a79105fc2d945a0a5ba2daba9e642d58b7376a99eb",
+      "facts": 3,
+      "factIds": [
+        "image-016",
+        "image-id-016",
+        "mime-016"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-017",
+      "file": "DC-017.json",
+      "category": "image",
+      "sha256": "c781a998b27cb74d801ce402b86568c29546d654c4519431ce1eaf2b5dec5974",
+      "fileSha256": "2d32851c264977efd758a2ccca1bc99d0735e5c34f80718eb71a69ad5b7aecd9",
+      "facts": 3,
+      "factIds": [
+        "image-017",
+        "hash-text-017",
+        "witness-017"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MIXED"
+      }
+    },
+    {
+      "fixtureId": "DC-018",
+      "file": "DC-018.json",
+      "category": "image",
+      "sha256": "243371bfe19c3233ceb2404bc806dbe05c849fcc33b7c9c002798ebacb979442",
+      "fileSha256": "96374dd88e06b39d983743134dfb8c2023a35ef19250b4c3c7f0c7dbf9549560",
+      "facts": 3,
+      "factIds": [
+        "image-018",
+        "label-018",
+        "width-018"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-019",
+      "file": "DC-019.json",
+      "category": "structured",
+      "sha256": "6f01ec40b09fd29effaa3f564470d6909baa27a0d64792a9cee614dab9cece7f",
+      "fileSha256": "4f09379601cb5a3c5abe36f469d72b76e9cba9f646f960be67aa7d0056e6d31f",
+      "facts": 5,
+      "factIds": [
+        "count-019",
+        "id-019-a",
+        "value-019-a",
+        "id-019-b",
+        "value-019-b"
+      ],
+      "requiredFacts": 5,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-020",
+      "file": "DC-020.json",
+      "category": "structured",
+      "sha256": "a2678363f5ff2c72f194762e33a32f267619524a221b13f2436dea22a1fe3ac8",
+      "fileSha256": "4ff60d37aa8cd63a35b5df89a5994057f6af3bc32a6cf12cdb286298e36fc85b",
+      "facts": 3,
+      "factIds": [
+        "order-020",
+        "total-020",
+        "currency-020"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-021",
+      "file": "DC-021.json",
+      "category": "structured",
+      "sha256": "9c2195de15ceb37a53cf43412537bbb5e20da1fe8929c9da57ac91ba7169632e",
+      "fileSha256": "1a18a758e13d057af375c61fb65b8549d1fec03769836a416cd89bd3a8f9289c",
+      "facts": 2,
+      "factIds": [
+        "order-021",
+        "total-021"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    },
+    {
+      "fixtureId": "DC-022",
+      "file": "DC-022.json",
+      "category": "structured",
+      "sha256": "7e042be4f6792551e06f174af521654d313f030acd8e1c43dcb045487ed22e73",
+      "fileSha256": "91a06c15caf4ccfea6b0587d07e22b0dc2d8a59ee07c91ae3f25e942c060607a",
+      "facts": 2,
+      "factIds": [
+        "title-022",
+        "score-022"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-023",
+      "file": "DC-023.json",
+      "category": "structured",
+      "sha256": "ae94dc960ead76e4acac329474ac4a76c421807d1d1dffcb9b83956ec2751b4e",
+      "fileSha256": "91cc287194a3e3c3c1faa04ed2ba933d2fdebd78e44a7dd414ad04b6d28fdbec",
+      "facts": 3,
+      "factIds": [
+        "present-023",
+        "null-023",
+        "absent-023"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MIXED"
+      }
+    },
+    {
+      "fixtureId": "DC-024",
+      "file": "DC-024.json",
+      "category": "structured",
+      "sha256": "d2454c2fd774e7b8b9e09633ae1992d62f606e24f261333524534a3767370eb7",
+      "fileSha256": "1713849286ff31f2cf220139634d18fe2da7f08b3b98f2fa9e07c4ae72fa379f",
+      "facts": 4,
+      "factIds": [
+        "sku-024-1",
+        "qty-024-1",
+        "sku-024-2",
+        "total-024"
+      ],
+      "requiredFacts": 4,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-025",
+      "file": "DC-025.json",
+      "category": "structured",
+      "sha256": "9b0f80301d27b2d44191c4f1f3e0c92d6e3f16665ffb61e7aa1d7175ccff86b4",
+      "fileSha256": "3db5a559ae795cf34c3282a8e35c2f4d0b36f7f7a3c47fa1c13e993986c08ab0",
+      "facts": 2,
+      "factIds": [
+        "value-025",
+        "note-025"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "MIXED",
+        "goose": "MIXED"
+      }
+    },
+    {
+      "fixtureId": "DC-026",
+      "file": "DC-026.json",
+      "category": "structured",
+      "sha256": "bcb3fa6f4cb3972da8811e7ec8da036536f16d3f4b4596e9fc11ee3b1afeb5cf",
+      "fileSha256": "c89e035971fe4e8b491280f3b1a0137b696e6a2990d57edb835cb1cc94eafcfc",
+      "facts": 3,
+      "factIds": [
+        "value-026",
+        "id-026",
+        "mirror-count-026"
+      ],
+      "requiredFacts": 3,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MIXED"
+      }
+    },
+    {
+      "fixtureId": "DC-027",
+      "file": "DC-027.json",
+      "category": "error",
+      "sha256": "5595e8a0ff732ff4e145ff714c417a16155f6a1bee8d33f4d0c42f8f685f73ac",
+      "fileSha256": "03123b2afc04ac14028f95d6771b44a31294661ee2f09d1211deb125e4e00a64",
+      "facts": 1,
+      "factIds": [
+        "error-027"
+      ],
+      "requiredFacts": 1,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    },
+    {
+      "fixtureId": "DC-028",
+      "file": "DC-028.json",
+      "category": "error",
+      "sha256": "e43f35bbffc37ee5687c829f55ed47bfc627cfc048ff5dc136c8027161f211fe",
+      "fileSha256": "4e0cae473dbdf38bbc6eaf66d5028f98b10153a4948707d28923cd583700e54d",
+      "facts": 2,
+      "factIds": [
+        "code-028",
+        "message-028"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-029",
+      "file": "DC-029.json",
+      "category": "error",
+      "sha256": "7dc2fabdfc5ea74bfb60b962e3b17b88a50c78a74907082e9282b033572353f8",
+      "fileSha256": "5e0c825397db674229ed49e459eb3cb3d6a03d4cff9819b30e971a350d4bfab9",
+      "facts": 2,
+      "factIds": [
+        "code-029",
+        "message-029"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    },
+    {
+      "fixtureId": "DC-030",
+      "file": "DC-030.json",
+      "category": "error",
+      "sha256": "d3fa0cf3685eb60827988313680081f8a76d10d9bad8b15bc4d42368668dece7",
+      "fileSha256": "c1e037dcdc543d6521368efa547e882484dfdb51d2152cabc1c5959905b5eee0",
+      "facts": 2,
+      "factIds": [
+        "code-030",
+        "message-030"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    },
+    {
+      "fixtureId": "DC-031",
+      "file": "DC-031.json",
+      "category": "error",
+      "sha256": "6bc3e961571aad31d9c2d2cec1cfeaf0f45b91b15977d0e2fc1f406fb35880e6",
+      "fileSha256": "01e188c6421cda6c54d3e2425c8d52de0c23c7fc1da9f11f984fab9209a8fd04",
+      "facts": 2,
+      "factIds": [
+        "count-031",
+        "label-031"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "MISSING"
+      }
+    },
+    {
+      "fixtureId": "DC-032",
+      "file": "DC-032.json",
+      "category": "error",
+      "sha256": "ab8dc15742ff59b6a60bd81e021d286728e0a4cdcba46cf6d1b3974a79ddc3c3",
+      "fileSha256": "dedd352b2cc08abe08323fc5c17e9712a46cb3ebaa30cb33b6c3ba83d7443b29",
+      "facts": 2,
+      "factIds": [
+        "code-032",
+        "message-032"
+      ],
+      "requiredFacts": 2,
+      "expectedDisposition": "MODEL_VISIBLE",
+      "expectedClassification": {
+        "cline": "PRESERVED",
+        "goose": "PRESERVED"
+      }
+    }
+  ]
+}

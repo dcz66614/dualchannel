@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-002",
+  "clientId": "goose",
+  "fixtureSha256": "84955501c4bc765802984a79c141f0b857ff17f5bc14b7ec44a19894abd55829",
+  "mcpResponseSha256": "75d442eac5351f0459b65c72c72e964865acd198d071af22c89ae2743c05b6ca",
+  "providerBodySha256": "bb52b6e7fbee0cdfdc7a063deafa4f9c3638624490859db4d05e1358e67aa43a",
+  "providerBodyCanonicalSha256": "9eab75f378db2cc8081b4206babab35c86ce2b325adea56b0ad52788da360528",
+  "facts": [
+    {
+      "factId": "line-002-first",
+      "classification": "PRESERVED",
+      "expectedValue": "First synthetic line SYNTHETIC-VALUE-002-FIRST.",
+      "observedValues": [
+        "First synthetic line SYNTHETIC-VALUE-002-FIRST."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "line-002-second",
+      "classification": "REWRITTEN",
+      "expectedValue": "Second synthetic line SYNTHETIC-VALUE-002-SECOND.",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "text slot holds 'Second synthetic line SYNTHETIC-VALUE-002-SECOND-REWRITTEN.' instead of 'Second synthetic line SYNTHETIC-VALUE-002-SECOND.'",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": false
+    },
+    {
+      "factId": "line-002-third",
+      "classification": "PRESERVED",
+      "expectedValue": "Third synthetic line SYNTHETIC-VALUE-002-THIRD.",
+      "observedValues": [
+        "Third synthetic line SYNTHETIC-VALUE-002-THIRD."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 1,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 2,
+    "retentionRate": 0.6666666666666666,
+    "predictionAgreement": "2/3"
+  },
+  "problems": []
+}

@@ -1,0 +1,115 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-022",
+  "category": "structured",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "report": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "score": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "title",
+            "score"
+          ]
+        }
+      },
+      "required": [
+        "report"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Report ready."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "report": {
+        "title": "SYNTHETIC-REPORT-022",
+        "score": 88.5
+      }
+    }
+  },
+  "facts": [
+    {
+      "factId": "title-022",
+      "sourcePaths": [
+        "$.structuredContent.report.title"
+      ],
+      "expectedValue": "SYNTHETIC-REPORT-022",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "score-022",
+      "sourcePaths": [
+        "$.structuredContent.report.score"
+      ],
+      "expectedValue": 88.5,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "title-022": "PRESERVED",
+        "score-022": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "title-022": "MISSING",
+        "score-022": "MISSING"
+      }
+    },
+    "notes": "outputSchema declares the nested report object; the returned value conforms."
+  },
+  "sha256": "7e042be4f6792551e06f174af521654d313f030acd8e1c43dcb045487ed22e73"
+}

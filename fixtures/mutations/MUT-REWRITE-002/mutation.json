@@ -1,0 +1,12 @@
+{
+  "mutationId": "MUT-REWRITE-002",
+  "parentFixtureId": "DC-002",
+  "parentClient": "goose",
+  "parentCaptureDir": "evidence/s0/captures/goose-DC-002",
+  "operation": "REWRITE_VALUE",
+  "affectedFactId": "line-002-second",
+  "expectedClassification": "REWRITTEN",
+  "replacementValue": "Second synthetic line SYNTHETIC-VALUE-002-SECOND-REWRITTEN.",
+  "mutationHash": "bb52b6e7fbee0cdfdc7a063deafa4f9c3638624490859db4d05e1358e67aa43a",
+  "notes": "REWRITE_VALUE applied to the captured Provider request body; MCP source copied verbatim."
+}

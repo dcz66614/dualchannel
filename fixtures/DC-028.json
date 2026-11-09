@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-028",
+  "category": "error",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Error: synthetic structured failure."
+      }
+    ],
+    "isError": true,
+    "structuredContent": {
+      "error": {
+        "code": "SYNTHETIC-ERR-028",
+        "message": "Synthetic structured failure SYNTHETIC-ERROR-028."
+      }
+    }
+  },
+  "facts": [
+    {
+      "factId": "code-028",
+      "sourcePaths": [
+        "$.structuredContent.error.code"
+      ],
+      "expectedValue": "SYNTHETIC-ERR-028",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "message-028",
+      "sourcePaths": [
+        "$.structuredContent.error.message"
+      ],
+      "expectedValue": "SYNTHETIC-ERROR-028",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "code-028": "PRESERVED",
+        "message-028": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "code-028": "MISSING",
+        "message-028": "MISSING"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "e43f35bbffc37ee5687c829f55ed47bfc627cfc048ff5dc136c8027161f211fe"
+}

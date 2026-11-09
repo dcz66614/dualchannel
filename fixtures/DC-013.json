@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-013",
+  "category": "image",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "image",
+        "data": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGP4z8DwHwAFAAH/iZk9HQAAAABJRU5ErkJggg==",
+        "mimeType": "image/png"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "image_id": "IMG-DC-013-A",
+      "mime": "image/png",
+      "note": "SYNTHETIC-IMAGE-013"
+    }
+  },
+  "facts": [
+    {
+      "factId": "image-013",
+      "sourcePaths": [
+        "$.content[0].data"
+      ],
+      "expectedValue": "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "image-data",
+        "image-placeholder"
+      ],
+      "valueKind": "image-sha256",
+      "mime": "image/png"
+    },
+    {
+      "factId": "image-id-013",
+      "sourcePaths": [
+        "$.structuredContent.image_id"
+      ],
+      "expectedValue": "IMG-DC-013-A",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "image-013": "PRESERVED",
+        "image-id-013": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "image-013": "MISSING",
+        "image-id-013": "MISSING"
+      }
+    },
+    "notes": "Single synthetic 1x1 PNG. Goose image flattening unknown at design time; predicted MISSING."
+  },
+  "sha256": "022bc061c1082c3b471d7ae3f52206583f8c31b564975069acf07c0f6b6b1d9c"
+}

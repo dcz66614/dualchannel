@@ -1,0 +1,141 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-019",
+  "category": "structured",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Found two synthetic records."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "count": 2,
+      "items": [
+        {
+          "id": "DCF-019-A",
+          "value": "SYNTHETIC-VALUE-A"
+        },
+        {
+          "id": "DCF-019-B",
+          "value": "SYNTHETIC-VALUE-B"
+        }
+      ]
+    }
+  },
+  "facts": [
+    {
+      "factId": "count-019",
+      "sourcePaths": [
+        "$.structuredContent.count"
+      ],
+      "expectedValue": 2,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "id-019-a",
+      "sourcePaths": [
+        "$.structuredContent.items[0].id"
+      ],
+      "expectedValue": "DCF-019-A",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "value-019-a",
+      "sourcePaths": [
+        "$.structuredContent.items[0].value"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-A",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "id-019-b",
+      "sourcePaths": [
+        "$.structuredContent.items[1].id"
+      ],
+      "expectedValue": "DCF-019-B",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "value-019-b",
+      "sourcePaths": [
+        "$.structuredContent.items[1].value"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-B",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "count-019": "PRESERVED",
+        "id-019-a": "PRESERVED",
+        "value-019-a": "PRESERVED",
+        "id-019-b": "PRESERVED",
+        "value-019-b": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "count-019": "MISSING",
+        "id-019-a": "MISSING",
+        "value-019-a": "MISSING",
+        "id-019-b": "MISSING",
+        "value-019-b": "MISSING"
+      }
+    },
+    "notes": "PROJECT_BOOK §6.1 example shape. Content text deliberately spells out 'two' so the digit 2 cannot leak into Goose flat text."
+  },
+  "sha256": "6f01ec40b09fd29effaa3f564470d6909baa27a0d64792a9cee614dab9cece7f"
+}

@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-007",
+  "category": "nested-json",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Nested record ready."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "user": {
+        "name": "SYNTHETIC-USER-007",
+        "id": "DCF-007-U1",
+        "contact": {
+          "email": "synthetic-007@example.local",
+          "city": "SYNTHETIC-CITY-007"
+        }
+      }
+    }
+  },
+  "facts": [
+    {
+      "factId": "name-007",
+      "sourcePaths": [
+        "$.structuredContent.user.name"
+      ],
+      "expectedValue": "SYNTHETIC-USER-007",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "email-007",
+      "sourcePaths": [
+        "$.structuredContent.user.contact.email"
+      ],
+      "expectedValue": "synthetic-007@example.local",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "city-007",
+      "sourcePaths": [
+        "$.structuredContent.user.contact.city"
+      ],
+      "expectedValue": "SYNTHETIC-CITY-007",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "name-007": "PRESERVED",
+        "email-007": "PRESERVED",
+        "city-007": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "name-007": "MISSING",
+        "email-007": "MISSING",
+        "city-007": "MISSING"
+      }
+    },
+    "notes": "Two-level nested object, structuredContent only; Goose is predicted to drop it (T001: Goose flattens content text only)."
+  },
+  "sha256": "008ed356b12f188a7d7e1f404db18e392ad4ffe49e74879d780f628bbc101b40"
+}

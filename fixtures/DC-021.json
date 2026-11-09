@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-021",
+  "category": "structured",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"order_id\": \"DCF-021-ORDER\", \"total\": 55.25}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "order_id": "DCF-021-ORDER",
+      "total": 55.25
+    }
+  },
+  "facts": [
+    {
+      "factId": "order-021",
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.order_id"
+      ],
+      "expectedValue": "DCF-021-ORDER",
+      "required": true,
+      "expectedMultiplicity": 2,
+      "allowedRepresentations": [
+        "json",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "total-021",
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.total"
+      ],
+      "expectedValue": 55.25,
+      "required": true,
+      "expectedMultiplicity": 2,
+      "allowedRepresentations": [
+        "json",
+        "json-text"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "PRESERVED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "order-021": "PRESERVED",
+        "total-021": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {
+        "order-021": 1,
+        "total-021": 1
+      },
+      "expectedClassificationByFact": {
+        "order-021": "PRESERVED",
+        "total-021": "PRESERVED"
+      }
+    },
+    "notes": "content JSON mirror + structuredContent (allowed mirror, max 2 Cline / 1 Goose)."
+  },
+  "sha256": "9c2195de15ceb37a53cf43412537bbb5e20da1fe8929c9da57ac91ba7169632e"
+}

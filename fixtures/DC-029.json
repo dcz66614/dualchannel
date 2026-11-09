@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-029",
+  "category": "error",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "error": {
+      "code": -32602,
+      "message": "Invalid params: fixture_id DC-029 is not accepted by this synthetic tool (simulated).",
+      "data": {
+        "fixture_id": "DC-029"
+      }
+    }
+  },
+  "facts": [
+    {
+      "factId": "code-029",
+      "sourcePaths": [
+        "$.error.code"
+      ],
+      "expectedValue": -32602,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "message-029",
+      "sourcePaths": [
+        "$.error.message"
+      ],
+      "expectedValue": "Invalid params",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "PRESERVED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "code-029": "PRESERVED",
+        "message-029": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "code-029": "PRESERVED",
+        "message-029": "PRESERVED"
+      }
+    },
+    "notes": "JSON-RPC Invalid Params error (wire shape: response.error). PILOT 2026-11-07: both clients FORWARD the protocol error to the model as a tool message (Cline: {\"error\": \"MCP error -32602: ...\"}; Goose: \"The tool call returned the following error:\\n-32603: -32602: MCP error -32602: ...\"), so the disposition is MODEL_VISIBLE, not EXPECTED_CLIENT_HANDLED. No fixture in the set now expects internal handling; the EXPECTED_CLIENT_HANDLED class is still covered by Oracle golden tests + the disposition rule."
+  },
+  "sha256": "7dc2fabdfc5ea74bfb60b962e3b17b88a50c78a74907082e9282b033572353f8"
+}

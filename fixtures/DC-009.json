@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-009",
+  "category": "nested-json",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\": \"DCF-009-A\", \"value\": \"SYNTHETIC-VALUE-009-A\", \"nested\": {\"flag\": true, \"n\": 7}}"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "id": "DCF-009-A",
+      "value": "SYNTHETIC-VALUE-009-A"
+    }
+  },
+  "facts": [
+    {
+      "factId": "value-009",
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.value"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-009-A",
+      "required": true,
+      "expectedMultiplicity": 2,
+      "allowedRepresentations": [
+        "json",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "id-009",
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.id"
+      ],
+      "expectedValue": "DCF-009-A",
+      "required": true,
+      "expectedMultiplicity": 2,
+      "allowedRepresentations": [
+        "json",
+        "json-text"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "PRESERVED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "value-009": "PRESERVED",
+        "id-009": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {
+        "value-009": 1,
+        "id-009": 1
+      },
+      "expectedClassificationByFact": {
+        "value-009": "PRESERVED",
+        "id-009": "PRESERVED"
+      }
+    },
+    "notes": "JSON serialised as content text AND mirrored in structuredContent (allowed mirror, max 2 Cline / 1 Goose)."
+  },
+  "sha256": "ec6b47660c6999fa48dffca87dead5d5e8caefd22715a8f0c4303dd0c53c393c"
+}

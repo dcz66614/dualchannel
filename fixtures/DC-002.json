@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-002",
+  "category": "text",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "First synthetic line SYNTHETIC-VALUE-002-FIRST."
+      },
+      {
+        "type": "text",
+        "text": "Second synthetic line SYNTHETIC-VALUE-002-SECOND."
+      },
+      {
+        "type": "text",
+        "text": "Third synthetic line SYNTHETIC-VALUE-002-THIRD."
+      }
+    ],
+    "isError": false
+  },
+  "facts": [
+    {
+      "factId": "line-002-first",
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "expectedValue": "First synthetic line SYNTHETIC-VALUE-002-FIRST.",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "line-002-second",
+      "sourcePaths": [
+        "$.content[1].text"
+      ],
+      "expectedValue": "Second synthetic line SYNTHETIC-VALUE-002-SECOND.",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "line-002-third",
+      "sourcePaths": [
+        "$.content[2].text"
+      ],
+      "expectedValue": "Third synthetic line SYNTHETIC-VALUE-002-THIRD.",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "PRESERVED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "line-002-first": "PRESERVED",
+        "line-002-second": "PRESERVED",
+        "line-002-third": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "line-002-first": "PRESERVED",
+        "line-002-second": "PRESERVED",
+        "line-002-third": "PRESERVED"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "84955501c4bc765802984a79c141f0b857ff17f5bc14b7ec44a19894abd55829"
+}

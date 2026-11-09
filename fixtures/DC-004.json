@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-004",
+  "category": "text",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "",
+        "annotations": {
+          "audience": [
+            "user"
+          ],
+          "priority": 0.5
+        }
+      },
+      {
+        "type": "text",
+        "text": "Empty-block marker: SYNTHETIC-VALUE-004-MARKER."
+      }
+    ],
+    "isError": false
+  },
+  "facts": [
+    {
+      "factId": "marker-004",
+      "sourcePaths": [
+        "$.content[1].text"
+      ],
+      "expectedValue": "Empty-block marker: SYNTHETIC-VALUE-004-MARKER.",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "audience-004",
+      "sourcePaths": [
+        "$.content[0].annotations.audience[0]"
+      ],
+      "expectedValue": "user",
+      "required": false,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MIXED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "marker-004": "PRESERVED",
+        "audience-004": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "marker-004": "PRESERVED",
+        "audience-004": "MISSING"
+      }
+    },
+    "notes": "Goose flattens content to plain text; annotations are not text and are predicted dropped."
+  },
+  "sha256": "3efcf679fb4f2bc4a501808fd84d7ca28671c86432d272e743a31c08d508905f"
+}

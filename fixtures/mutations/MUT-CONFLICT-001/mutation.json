@@ -1,0 +1,12 @@
+{
+  "mutationId": "MUT-CONFLICT-001",
+  "parentFixtureId": "DC-005",
+  "parentClient": "cline",
+  "parentCaptureDir": "evidence/s0/captures/cline-DC-005",
+  "operation": "CONFLICT_VALUE",
+  "affectedFactId": "marker-005",
+  "expectedClassification": "CONFLICTED",
+  "replacementValue": "SYNTHETIC-CONFLICT-MUT-CONFLICT-001",
+  "mutationHash": "34e89632d1e7abf903dd6c2d59796ec3fd0755a46c9668d2d9122407cb6093a9",
+  "notes": "CONFLICT_VALUE applied to the captured Provider request body; MCP source copied verbatim."
+}

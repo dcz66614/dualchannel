@@ -1,0 +1,12 @@
+{
+  "mutationId": "MUT-DROP-001",
+  "parentFixtureId": "DC-019",
+  "parentClient": "cline",
+  "parentCaptureDir": "evidence/s0/captures/cline-DC-019",
+  "operation": "DROP_FIELD",
+  "affectedFactId": "value-019-a",
+  "expectedClassification": "MISSING",
+  "replacementValue": null,
+  "mutationHash": "0c0554e513cb5ffacbf332a1cbf868bd43634138df2cef5217bc8a0ba55666e8",
+  "notes": "DROP_FIELD applied to the captured Provider request body; MCP source copied verbatim."
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-023",
+  "category": "structured",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Optional record ready."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "present": "SYNTHETIC-VALUE-023-PRESENT",
+      "explicit_null": null
+    }
+  },
+  "facts": [
+    {
+      "factId": "present-023",
+      "sourcePaths": [
+        "$.structuredContent.present"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-023-PRESENT",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "null-023",
+      "sourcePaths": [
+        "$.structuredContent.explicit_null"
+      ],
+      "expectedValue": null,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "absent-023",
+      "sourcePaths": [
+        "$.structuredContent.absent_key"
+      ],
+      "expectedValue": null,
+      "required": false,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MIXED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "present-023": "PRESERVED",
+        "null-023": "PRESERVED",
+        "absent-023": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "present-023": "MISSING",
+        "null-023": "MISSING",
+        "absent-023": "PRESERVED"
+      }
+    },
+    "notes": "absent-023 is optional and absent in the source: consistent absence in the provider request counts as PRESERVED; inventing a value would be REWRITTEN."
+  },
+  "sha256": "ae94dc960ead76e4acac329474ac4a76c421807d1d1dffcb9b83956ec2751b4e"
+}

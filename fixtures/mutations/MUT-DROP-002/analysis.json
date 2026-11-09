@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-002",
+  "clientId": "goose",
+  "fixtureSha256": "84955501c4bc765802984a79c141f0b857ff17f5bc14b7ec44a19894abd55829",
+  "mcpResponseSha256": "75d442eac5351f0459b65c72c72e964865acd198d071af22c89ae2743c05b6ca",
+  "providerBodySha256": "d099b6a33aa8df103acc799f60338bd2b7351cbc6830de82551a40f00658c652",
+  "providerBodyCanonicalSha256": "c1fdaac6aa153d37588307e79d968fd3cd8117fd36f590f80785a63dcecf13ad",
+  "facts": [
+    {
+      "factId": "line-002-first",
+      "classification": "PRESERVED",
+      "expectedValue": "First synthetic line SYNTHETIC-VALUE-002-FIRST.",
+      "observedValues": [
+        "First synthetic line SYNTHETIC-VALUE-002-FIRST."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "line-002-second",
+      "classification": "MISSING",
+      "expectedValue": "Second synthetic line SYNTHETIC-VALUE-002-SECOND.",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": false
+    },
+    {
+      "factId": "line-002-third",
+      "classification": "PRESERVED",
+      "expectedValue": "Third synthetic line SYNTHETIC-VALUE-002-THIRD.",
+      "observedValues": [
+        "Third synthetic line SYNTHETIC-VALUE-002-THIRD."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 1,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 2,
+    "retentionRate": 0.6666666666666666,
+    "predictionAgreement": "2/3"
+  },
+  "problems": []
+}

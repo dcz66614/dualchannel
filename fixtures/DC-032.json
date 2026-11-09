@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-032",
+  "category": "error",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "error": {
+      "code": -32000,
+      "message": "Timeout: tool call cancelled after 5000ms (simulated bounded timeout; server delays 3000ms before replying).",
+      "data": {
+        "fixture_id": "DC-032"
+      }
+    }
+  },
+  "facts": [
+    {
+      "factId": "code-032",
+      "sourcePaths": [
+        "$.error.code"
+      ],
+      "expectedValue": -32000,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "message-032",
+      "sourcePaths": [
+        "$.error.message"
+      ],
+      "expectedValue": "Timeout",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "PRESERVED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "code-032": "PRESERVED",
+        "message-032": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "code-032": "PRESERVED",
+        "message-032": "PRESERVED"
+      }
+    },
+    "notes": "Simulated timeout/cancel: JSON-RPC error -32000 after a bounded 3000ms server delay. No wall-clock client timeout is forced, so the matrix cannot hang on this fixture. PILOT 2026-11-07: both clients forward the protocol error to the model as a tool message (same rendering as DC-029), so MODEL_VISIBLE."
+  },
+  "sha256": "ab8dc15742ff59b6a60bd81e021d286728e0a4cdcba46cf6d1b3974a79ddc3c3"
+}

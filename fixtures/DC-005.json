@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-005",
+  "category": "text",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Summary: one synthetic record ready. Stable marker SYNTHETIC-VALUE-005-STABLE."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "summary": "one synthetic record ready.",
+      "marker": "SYNTHETIC-VALUE-005-STABLE",
+      "record_id": "DCF-005-A"
+    }
+  },
+  "facts": [
+    {
+      "factId": "marker-005",
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.marker"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-005-STABLE",
+      "required": true,
+      "expectedMultiplicity": 2,
+      "allowedRepresentations": [
+        "text",
+        "json",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "record-005",
+      "sourcePaths": [
+        "$.structuredContent.record_id"
+      ],
+      "expectedValue": "DCF-005-A",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MIXED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "marker-005": "PRESERVED",
+        "record-005": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {
+        "marker-005": 1
+      },
+      "expectedClassificationByFact": {
+        "marker-005": "PRESERVED",
+        "record-005": "MISSING"
+      }
+    },
+    "notes": "marker appears in both content text and structuredContent (allowed mirror, max 2 on Cline JSON form, 1 on Goose text form)."
+  },
+  "sha256": "0b7507ae1b2ce2ff7d2be19983158f954325c80d1c764e88115b393c9c06dfbd"
+}

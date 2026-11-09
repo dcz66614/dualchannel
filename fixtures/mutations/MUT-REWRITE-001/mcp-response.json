@@ -1,0 +1,1 @@
+{"result":{"content":[{"type":"text","text":"Numeric record ready."}],"structuredContent":{"count_int":42,"count_str":"42","price":19.95,"price_str":"19.95"},"isError":false},"jsonrpc":"2.0","id":3}

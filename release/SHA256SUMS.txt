@@ -1,0 +1,12 @@
+# P018 DualChannel release SHA-256 sums — freeze commit 149a7fe78b24e271db29fc392df88cd20c9d36e7
+# Bare names are files in release/ itself; package-lock.json is relative to the repository root.
+# This file holds no entry for itself; the zips hold no entry for their own hash.
+1527fe550137c7d91e228b76747fc138f96a98c94d6532141307b19b7e399386  P018-dualchannel-source.zip
+ddc3411b22861d1b2b5ac4ce55be3f84b23e2d873d59e54667f1dd67467f1b38  P018-dualchannel-dist.zip
+33fcc28a0a31804ec44f0853072060abb2e6ba829bf36de991088fa89698a6c6  package-lock.json
+82e448ee3a9cbed1ef3519b2f168672ecb3810ce4cdcdcd94e36af7d0b6affc6  source-manifest.csv
+1b52008359a515fe551873d5c827f4fde3644822b34ac1b95558e689a04dfc8f  RELEASE_NOTES.md
+5b2f93d371a2719bed762a7d260f50cbd21c2545fb3253eec20a0002d0477e84  REVIEW_INDEX.md
+f49561eada4c58545e64367439585f69f26dedae5c2e4f47fc2b9e2543de65e4  REVIEW_PACK_01.md
+b7cbdae7e6058eb91a4b698bcb0d2962eaf3bf18e0f11d100ef2a0d8f8d6baf0  REVIEW_PACK_02.md
+e62d6a8a5c33a2be27cc44d7cb99088758095bec0f03754aa69d2a326e9511e8  commit.txt

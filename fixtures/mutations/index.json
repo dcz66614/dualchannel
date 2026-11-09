@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "dualchannel.mutation-index.v1",
+  "count": 8,
+  "byOperation": {
+    "CONFLICT_VALUE": 2,
+    "DROP_FIELD": 2,
+    "DUPLICATE_FACT": 2,
+    "REWRITE_VALUE": 2
+  },
+  "note": "Mutation suite does NOT count towards the 32 golden fixtures. mutationHash is the SHA-256 of the mutated Provider request body string before the trailing newline written to provider-request.json (S0 definition).",
+  "mutations": [
+    {
+      "mutationId": "MUT-CONFLICT-001",
+      "parentFixtureId": "DC-005",
+      "parentClient": "cline",
+      "operation": "CONFLICT_VALUE",
+      "affectedFactId": "marker-005",
+      "expectedClassification": "CONFLICTED",
+      "replacementValue": "SYNTHETIC-CONFLICT-MUT-CONFLICT-001",
+      "mutationHash": "34e89632d1e7abf903dd6c2d59796ec3fd0755a46c9668d2d9122407cb6093a9",
+      "providerRequestFileSha256": "69129d7d19a1cebb819ee3d07dc7de1aa64ef1e3038352c15b3cc4ba2d91b3bf",
+      "mutationFile": "mutations/MUT-CONFLICT-001/mutation.json"
+    },
+    {
+      "mutationId": "MUT-CONFLICT-002",
+      "parentFixtureId": "DC-021",
+      "parentClient": "cline",
+      "operation": "CONFLICT_VALUE",
+      "affectedFactId": "order-021",
+      "expectedClassification": "CONFLICTED",
+      "replacementValue": "SYNTHETIC-CONFLICT-MUT-CONFLICT-002",
+      "mutationHash": "f5892e68d99b76a07ddec78aabf08d94cb878a0f95f22b928dfedda38e41a44d",
+      "providerRequestFileSha256": "1b01bdbbd7626a2120c6c22c3dd0d7143bc521fb5212b1b2015a7f4ee35d1031",
+      "mutationFile": "mutations/MUT-CONFLICT-002/mutation.json"
+    },
+    {
+      "mutationId": "MUT-DROP-001",
+      "parentFixtureId": "DC-019",
+      "parentClient": "cline",
+      "operation": "DROP_FIELD",
+      "affectedFactId": "value-019-a",
+      "expectedClassification": "MISSING",
+      "replacementValue": null,
+      "mutationHash": "0c0554e513cb5ffacbf332a1cbf868bd43634138df2cef5217bc8a0ba55666e8",
+      "providerRequestFileSha256": "d196bfd484b947b3bf13930314955881f3a9dbe8d1a6332dcbc60af02d554d9c",
+      "mutationFile": "mutations/MUT-DROP-001/mutation.json"
+    },
+    {
+      "mutationId": "MUT-DROP-002",
+      "parentFixtureId": "DC-002",
+      "parentClient": "goose",
+      "operation": "DROP_FIELD",
+      "affectedFactId": "line-002-second",
+      "expectedClassification": "MISSING",
+      "replacementValue": null,
+      "mutationHash": "d099b6a33aa8df103acc799f60338bd2b7351cbc6830de82551a40f00658c652",
+      "providerRequestFileSha256": "e9de8209cda7f9700780f373cf85ca9b824971afbda65556f93c8624fedc1254",
+      "mutationFile": "mutations/MUT-DROP-002/mutation.json"
+    },
+    {
+      "mutationId": "MUT-DUP-001",
+      "parentFixtureId": "DC-019",
+      "parentClient": "cline",
+      "operation": "DUPLICATE_FACT",
+      "affectedFactId": "id-019-a",
+      "expectedClassification": "DUPLICATED",
+      "replacementValue": null,
+      "mutationHash": "34ba21c78e7b884ba52d52b494fedcd9707aa0a7e5e0a3115305b579a572f946",
+      "providerRequestFileSha256": "18193ea49734a3eec78f987a636f59b06c2c19b95f14fe1b71696c03ef977aba",
+      "mutationFile": "mutations/MUT-DUP-001/mutation.json"
+    },
+    {
+      "mutationId": "MUT-DUP-002",
+      "parentFixtureId": "DC-002",
+      "parentClient": "goose",
+      "operation": "DUPLICATE_FACT",
+      "affectedFactId": "line-002-second",
+      "expectedClassification": "DUPLICATED",
+      "replacementValue": null,
+      "mutationHash": "1425e49da906983aa4cac04f37bcbfd8d6ed5750a37327933637f730071b2970",
+      "providerRequestFileSha256": "5bfaad0b3d94374aec351de9726ab3619e08fd0eb98b55b271481a6c44273e85",
+      "mutationFile": "mutations/MUT-DUP-002/mutation.json"
+    },
+    {
+      "mutationId": "MUT-REWRITE-001",
+      "parentFixtureId": "DC-010",
+      "parentClient": "cline",
+      "operation": "REWRITE_VALUE",
+      "affectedFactId": "count-int-010",
+      "expectedClassification": "REWRITTEN",
+      "replacementValue": 43,
+      "mutationHash": "781fdec899540b9c9c24c1530d2796f55e5831396be1543d494d1bdfa27f365b",
+      "providerRequestFileSha256": "8e09b32d69c92ba773d6928f8f0dd9b0bbd9ddc7c77ea6a7cfb2a09b9ea5c64c",
+      "mutationFile": "mutations/MUT-REWRITE-001/mutation.json"
+    },
+    {
+      "mutationId": "MUT-REWRITE-002",
+      "parentFixtureId": "DC-002",
+      "parentClient": "goose",
+      "operation": "REWRITE_VALUE",
+      "affectedFactId": "line-002-second",
+      "expectedClassification": "REWRITTEN",
+      "replacementValue": "Second synthetic line SYNTHETIC-VALUE-002-SECOND-REWRITTEN.",
+      "mutationHash": "bb52b6e7fbee0cdfdc7a063deafa4f9c3638624490859db4d05e1358e67aa43a",
+      "providerRequestFileSha256": "0afad3f9bc4a8de803179e1983af00413009f6be2342a0b446e3022ae00478df",
+      "mutationFile": "mutations/MUT-REWRITE-002/mutation.json"
+    }
+  ]
+}

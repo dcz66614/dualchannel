@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-003",
+  "category": "text",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "中文合成记录：SYNTHETIC-VALUE-003-中文，café — naïve — ☃ snowman，标点！！"
+      }
+    ],
+    "isError": false
+  },
+  "facts": [
+    {
+      "factId": "text-003-full",
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "expectedValue": "中文合成记录：SYNTHETIC-VALUE-003-中文，café — naïve — ☃ snowman，标点！！",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "token-003",
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-003-中文",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "PRESERVED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "text-003-full": "PRESERVED",
+        "token-003": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "text-003-full": "PRESERVED",
+        "token-003": "PRESERVED"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "15fc494d223525a7d3426ced31c365cd1cebf335d4d7545acae5b639430b0ba6"
+}

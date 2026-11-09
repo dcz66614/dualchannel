@@ -1,0 +1,12 @@
+{
+  "mutationId": "MUT-DROP-002",
+  "parentFixtureId": "DC-002",
+  "parentClient": "goose",
+  "parentCaptureDir": "evidence/s0/captures/goose-DC-002",
+  "operation": "DROP_FIELD",
+  "affectedFactId": "line-002-second",
+  "expectedClassification": "MISSING",
+  "replacementValue": null,
+  "mutationHash": "d099b6a33aa8df103acc799f60338bd2b7351cbc6830de82551a40f00658c652",
+  "notes": "DROP_FIELD applied to the captured Provider request body; MCP source copied verbatim."
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-011",
+  "category": "nested-json",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Unicode record ready."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "合成键": "SYNTHETIC-VALUE-011-KEY",
+      "emoji🎉": "SYNTHETIC-VALUE-011-EMOJI",
+      "nested": {
+        "café": "SYNTHETIC-VALUE-011-CAFE"
+      }
+    }
+  },
+  "facts": [
+    {
+      "factId": "key-011",
+      "sourcePaths": [
+        "$.structuredContent.合成键"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-011-KEY",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "emoji-011",
+      "sourcePaths": [
+        "$.structuredContent.emoji🎉"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-011-EMOJI",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "cafe-011",
+      "sourcePaths": [
+        "$.structuredContent.nested.café"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-011-CAFE",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "key-011": "PRESERVED",
+        "emoji-011": "PRESERVED",
+        "cafe-011": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "key-011": "MISSING",
+        "emoji-011": "MISSING",
+        "cafe-011": "MISSING"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "4db7f8ad55f9f5d6417c562add695ef7dd5340c231b09936e05e0a5e471e84d3"
+}

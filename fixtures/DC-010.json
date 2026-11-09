@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-010",
+  "category": "nested-json",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Numeric record ready."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "count_int": 42,
+      "count_str": "42",
+      "price": 19.95,
+      "price_str": "19.95"
+    }
+  },
+  "facts": [
+    {
+      "factId": "count-int-010",
+      "sourcePaths": [
+        "$.structuredContent.count_int"
+      ],
+      "expectedValue": 42,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "count-str-010",
+      "sourcePaths": [
+        "$.structuredContent.count_str"
+      ],
+      "expectedValue": "42",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "price-010",
+      "sourcePaths": [
+        "$.structuredContent.price"
+      ],
+      "expectedValue": 19.95,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "price-str-010",
+      "sourcePaths": [
+        "$.structuredContent.price_str"
+      ],
+      "expectedValue": "19.95",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "count-int-010": "PRESERVED",
+        "count-str-010": "PRESERVED",
+        "price-010": "PRESERVED",
+        "price-str-010": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "count-int-010": "MISSING",
+        "count-str-010": "MISSING",
+        "price-010": "MISSING",
+        "price-str-010": "MISSING"
+      }
+    },
+    "notes": "Number vs numeric-string type distinction; Oracle compares type-sensitively in JSON form."
+  },
+  "sha256": "4b3b07df03f0e99cedfa908123534b0c43a20523e7bdeff27227a68dc8d9d8e4"
+}

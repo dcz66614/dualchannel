@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-010",
+  "clientId": "cline",
+  "fixtureSha256": "4b3b07df03f0e99cedfa908123534b0c43a20523e7bdeff27227a68dc8d9d8e4",
+  "mcpResponseSha256": "44aacfb21c16b87e88603300efba36960bebf5f3c11157107372cd0c3b6a6b91",
+  "providerBodySha256": "781fdec899540b9c9c24c1530d2796f55e5831396be1543d494d1bdfa27f365b",
+  "providerBodyCanonicalSha256": "a6a2f405d07e8d0bdb0017bc03e971a48cca794596e97606493af76aa68338ed",
+  "facts": [
+    {
+      "factId": "count-int-010",
+      "classification": "REWRITTEN",
+      "expectedValue": 42,
+      "observedValues": [
+        43
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.count_int"
+      ],
+      "representation": "json",
+      "witness": "declared path carries a different value: ['43']",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": false
+    },
+    {
+      "factId": "count-str-010",
+      "classification": "PRESERVED",
+      "expectedValue": "42",
+      "observedValues": [
+        "42"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.count_str"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "price-010",
+      "classification": "PRESERVED",
+      "expectedValue": 19.95,
+      "observedValues": [
+        19.95
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.price"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "price-str-010",
+      "classification": "PRESERVED",
+      "expectedValue": "19.95",
+      "observedValues": [
+        "19.95"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.price_str"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 1,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 4,
+    "preservedRequired": 3,
+    "retentionRate": 0.75,
+    "predictionAgreement": "3/4"
+  },
+  "problems": []
+}

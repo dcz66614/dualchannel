@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-030",
+  "category": "error",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "error": {
+      "code": -32601,
+      "message": "Method not found: get_fixture is not available for fixture DC-030 (simulated tool-not-found).",
+      "data": {
+        "fixture_id": "DC-030"
+      }
+    }
+  },
+  "facts": [
+    {
+      "factId": "code-030",
+      "sourcePaths": [
+        "$.error.code"
+      ],
+      "expectedValue": -32601,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "message-030",
+      "sourcePaths": [
+        "$.error.message"
+      ],
+      "expectedValue": "Method not found",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "PRESERVED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "code-030": "PRESERVED",
+        "message-030": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "code-030": "PRESERVED",
+        "message-030": "PRESERVED"
+      }
+    },
+    "notes": "JSON-RPC Method-not-found error, simulating a tool that does not exist. PILOT 2026-11-07: both clients forward the protocol error to the model as a tool message (same rendering as DC-029), so MODEL_VISIBLE."
+  },
+  "sha256": "d3fa0cf3685eb60827988313680081f8a76d10d9bad8b15bc4d42368668dece7"
+}

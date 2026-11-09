@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-018",
+  "category": "image",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "image",
+        "data": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNoaGj4DwAFhAKAjM1mJgAAAABJRU5ErkJggg==",
+        "mimeType": "image/png"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "image_id": "IMG-DC-018-A",
+      "mime": "image/png",
+      "width": 1,
+      "height": 1,
+      "label": "SYNTHETIC-LABEL-018"
+    }
+  },
+  "facts": [
+    {
+      "factId": "image-018",
+      "sourcePaths": [
+        "$.content[0].data"
+      ],
+      "expectedValue": "1efc831f8ea71eae240f32cdc0a142281755b6c6bff33903a68dd249fe530dae",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "image-data",
+        "image-placeholder"
+      ],
+      "valueKind": "image-sha256",
+      "mime": "image/png"
+    },
+    {
+      "factId": "label-018",
+      "sourcePaths": [
+        "$.structuredContent.label"
+      ],
+      "expectedValue": "SYNTHETIC-LABEL-018",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "width-018",
+      "sourcePaths": [
+        "$.structuredContent.width"
+      ],
+      "expectedValue": 1,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "image-018": "PRESERVED",
+        "label-018": "PRESERVED",
+        "width-018": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "image-018": "MISSING",
+        "label-018": "MISSING",
+        "width-018": "MISSING"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "243371bfe19c3233ceb2404bc806dbe05c849fcc33b7c9c002798ebacb979442"
+}

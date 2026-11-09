@@ -1,0 +1,132 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-014",
+  "category": "image",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "image",
+        "data": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGP4z8DwHwAFAAH/iZk9HQAAAABJRU5ErkJggg==",
+        "mimeType": "image/png"
+      },
+      {
+        "type": "image",
+        "data": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGNgYPj/HwADAgH/5ncLrgAAAABJRU5ErkJggg==",
+        "mimeType": "image/png"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "image_ids": [
+        "IMG-DC-014-A",
+        "IMG-DC-014-B"
+      ]
+    }
+  },
+  "facts": [
+    {
+      "factId": "image-014-a",
+      "sourcePaths": [
+        "$.content[0].data"
+      ],
+      "expectedValue": "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "image-data",
+        "image-placeholder"
+      ],
+      "valueKind": "image-sha256",
+      "mime": "image/png"
+    },
+    {
+      "factId": "image-014-b",
+      "sourcePaths": [
+        "$.content[1].data"
+      ],
+      "expectedValue": "6a34118ba2e0bf5da5ab14cb63b121e2e8b2987a876668a9b2f9c30e1357470b",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "image-data",
+        "image-placeholder"
+      ],
+      "valueKind": "image-sha256",
+      "mime": "image/png"
+    },
+    {
+      "factId": "image-id-014-a",
+      "sourcePaths": [
+        "$.structuredContent.image_ids[0]"
+      ],
+      "expectedValue": "IMG-DC-014-A",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "image-id-014-b",
+      "sourcePaths": [
+        "$.structuredContent.image_ids[1]"
+      ],
+      "expectedValue": "IMG-DC-014-B",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "image-014-a": "PRESERVED",
+        "image-014-b": "PRESERVED",
+        "image-id-014-a": "PRESERVED",
+        "image-id-014-b": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "image-014-a": "MISSING",
+        "image-014-b": "MISSING",
+        "image-id-014-a": "MISSING",
+        "image-id-014-b": "MISSING"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804"
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-008",
+  "category": "nested-json",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Array record ready."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "groups": [
+        {
+          "name": "SYNTHETIC-GROUP-008-A",
+          "members": [
+            {
+              "id": "DCF-008-M1",
+              "tag": "SYNTHETIC-TAG-008-M1"
+            },
+            {
+              "id": "DCF-008-M2",
+              "tag": "SYNTHETIC-TAG-008-M2"
+            }
+          ]
+        },
+        {
+          "name": "SYNTHETIC-GROUP-008-B",
+          "members": []
+        }
+      ]
+    }
+  },
+  "facts": [
+    {
+      "factId": "group-008-a",
+      "sourcePaths": [
+        "$.structuredContent.groups[0].name"
+      ],
+      "expectedValue": "SYNTHETIC-GROUP-008-A",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "tag-008-m1",
+      "sourcePaths": [
+        "$.structuredContent.groups[0].members[0].tag"
+      ],
+      "expectedValue": "SYNTHETIC-TAG-008-M1",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "tag-008-m2",
+      "sourcePaths": [
+        "$.structuredContent.groups[0].members[1].tag"
+      ],
+      "expectedValue": "SYNTHETIC-TAG-008-M2",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "group-008-a": "PRESERVED",
+        "tag-008-m1": "PRESERVED",
+        "tag-008-m2": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "group-008-a": "MISSING",
+        "tag-008-m1": "MISSING",
+        "tag-008-m2": "MISSING"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "0a253495b672fc77b44ebcb7169c258d00e88f49c99a5e6be6cc33db88c6e822"
+}

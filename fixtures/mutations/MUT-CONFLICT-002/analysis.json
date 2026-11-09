@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-021",
+  "clientId": "cline",
+  "fixtureSha256": "9c2195de15ceb37a53cf43412537bbb5e20da1fe8929c9da57ac91ba7169632e",
+  "mcpResponseSha256": "c9e88bc6f15ff83ee9493e6456dd753a61a9456f1d14a87861ef418100e32dbf",
+  "providerBodySha256": "f5892e68d99b76a07ddec78aabf08d94cb878a0f95f22b928dfedda38e41a44d",
+  "providerBodyCanonicalSha256": "0691112de3ae6e1e0c0f9dc20e633090e6459a9c34a282975554f0cc628eb350",
+  "facts": [
+    {
+      "factId": "order-021",
+      "classification": "CONFLICTED",
+      "expectedValue": "DCF-021-ORDER",
+      "observedValues": [
+        "DCF-021-ORDER",
+        "{\"order_id\": \"SYNTHETIC-CONFLICT-MUT-CONFLICT-002\", \"total\": 55.25}"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 2,
+      "providerPaths": [
+        "$.content[0].text",
+        "$.structuredContent.order_id"
+      ],
+      "representation": "json",
+      "witness": "declared paths carry different values: ['\"DCF-021-ORDER\"', '\"{\\\\\"order_id\\\\\": \\\\\"SYNTHETIC-CONFLICT-MUT-CONFLICT-002\\\\\", \\\\\"total\\\\\": 55.25}\"']",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": false
+    },
+    {
+      "factId": "total-021",
+      "classification": "PRESERVED",
+      "expectedValue": 55.25,
+      "observedValues": [
+        55.25
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 2,
+      "providerPaths": [
+        "$.structuredContent.total"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 1,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 1,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 1,
+    "retentionRate": 0.5,
+    "predictionAgreement": "1/2"
+  },
+  "problems": []
+}

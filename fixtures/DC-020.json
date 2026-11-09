@@ -1,0 +1,111 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-020",
+  "category": "structured",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Structured record ready."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "order_id": "DCF-020-ORDER",
+      "total": 99.5,
+      "currency": "SYNTHETIC-CUR-020",
+      "lines": [
+        {
+          "sku": "DCF-020-SKU-1",
+          "qty": 1
+        }
+      ]
+    }
+  },
+  "facts": [
+    {
+      "factId": "order-020",
+      "sourcePaths": [
+        "$.structuredContent.order_id"
+      ],
+      "expectedValue": "DCF-020-ORDER",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "total-020",
+      "sourcePaths": [
+        "$.structuredContent.total"
+      ],
+      "expectedValue": 99.5,
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "currency-020",
+      "sourcePaths": [
+        "$.structuredContent.currency"
+      ],
+      "expectedValue": "SYNTHETIC-CUR-020",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "order-020": "PRESERVED",
+        "total-020": "PRESERVED",
+        "currency-020": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "order-020": "MISSING",
+        "total-020": "MISSING",
+        "currency-020": "MISSING"
+      }
+    },
+    "notes": ""
+  },
+  "sha256": "a2678363f5ff2c72f194762e33a32f267619524a221b13f2436dea22a1fe3ac8"
+}

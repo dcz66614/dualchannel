@@ -1,0 +1,12 @@
+{
+  "mutationId": "MUT-DUP-002",
+  "parentFixtureId": "DC-002",
+  "parentClient": "goose",
+  "parentCaptureDir": "evidence/s0/captures/goose-DC-002",
+  "operation": "DUPLICATE_FACT",
+  "affectedFactId": "line-002-second",
+  "expectedClassification": "DUPLICATED",
+  "replacementValue": null,
+  "mutationHash": "1425e49da906983aa4cac04f37bcbfd8d6ed5750a37327933637f730071b2970",
+  "notes": "DUPLICATE_FACT applied to the captured Provider request body; MCP source copied verbatim."
+}

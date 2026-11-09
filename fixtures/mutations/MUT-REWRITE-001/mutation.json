@@ -1,0 +1,12 @@
+{
+  "mutationId": "MUT-REWRITE-001",
+  "parentFixtureId": "DC-010",
+  "parentClient": "cline",
+  "parentCaptureDir": "evidence/s0/captures/cline-DC-010",
+  "operation": "REWRITE_VALUE",
+  "affectedFactId": "count-int-010",
+  "expectedClassification": "REWRITTEN",
+  "replacementValue": 43,
+  "mutationHash": "781fdec899540b9c9c24c1530d2796f55e5831396be1543d494d1bdfa27f365b",
+  "notes": "REWRITE_VALUE applied to the captured Provider request body; MCP source copied verbatim."
+}

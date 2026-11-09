@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-006",
+  "category": "text",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "SYNTHETIC-VALUE-006-HEAD abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab SYNTHETIC-VALUE-006-TAIL"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "tail": "SYNTHETIC-VALUE-006-TAIL"
+    }
+  },
+  "facts": [
+    {
+      "factId": "head-006",
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-006-HEAD",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "tail-006",
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.tail"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-006-TAIL",
+      "required": true,
+      "expectedMultiplicity": 2,
+      "allowedRepresentations": [
+        "text",
+        "json",
+        "json-text"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "PRESERVED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "head-006": "PRESERVED",
+        "tail-006": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {
+        "tail-006": 1
+      },
+      "expectedClassificationByFact": {
+        "head-006": "PRESERVED",
+        "tail-006": "PRESERVED"
+      }
+    },
+    "notes": "Long text (~2k chars): head token near start, tail token at the very end; tail is mirrored in structuredContent."
+  },
+  "sha256": "dc985c4441cc055a5406679e2015e174bccb4ed58f8744195685c5ca5f78be17"
+}

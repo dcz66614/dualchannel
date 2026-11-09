@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-025",
+  "category": "structured",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "SYNTHETIC-VALUE-025-TEXT"
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "value": "SYNTHETIC-VALUE-025-STRUCTURED",
+      "note": "conflict fixture"
+    }
+  },
+  "facts": [
+    {
+      "factId": "value-025",
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.value"
+      ],
+      "expectedValue": "SYNTHETIC-VALUE-025-STRUCTURED",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "text",
+        "json",
+        "json-text"
+      ]
+    },
+    {
+      "factId": "note-025",
+      "sourcePaths": [
+        "$.structuredContent.note"
+      ],
+      "expectedValue": "conflict fixture",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "MIXED",
+    "goose": "MIXED"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "value-025": "CONFLICTED",
+        "note-025": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "value-025": "CONFLICTED",
+        "note-025": "MISSING"
+      }
+    },
+    "notes": "Source conflict: content text carries SYNTHETIC-VALUE-025-TEXT while structuredContent carries a different value for the same fact. Source conflict is reported as CONFLICTED on both paths before any provider check."
+  },
+  "sha256": "9b0f80301d27b2d44191c4f1f3e0c92d6e3f16665ffb61e7aa1d7175ccff86b4"
+}

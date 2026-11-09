@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "dualchannel.fixture.v1",
+  "fixtureId": "DC-031",
+  "category": "error",
+  "protocolProfile": "client-negotiated",
+  "tool": {
+    "name": "get_fixture",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "fixture_id": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "fixture_id"
+      ]
+    },
+    "outputSchema": {
+      "type": "object",
+      "properties": {
+        "count": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "count"
+      ]
+    }
+  },
+  "mcpResponse": {
+    "content": [
+      {
+        "type": "text",
+        "text": "Count record ready."
+      }
+    ],
+    "isError": false,
+    "structuredContent": {
+      "count": "two",
+      "label": "SYNTHETIC-LABEL-031"
+    }
+  },
+  "facts": [
+    {
+      "factId": "count-031",
+      "sourcePaths": [
+        "$.structuredContent.count"
+      ],
+      "expectedValue": "two",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    },
+    {
+      "factId": "label-031",
+      "sourcePaths": [
+        "$.structuredContent.label"
+      ],
+      "expectedValue": "SYNTHETIC-LABEL-031",
+      "required": true,
+      "expectedMultiplicity": 1,
+      "allowedRepresentations": [
+        "json"
+      ]
+    }
+  ],
+  "expectedDisposition": "MODEL_VISIBLE",
+  "expectedClassification": {
+    "cline": "PRESERVED",
+    "goose": "MISSING"
+  },
+  "clientProjection": {
+    "cline": {
+      "toolMessageForm": "json",
+      "locations": [
+        "messages[] with role=tool -> content (JSON string of the full MCP result) -> same paths as sourcePaths"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "count-031": "PRESERVED",
+        "label-031": "PRESERVED"
+      }
+    },
+    "goose": {
+      "toolMessageForm": "text",
+      "locations": [
+        "messages[] with role=tool -> content (flattened plain text of MCP content blocks only)"
+      ],
+      "expectedMultiplicityByFact": {},
+      "expectedClassificationByFact": {
+        "count-031": "MISSING",
+        "label-031": "MISSING"
+      }
+    },
+    "notes": "outputSchema declares count as integer but the server returns the string 'two'. The fixture checks that the as-returned value (not the schema-conformant one) is what reaches the model; the mismatch itself is a schema violation, not a client rewrite."
+  },
+  "sha256": "6bc3e961571aad31d9c2d2cec1cfeaf0f45b91b15977d0e2fc1f406fb35880e6"
+}
