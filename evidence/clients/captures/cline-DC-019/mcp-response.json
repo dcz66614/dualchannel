@@ -1,0 +1,1 @@
+{"result":{"content":[{"type":"text","text":"Found two synthetic records."}],"structuredContent":{"count":2,"items":[{"id":"DCF-019-A","value":"SYNTHETIC-VALUE-A"},{"id":"DCF-019-B","value":"SYNTHETIC-VALUE-B"}]},"isError":false},"jsonrpc":"2.0","id":3}

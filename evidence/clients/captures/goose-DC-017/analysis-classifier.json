@@ -1,0 +1,105 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-017",
+  "clientId": "goose",
+  "facts": [
+    {
+      "factId": "image-017",
+      "classification": "MISSING",
+      "expectedValue": "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].data"
+      ],
+      "providerPaths": [],
+      "representation": "image-data",
+      "witness": "no image block carries the expected data",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].data"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (inspected; no matching value)"
+        ]
+      }
+    },
+    {
+      "factId": "hash-text-017",
+      "classification": "MISSING",
+      "expectedValue": "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.sha256"
+      ],
+      "providerPaths": [],
+      "representation": "none",
+      "witness": "expected value absent from the provider request",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.sha256"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (inspected; no matching value)"
+        ]
+      }
+    },
+    {
+      "factId": "witness-017",
+      "classification": "PRESERVED",
+      "expectedValue": "Image hash witness SYNTHETIC-VALUE-017-WITNESS.",
+      "observedValues": [
+        "Image hash witness SYNTHETIC-VALUE-017-WITNESS."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[1].text"
+      ],
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[1].text"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (flattened text)"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 1,
+      "MISSING": 2,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 1,
+    "retentionRate": 0.3333333333333333,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

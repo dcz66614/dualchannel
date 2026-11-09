@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "dualchannel.capture.v1",
+  "runId": "T009-goose-DC-023-2026-11-08_03-18-47-480",
+  "fixtureId": "DC-023",
+  "client": {
+    "id": "goose",
+    "version": "1.57.0"
+  },
+  "protocolVersion": "2025-11-25",
+  "mcpTrace": {
+    "requestId": "3",
+    "method": "tools/call",
+    "toolName": "get_fixture",
+    "fixtureId": "DC-023",
+    "rawRequestSha256": "cb6351e7ccdc8dba548b96ff98f26a0a3e69eeb51546b4f95d4672948d739dcd",
+    "rawResponseSha256": "a2889ddf69bfdcad6a7f2057af07ed4e0b207b964dc4ea4f6cb560b4c675a535",
+    "rawRequestFile": "mcp-request.json",
+    "rawResponseFile": "mcp-response.json",
+    "responseSeen": true,
+    "captureErrorCount": 0
+  },
+  "providerTrace": {
+    "endpoint": "127.0.0.1",
+    "path": "/v1/chat/completions",
+    "requestIndex": 3,
+    "lastRequestIndex": 3,
+    "containsToolResult": true,
+    "rawBodySha256": "76ed3ca58f1f4a75aa1e1d47cfa84727814f1cc7e30e5486966af40a1ca1aa95",
+    "bodyFile": "provider-request.json",
+    "requestId": "3"
+  },
+  "correlation": {
+    "mcpRequestId": "3",
+    "providerRequestIndex": 3,
+    "providerContainsToolResult": true,
+    "linkable": true
+  },
+  "captureErrors": [],
+  "redaction": {
+    "authorization": "<REDACTED>",
+    "redactedHeaders": [
+      "authorization"
+    ],
+    "note": "Authorization and other credential headers are redacted in the mock log; the only key used is the fixed dummy key (value redacted); no real keys, accounts or user paths are recorded."
+  },
+  "analysisFile": "analysis.json",
+  "clientOutcome": {
+    "mockPort": 38711,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false,
+    "runMs": 2064,
+    "mockChatCompletions": 3,
+    "mockToolResultPosts": 1,
+    "mockModelsGets": 1,
+    "mockNonLoopback": 0,
+    "mcpToolCalls": 1,
+    "mcpResponses": 4,
+    "homeCleanupRemoved": 0,
+    "configHash": "800f60095664c3c3c8e25a8e10c9cf958f0641bf6a05e95268cc6b314f8f8a91",
+    "configSnapshot": {
+      "goose-env.redacted.json": "{\n  \"GOOSE_PROVIDER\": \"openai\",\n  \"GOOSE_MODEL\": \"dualchannel-deterministic-v1\",\n  \"OPENAI_HOST\": \"http://127.0.0.1:38711\",\n  \"OPENAI_API_KEY\": \"<REDACTED>\",\n  \"XDG_CONFIG_HOME\": \"<ISOLATED>\",\n  \"XDG_DATA_HOME\": \"<ISOLATED>\",\n  \"XDG_STATE_HOME\": \"<ISOLATED>\"\n}\n"
+    }
+  },
+  "canonicalSha256": "05a262d59dc0e152912aa78482a145ef016bce993bc6ccc777f6a52cb48dad9e"
+}

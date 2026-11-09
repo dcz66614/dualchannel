@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-025",
+  "clientId": "goose",
+  "fixtureSha256": "9b0f80301d27b2d44191c4f1f3e0c92d6e3f16665ffb61e7aa1d7175ccff86b4",
+  "mcpResponseSha256": "a042e60b7b9892819dc04f808a581ddee72cb2edbf354528871e1c864b337dfe",
+  "providerBodySha256": "d4670d1d9336dc7dd388ef404be89e05420d6e9936eb1ccf080c61755178ba55",
+  "providerBodyCanonicalSha256": "92ae93f0c72e441b859404c7a2810e410393fecbc9fbb1fa842ff9a1e810651d",
+  "facts": [
+    {
+      "factId": "value-025",
+      "classification": "CONFLICTED",
+      "expectedValue": "SYNTHETIC-VALUE-025-STRUCTURED",
+      "observedValues": [
+        "SYNTHETIC-VALUE-025-STRUCTURED",
+        "SYNTHETIC-VALUE-025-TEXT"
+      ],
+      "multiplicity": 2,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.content[0].text",
+        "$.structuredContent.value"
+      ],
+      "representation": "source",
+      "witness": "source carries conflicting values: ['\"SYNTHETIC-VALUE-025-STRUCTURED\"', '\"SYNTHETIC-VALUE-025-TEXT\"']",
+      "expectedClassification": "CONFLICTED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "note-025",
+      "classification": "MISSING",
+      "expectedValue": "conflict fixture",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 1,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 1,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

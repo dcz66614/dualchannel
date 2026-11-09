@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-016",
+  "clientId": "goose",
+  "fixtureSha256": "d95ae0d8ff0e516d926478a11084a962cb21cb93cbc48238fdc78388eb77100c",
+  "mcpResponseSha256": "2b179d9075bbedae1234f906d1af3cf3a09a7f613adb7e091249ca197fa77480",
+  "providerBodySha256": "e01a33d4140251c45a0e08afb8891678d7eb774dc39b8590ae141482ef86a31e",
+  "providerBodyCanonicalSha256": "da0edf2d3703eaf3e927fc3a17a0b5f1d6932a567bc961f5c32184985eeea5e2",
+  "facts": [
+    {
+      "factId": "image-016",
+      "classification": "MISSING",
+      "expectedValue": "692f8b52e68cac05fbc3eaac19676555f171913729e39c3d4f98c530521456a8",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "image-data",
+      "witness": "no image data and no MIME placeholder in the flattened text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-id-016",
+      "classification": "MISSING",
+      "expectedValue": "IMG-DC-016-A",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "mime-016",
+      "classification": "MISSING",
+      "expectedValue": "image/jpeg",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 3,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

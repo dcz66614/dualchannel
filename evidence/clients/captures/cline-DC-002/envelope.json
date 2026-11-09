@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "dualchannel.capture.v1",
+  "runId": "T009-cline-DC-002-2026-11-08_03-18-47-480",
+  "fixtureId": "DC-002",
+  "client": {
+    "id": "cline",
+    "version": "3.0.74"
+  },
+  "protocolVersion": "2024-11-05",
+  "mcpTrace": {
+    "requestId": "3",
+    "method": "tools/call",
+    "toolName": "get_fixture",
+    "fixtureId": "DC-002",
+    "rawRequestSha256": "6f3d348a51c20b7cfa0dfabcf3d1c13d2164b75a0cb86762082f386bbad533e7",
+    "rawResponseSha256": "75d442eac5351f0459b65c72c72e964865acd198d071af22c89ae2743c05b6ca",
+    "rawRequestFile": "mcp-request.json",
+    "rawResponseFile": "mcp-response.json",
+    "responseSeen": true,
+    "captureErrorCount": 0
+  },
+  "providerTrace": {
+    "endpoint": "127.0.0.1",
+    "path": "/v1/chat/completions",
+    "requestIndex": 2,
+    "lastRequestIndex": 3,
+    "containsToolResult": true,
+    "rawBodySha256": "560e6e80102fbe10cf46b513ab774df9aff684bff4dc71e7c7af4e65bcf6f79d",
+    "bodyFile": "provider-request.json",
+    "requestId": "3"
+  },
+  "correlation": {
+    "mcpRequestId": "3",
+    "providerRequestIndex": 2,
+    "providerContainsToolResult": true,
+    "linkable": true
+  },
+  "captureErrors": [],
+  "redaction": {
+    "authorization": "<REDACTED>",
+    "redactedHeaders": [
+      "authorization"
+    ],
+    "note": "Authorization and other credential headers are redacted in the mock log; the only key used is the fixed dummy key (value redacted); no real keys, accounts or user paths are recorded."
+  },
+  "analysisFile": "analysis.json",
+  "clientOutcome": {
+    "mockPort": 36837,
+    "authExit0": true,
+    "mcpAddExit0": true,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false,
+    "runResultSeen": true,
+    "runResultNotError": true,
+    "runMs": 3830,
+    "mockChatCompletions": 3,
+    "mockToolResultPosts": 2,
+    "mockNonLoopback": 0,
+    "mcpToolCalls": 1,
+    "mcpResponses": 3,
+    "homeCleanupRemoved": 0,
+    "configHash": "26dd84db27235373bea9c015391a0d4c3bdd71a9df56b45efaf6f22cea07e74a",
+    "configSnapshot": {
+      "cline-providers.redacted.json": "{\n  \"version\": 1,\n  \"lastUsedProvider\": \"openai-compatible\",\n  \"modes\": {},\n  \"providers\": {\n    \"openai-compatible\": {\n      \"settings\": {\n        \"provider\": \"openai-compatible\",\n        \"apiKey\": \"<REDACTED>\",\n        \"model\": \"dualchannel-deterministic-v1\",\n        \"baseUrl\": \"http://127.0.0.1:36837/v1\"\n      },\n      \"updatedAt\": \"2026-11-08T03:19:05.584Z\",\n      \"tokenSource\": \"manual\"\n    }\n  }\n}\n",
+      "cline-mcp-settings.json": "{\n  \"mcpServers\": {\n    \"dualchannel-mock\": {\n      \"transport\": {\n        \"type\": \"stdio\",\n        \"command\": \"node\",\n        \"args\": [\n          \"/home/hatch/workspace/p018-dualchannel/dist/proxy/stdio-proxy.js\",\n          \"--capture-dir\",\n          \"/home/hatch/workspace/p018-dualchannel/evidence/clients/captures/cline-DC-002/proxy\",\n          \"--run-id\",\n          \"T009-cline-DC-002-2026-11-08_03-18-47-480\"\n        ]\n      }\n    }\n  }\n}\n"
+    }
+  },
+  "canonicalSha256": "a737b41323fbc8846b948a3676d36d9efcead10a69b13adea0600ecf581854ec"
+}

@@ -1,0 +1,10 @@
+
+    __( O)>  ● new session · openai dualchannel-deterministic-v1
+   \____)    20261108_1 · /home/hatch/workspace/p018-dualchannel
+     L L     goose is ready
+
+  ────────────────────────────────────────
+  ▸ get_fixture dualchannel-mock
+    fixture_id: DC-002
+
+First synthetic line SYNTHETIC-VALUE-002-FIRST.Second synthetic line SYNTHETIC-VALUE-002-SECOND.Third synthetic line SYNTHETIC-VALUE-002-THIRD.Tool result received for DC-002. DUALCHANNEL-DONE.

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-022",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "title-022",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-REPORT-022",
+      "observedValues": [
+        "SYNTHETIC-REPORT-022"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.report.title"
+      ],
+      "providerPaths": [
+        "$.structuredContent.report.title"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.report.title"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.report.title"
+        ]
+      }
+    },
+    {
+      "factId": "score-022",
+      "classification": "PRESERVED",
+      "expectedValue": 88.5,
+      "observedValues": [
+        88.5
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.report.score"
+      ],
+      "providerPaths": [
+        "$.structuredContent.report.score"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.report.score"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.report.score"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

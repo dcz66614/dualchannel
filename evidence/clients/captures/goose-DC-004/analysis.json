@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-004",
+  "clientId": "goose",
+  "fixtureSha256": "3efcf679fb4f2bc4a501808fd84d7ca28671c86432d272e743a31c08d508905f",
+  "mcpResponseSha256": "121a053aedd8a3a48a6249392eb1b56e6b0c32f1cc45186eb59a3c32095ff6c8",
+  "providerBodySha256": "8a7c7e9b5f226d90391cc3f79b3ce649c5692dba6a28487835e4004eb9136723",
+  "providerBodyCanonicalSha256": "db9fd52789aaeb0bdda0eb768242a5c363263f1f7bb794afe72b2ca9af1f920f",
+  "facts": [
+    {
+      "factId": "marker-004",
+      "classification": "PRESERVED",
+      "expectedValue": "Empty-block marker: SYNTHETIC-VALUE-004-MARKER.",
+      "observedValues": [
+        "Empty-block marker: SYNTHETIC-VALUE-004-MARKER."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "audience-004",
+      "classification": "MISSING",
+      "expectedValue": "user",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 1,
+      "MISSING": 1,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 1,
+    "preservedRequired": 1,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

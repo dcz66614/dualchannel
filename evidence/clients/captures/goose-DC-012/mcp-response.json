@@ -1,0 +1,1 @@
+{"result":{"content":[{"type":"text","text":"Deep record ready."}],"structuredContent":{"a":{"b":{"c":{"d":{"required_deep":"SYNTHETIC-VALUE-012-DEEP"}}}},"empty_val":null,"present":"SYNTHETIC-VALUE-012-PRESENT"},"isError":false},"jsonrpc":"2.0","id":3}

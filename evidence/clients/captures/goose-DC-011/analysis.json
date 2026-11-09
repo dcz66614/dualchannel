@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-011",
+  "clientId": "goose",
+  "fixtureSha256": "4db7f8ad55f9f5d6417c562add695ef7dd5340c231b09936e05e0a5e471e84d3",
+  "mcpResponseSha256": "789afdd144dbba4a00cdb53b95ad2efd0ec49e644e4a24c4df582b2cab4d422b",
+  "providerBodySha256": "5c9a118a5adba72f9f9848a78c6359a293a5df39beedf3d0dbbb9984d79d4f76",
+  "providerBodyCanonicalSha256": "d7b661dc1ac6aef145e7d96afb499b50c2ad90180c5a54864873ad3bd2d1fe97",
+  "facts": [
+    {
+      "factId": "key-011",
+      "classification": "MISSING",
+      "expectedValue": "SYNTHETIC-VALUE-011-KEY",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "emoji-011",
+      "classification": "MISSING",
+      "expectedValue": "SYNTHETIC-VALUE-011-EMOJI",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "cafe-011",
+      "classification": "MISSING",
+      "expectedValue": "SYNTHETIC-VALUE-011-CAFE",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 3,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

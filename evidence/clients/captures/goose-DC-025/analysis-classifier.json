@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-025",
+  "clientId": "goose",
+  "facts": [
+    {
+      "factId": "value-025",
+      "classification": "CONFLICTED",
+      "expectedValue": "SYNTHETIC-VALUE-025-STRUCTURED",
+      "observedValues": [
+        "SYNTHETIC-VALUE-025-TEXT",
+        "SYNTHETIC-VALUE-025-STRUCTURED"
+      ],
+      "multiplicity": 2,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.value"
+      ],
+      "providerPaths": [],
+      "representation": "none",
+      "witness": "source carries conflicting values for this fact: [\"SYNTHETIC-VALUE-025-TEXT\",\"SYNTHETIC-VALUE-025-STRUCTURED\"]",
+      "expectedClassification": "CONFLICTED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "source",
+      "sourceConflict": true,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text",
+          "mcp-response.json:$.structuredContent.value"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (inspected; no matching value)"
+        ]
+      }
+    },
+    {
+      "factId": "note-025",
+      "classification": "MISSING",
+      "expectedValue": "conflict fixture",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.note"
+      ],
+      "providerPaths": [],
+      "representation": "none",
+      "witness": "expected value absent from the provider request",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.note"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (inspected; no matching value)"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 1,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 1,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 0,
+    "retentionRate": 0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

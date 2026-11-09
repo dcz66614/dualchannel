@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-029",
+  "clientId": "goose",
+  "fixtureSha256": "7dc2fabdfc5ea74bfb60b962e3b17b88a50c78a74907082e9282b033572353f8",
+  "mcpResponseSha256": "dc5351880797725c2a7716126f126fc7649a242ff671b12ea5c6e4cbee30f4ff",
+  "providerBodySha256": "cdfee604384303d21add97c1897aadff94da3024034b2e30f6ba33b778962b0d",
+  "providerBodyCanonicalSha256": "8d4e710f5fab71e72cdfe828504da5b207c65183aa2150c81f2c2e93b6fc0e43",
+  "facts": [
+    {
+      "factId": "code-029",
+      "classification": "PRESERVED",
+      "expectedValue": -32602,
+      "observedValues": [
+        -32602
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<error-rendering>"
+      ],
+      "representation": "text",
+      "witness": "error rendering contains '-32602'",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "message-029",
+      "classification": "PRESERVED",
+      "expectedValue": "Invalid params",
+      "observedValues": [
+        "Invalid params"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<error-rendering>"
+      ],
+      "representation": "text",
+      "witness": "error rendering contains 'Invalid params'",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

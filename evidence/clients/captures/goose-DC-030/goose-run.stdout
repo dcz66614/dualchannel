@@ -1,0 +1,11 @@
+
+    __( O)>  ● new session · openai dualchannel-deterministic-v1
+   \____)    20261108_1 · /home/hatch/workspace/p018-dualchannel
+     L L     goose is ready
+
+  ────────────────────────────────────────
+  ▸ get_fixture dualchannel-mock
+    fixture_id: DC-030
+
+    -32601: MCP error -32601: Method not found: get_fixture is not available for fixture DC-030 (simulated tool-not-found).({"fixture_id":"DC-030"})
+Tool result received for DC-030. DUALCHANNEL-DONE.

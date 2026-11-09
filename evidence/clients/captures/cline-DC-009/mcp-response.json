@@ -1,0 +1,1 @@
+{"result":{"content":[{"type":"text","text":"{\"id\": \"DCF-009-A\", \"value\": \"SYNTHETIC-VALUE-009-A\", \"nested\": {\"flag\": true, \"n\": 7}}"}],"structuredContent":{"id":"DCF-009-A","value":"SYNTHETIC-VALUE-009-A"},"isError":false},"jsonrpc":"2.0","id":3}

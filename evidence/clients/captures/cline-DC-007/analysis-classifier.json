@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-007",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "name-007",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-USER-007",
+      "observedValues": [
+        "SYNTHETIC-USER-007"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.user.name"
+      ],
+      "providerPaths": [
+        "$.structuredContent.user.name"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.user.name"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.user.name"
+        ]
+      }
+    },
+    {
+      "factId": "email-007",
+      "classification": "PRESERVED",
+      "expectedValue": "synthetic-007@example.local",
+      "observedValues": [
+        "synthetic-007@example.local"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.user.contact.email"
+      ],
+      "providerPaths": [
+        "$.structuredContent.user.contact.email"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.user.contact.email"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.user.contact.email"
+        ]
+      }
+    },
+    {
+      "factId": "city-007",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-CITY-007",
+      "observedValues": [
+        "SYNTHETIC-CITY-007"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.user.contact.city"
+      ],
+      "providerPaths": [
+        "$.structuredContent.user.contact.city"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.user.contact.city"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.user.contact.city"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-028",
+  "clientId": "goose",
+  "fixtureSha256": "e43f35bbffc37ee5687c829f55ed47bfc627cfc048ff5dc136c8027161f211fe",
+  "mcpResponseSha256": "ec459b5844db16fe15c1ac5f782f6a091e622246e20da55b82244313e370e4d3",
+  "providerBodySha256": "ecbe51786db8ad5dce89a82cfa7599bebbf5696478ba879fcb32130502b55a9a",
+  "providerBodyCanonicalSha256": "1fca682157ef67ea048152be5d66ac9b09db52d0b24ffb19476ab3ba6e3b1f98",
+  "facts": [
+    {
+      "factId": "code-028",
+      "classification": "MISSING",
+      "expectedValue": "SYNTHETIC-ERR-028",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "message-028",
+      "classification": "MISSING",
+      "expectedValue": "SYNTHETIC-ERROR-028",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 2,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

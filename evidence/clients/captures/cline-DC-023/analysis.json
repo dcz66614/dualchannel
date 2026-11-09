@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-023",
+  "clientId": "cline",
+  "fixtureSha256": "ae94dc960ead76e4acac329474ac4a76c421807d1d1dffcb9b83956ec2751b4e",
+  "mcpResponseSha256": "a2889ddf69bfdcad6a7f2057af07ed4e0b207b964dc4ea4f6cb560b4c675a535",
+  "providerBodySha256": "cf5e847dd88ac7aaedcffbca0971d1c296928a17e86cfaff3690885a31581556",
+  "providerBodyCanonicalSha256": "809643a0dbb8922124b3dba761551fd54e8bacb5d39d24c7a5f7094e725bd105",
+  "facts": [
+    {
+      "factId": "present-023",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-023-PRESENT",
+      "observedValues": [
+        "SYNTHETIC-VALUE-023-PRESENT"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.present"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "null-023",
+      "classification": "PRESERVED",
+      "expectedValue": null,
+      "observedValues": [
+        null
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.explicit_null"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "absent-023",
+      "classification": "PRESERVED",
+      "expectedValue": null,
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "none",
+      "witness": "optional fact absent in the source and consistently absent in the provider request",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-024",
+  "clientId": "cline",
+  "fixtureSha256": "d2454c2fd774e7b8b9e09633ae1992d62f606e24f261333524534a3767370eb7",
+  "mcpResponseSha256": "f0e5d80bae3cd8ad65029ff3c92f2c920043304500fded74611400709482b8d0",
+  "providerBodySha256": "c9ed129f94d8e8dc8ee4f093d9827b148cab3e2bffe88d89f6f4e7017620f7cd",
+  "providerBodyCanonicalSha256": "90b43bab923085d6a7333567ddadf34a0f020fbf497501987dafbe07a2dd8ec4",
+  "facts": [
+    {
+      "factId": "sku-024-1",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-024-SKU-1",
+      "observedValues": [
+        "DCF-024-SKU-1"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.items[0].sku"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "qty-024-1",
+      "classification": "PRESERVED",
+      "expectedValue": 3,
+      "observedValues": [
+        3
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.items[0].qty"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "sku-024-2",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-024-SKU-2",
+      "observedValues": [
+        "DCF-024-SKU-2"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.items[1].sku"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "total-024",
+      "classification": "PRESERVED",
+      "expectedValue": 8,
+      "observedValues": [
+        8
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.total_qty"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 4,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 4,
+    "preservedRequired": 4,
+    "retentionRate": 1.0,
+    "predictionAgreement": "4/4"
+  },
+  "problems": []
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-001",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "text-001",
+      "classification": "PRESERVED",
+      "expectedValue": "The synthetic record value is SYNTHETIC-VALUE-001-ALPHA.",
+      "observedValues": [
+        "The synthetic record value is SYNTHETIC-VALUE-001-ALPHA."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "providerPaths": [
+        "$.content[0].text"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[0].text"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 1,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 1,
+    "preservedRequired": 1,
+    "retentionRate": 1,
+    "predictionAgreement": "1/1"
+  },
+  "problems": []
+}

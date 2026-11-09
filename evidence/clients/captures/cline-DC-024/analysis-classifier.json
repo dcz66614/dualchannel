@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-024",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "sku-024-1",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-024-SKU-1",
+      "observedValues": [
+        "DCF-024-SKU-1"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.items[0].sku"
+      ],
+      "providerPaths": [
+        "$.structuredContent.items[0].sku"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.items[0].sku"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.items[0].sku"
+        ]
+      }
+    },
+    {
+      "factId": "qty-024-1",
+      "classification": "PRESERVED",
+      "expectedValue": 3,
+      "observedValues": [
+        3
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.items[0].qty"
+      ],
+      "providerPaths": [
+        "$.structuredContent.items[0].qty"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.items[0].qty"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.items[0].qty"
+        ]
+      }
+    },
+    {
+      "factId": "sku-024-2",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-024-SKU-2",
+      "observedValues": [
+        "DCF-024-SKU-2"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.items[1].sku"
+      ],
+      "providerPaths": [
+        "$.structuredContent.items[1].sku"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.items[1].sku"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.items[1].sku"
+        ]
+      }
+    },
+    {
+      "factId": "total-024",
+      "classification": "PRESERVED",
+      "expectedValue": 8,
+      "observedValues": [
+        8
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.total_qty"
+      ],
+      "providerPaths": [
+        "$.structuredContent.total_qty"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.total_qty"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.total_qty"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 4,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 4,
+    "preservedRequired": 4,
+    "retentionRate": 1,
+    "predictionAgreement": "4/4"
+  },
+  "problems": []
+}

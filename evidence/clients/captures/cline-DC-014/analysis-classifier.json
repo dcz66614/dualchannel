@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-014",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "image-014-a",
+      "classification": "PRESERVED",
+      "expectedValue": "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5",
+      "observedValues": [
+        "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].data"
+      ],
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].data"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (image block)"
+        ]
+      }
+    },
+    {
+      "factId": "image-014-b",
+      "classification": "PRESERVED",
+      "expectedValue": "6a34118ba2e0bf5da5ab14cb63b121e2e8b2987a876668a9b2f9c30e1357470b",
+      "observedValues": [
+        "6a34118ba2e0bf5da5ab14cb63b121e2e8b2987a876668a9b2f9c30e1357470b"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[1].data"
+      ],
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[1].data"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (image block)"
+        ]
+      }
+    },
+    {
+      "factId": "image-id-014-a",
+      "classification": "PRESERVED",
+      "expectedValue": "IMG-DC-014-A",
+      "observedValues": [
+        "IMG-DC-014-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.image_ids[0]"
+      ],
+      "providerPaths": [
+        "$.structuredContent.image_ids[0]"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.image_ids[0]"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.image_ids[0]"
+        ]
+      }
+    },
+    {
+      "factId": "image-id-014-b",
+      "classification": "PRESERVED",
+      "expectedValue": "IMG-DC-014-B",
+      "observedValues": [
+        "IMG-DC-014-B"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.image_ids[1]"
+      ],
+      "providerPaths": [
+        "$.structuredContent.image_ids[1]"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.image_ids[1]"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.image_ids[1]"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 4,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 4,
+    "preservedRequired": 4,
+    "retentionRate": 1,
+    "predictionAgreement": "4/4"
+  },
+  "problems": []
+}

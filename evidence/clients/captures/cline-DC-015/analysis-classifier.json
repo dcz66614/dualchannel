@@ -1,0 +1,117 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-015",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "caption-015",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-015-CAPTION",
+      "observedValues": [
+        "SYNTHETIC-VALUE-015-CAPTION"
+      ],
+      "multiplicity": 2,
+      "allowedMultiplicity": 2,
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.caption"
+      ],
+      "providerPaths": [
+        "$.content[0].text",
+        "$.structuredContent.caption"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text",
+          "mcp-response.json:$.structuredContent.caption"
+        ],
+        "provider": [
+          "provider-request.json:$.content[0].text",
+          "provider-request.json:$.structuredContent.caption"
+        ]
+      }
+    },
+    {
+      "factId": "image-015",
+      "classification": "PRESERVED",
+      "expectedValue": "619b0e8b0c8741604b8628c64323444df334846a0dfe13963662586a3603f14c",
+      "observedValues": [
+        "619b0e8b0c8741604b8628c64323444df334846a0dfe13963662586a3603f14c"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[1].data"
+      ],
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[1].data"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (image block)"
+        ]
+      }
+    },
+    {
+      "factId": "image-id-015",
+      "classification": "PRESERVED",
+      "expectedValue": "IMG-DC-015-A",
+      "observedValues": [
+        "IMG-DC-015-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.image_id"
+      ],
+      "providerPaths": [
+        "$.structuredContent.image_id"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.image_id"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.image_id"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-022",
+  "clientId": "goose",
+  "fixtureSha256": "7e042be4f6792551e06f174af521654d313f030acd8e1c43dcb045487ed22e73",
+  "mcpResponseSha256": "f15840b0cc00f523d2bee2d9bf1d4199a600a24efed09233d684510793411194",
+  "providerBodySha256": "955b7bae03bcc472db3b0215427084b9b874b35ce134adb6b0a662458c5280e4",
+  "providerBodyCanonicalSha256": "d42cb9e92bc1507162e562e11f1fede1437c95ac9ea52d63157b83a0373cc15b",
+  "facts": [
+    {
+      "factId": "title-022",
+      "classification": "MISSING",
+      "expectedValue": "SYNTHETIC-REPORT-022",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "score-022",
+      "classification": "MISSING",
+      "expectedValue": 88.5,
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 2,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

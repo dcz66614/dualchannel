@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-002",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "line-002-first",
+      "classification": "PRESERVED",
+      "expectedValue": "First synthetic line SYNTHETIC-VALUE-002-FIRST.",
+      "observedValues": [
+        "First synthetic line SYNTHETIC-VALUE-002-FIRST."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "providerPaths": [
+        "$.content[0].text"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[0].text"
+        ]
+      }
+    },
+    {
+      "factId": "line-002-second",
+      "classification": "PRESERVED",
+      "expectedValue": "Second synthetic line SYNTHETIC-VALUE-002-SECOND.",
+      "observedValues": [
+        "Second synthetic line SYNTHETIC-VALUE-002-SECOND."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[1].text"
+      ],
+      "providerPaths": [
+        "$.content[1].text"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[1].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[1].text"
+        ]
+      }
+    },
+    {
+      "factId": "line-002-third",
+      "classification": "PRESERVED",
+      "expectedValue": "Third synthetic line SYNTHETIC-VALUE-002-THIRD.",
+      "observedValues": [
+        "Third synthetic line SYNTHETIC-VALUE-002-THIRD."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[2].text"
+      ],
+      "providerPaths": [
+        "$.content[2].text"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[2].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[2].text"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

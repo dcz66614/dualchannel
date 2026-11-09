@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-017",
+  "clientId": "goose",
+  "fixtureSha256": "c781a998b27cb74d801ce402b86568c29546d654c4519431ce1eaf2b5dec5974",
+  "mcpResponseSha256": "53cb0bc7ad0577b0d23b405597fa2ae75d82fb514c5aed05101e350a467a6a13",
+  "providerBodySha256": "1cedc2500b3b7ac12ccea4a730849be8d54de11d62c1e1081a2a4fa8cfedb6c8",
+  "providerBodyCanonicalSha256": "db2d4aad8ca302e2bc0e7c2834f206ca12caf82043b4bb6e029fbcd54e38da65",
+  "facts": [
+    {
+      "factId": "image-017",
+      "classification": "MISSING",
+      "expectedValue": "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "image-data",
+      "witness": "no image data and no MIME placeholder in the flattened text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "hash-text-017",
+      "classification": "MISSING",
+      "expectedValue": "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "witness-017",
+      "classification": "PRESERVED",
+      "expectedValue": "Image hash witness SYNTHETIC-VALUE-017-WITNESS.",
+      "observedValues": [
+        "Image hash witness SYNTHETIC-VALUE-017-WITNESS."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<text>"
+      ],
+      "representation": "text",
+      "witness": "value present in the flattened tool text",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 1,
+      "MISSING": 2,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 1,
+    "retentionRate": 0.3333333333333333,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

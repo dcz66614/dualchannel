@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-001",
+  "clientId": "cline",
+  "fixtureSha256": "292c25664db2664add3931936913b403cbd4023471f84056aafefdfe5b5365a5",
+  "mcpResponseSha256": "3974d35fc33da7c02a41192b219bbc3af9f521ae41b4b064c1500ea7bfd4aab5",
+  "providerBodySha256": "8d2fe05cdac06b6542662ec71679d6119aadcc98b8bc308b917ccf0a66fd866a",
+  "providerBodyCanonicalSha256": "7b24149c18ec2d8bf153f5bc9bfa7662efcc55f8179e493415a3224b03a52dd3",
+  "facts": [
+    {
+      "factId": "text-001",
+      "classification": "PRESERVED",
+      "expectedValue": "The synthetic record value is SYNTHETIC-VALUE-001-ALPHA.",
+      "observedValues": [
+        "The synthetic record value is SYNTHETIC-VALUE-001-ALPHA."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.content[0].text"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 1,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 1,
+    "preservedRequired": 1,
+    "retentionRate": 1.0,
+    "predictionAgreement": "1/1"
+  },
+  "problems": []
+}

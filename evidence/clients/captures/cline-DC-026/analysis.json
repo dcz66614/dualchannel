@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-026",
+  "clientId": "cline",
+  "fixtureSha256": "bcb3fa6f4cb3972da8811e7ec8da036536f16d3f4b4596e9fc11ee3b1afeb5cf",
+  "mcpResponseSha256": "791e6cd657da0274df3ac8ebd20c43f96c8896faa13bbeb86b704a169efe0bdc",
+  "providerBodySha256": "08e3c8bc998b6f789288b2fde50333ccb66b7413870db3dc0d97ef59ff297bd2",
+  "providerBodyCanonicalSha256": "0e6c4f5c6c719013a0eb82b0a2d8de13b288adbaa11643a450c51b0422d106a4",
+  "facts": [
+    {
+      "factId": "value-026",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-026-A",
+      "observedValues": [
+        "SYNTHETIC-VALUE-026-A"
+      ],
+      "multiplicity": 2,
+      "allowedMultiplicity": 2,
+      "providerPaths": [
+        "$.content[0].text",
+        "$.structuredContent.value"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "id-026",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-026-A",
+      "observedValues": [
+        "DCF-026-A"
+      ],
+      "multiplicity": 2,
+      "allowedMultiplicity": 2,
+      "providerPaths": [
+        "$.content[0].text",
+        "$.structuredContent.id"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "mirror-count-026",
+      "classification": "PRESERVED",
+      "expectedValue": 2,
+      "observedValues": [
+        2
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.mirror_count"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-028",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "code-028",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-ERR-028",
+      "observedValues": [
+        "SYNTHETIC-ERR-028"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.error.code"
+      ],
+      "providerPaths": [
+        "$.structuredContent.error.code"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.error.code"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.error.code"
+        ]
+      }
+    },
+    {
+      "factId": "message-028",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-ERROR-028",
+      "observedValues": [
+        "SYNTHETIC-ERROR-028"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.error.message"
+      ],
+      "providerPaths": [
+        "$.structuredContent.error.message"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.error.message"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.error.message"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

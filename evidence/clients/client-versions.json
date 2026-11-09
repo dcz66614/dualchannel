@@ -1,0 +1,134 @@
+{
+  "task": "T009",
+  "baseCommit": "d98db93",
+  "clients": {
+    "cline": {
+      "version": "3.0.74",
+      "binary": "~/.npm-global/bin/cline",
+      "frozen": "3.0.74"
+    },
+    "goose": {
+      "version": "1.57.0",
+      "binary": "~/.local/bin/goose",
+      "frozen": "1.57.0"
+    }
+  },
+  "environment": {
+    "node": "v24.22.1",
+    "npm": "10.9.4",
+    "python": "3.12.3",
+    "model": "dualchannel-deterministic-v1",
+    "fakeKey": "<REDACTED> (fixed dummy; redacted in all evidence snapshots)"
+  },
+  "matrix": {
+    "stamp": "2026-11-08_00-55-45-618",
+    "total": 64,
+    "linkable": 64,
+    "meetsExpectation": 64,
+    "wallMs": 382923,
+    "factsTotal": 166,
+    "classificationCounts": {
+      "PRESERVED": 108,
+      "MISSING": 56,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 2,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    }
+  },
+  "oracle": {
+    "verify": "python3 oracle/python/oracle.py --verify fixtures/ evidence/clients/captures/",
+    "predictionAgreement": "166/166",
+    "retention": {
+      "cline": "80/81",
+      "goose": "25/81"
+    },
+    "canonicalSha256": "77b309d7dd9288e18b35e9fd8ddda64a42e2fc7adfee06a093d8d3267466ee4b",
+    "note": "identical to the S0 canonical hash H1=H2=H3"
+  },
+  "classifierVsOracle": {
+    "classification": "166/166",
+    "multiplicity": "166/166",
+    "mismatches": 0
+  },
+  "offline": {
+    "externalUrls": 0,
+    "nonLoopbackRemotes": 0,
+    "keyHits": 0,
+    "authLeaks": 0,
+    "jsonSchemaDialectIdentifiersExcluded": 96
+  },
+  "configHashes": {
+    "cline-DC-001": "c9fa4a1e7eebcf35c583b9b3a52e210161058b3af064865ad1d86c5d53002241",
+    "goose-DC-001": "8854a416e4df9c9ebe3c4dbb403edf3b2f98522f73217f7b65459a3c658c20eb",
+    "cline-DC-002": "c3f66d43cd4db8cd55a571d97fd26d17eaa82365f8222bce2d60e0f7b85aa900",
+    "goose-DC-002": "aae2204cbaece376bb931f9eca582c92d64cc436a43d64cba847f2c315c4c83a",
+    "cline-DC-003": "c9b1adf7de7056c2d96939e68f239a74bcb66703e75ab1576dbb6989e32aaf38",
+    "goose-DC-003": "1312801659301a68f085e4b6f7020e4f732c025272c0aa2ff230f908f4600408",
+    "cline-DC-004": "451d32589ae5a128359a2c1ccf5c70b62dc2f9b083882ee9b4d35619ee4eaa1b",
+    "goose-DC-004": "4b40de48932c5e6cd76c6ac9204dfa2382e1f6c5148f1383380ad0d9f977f0ae",
+    "cline-DC-005": "ea7115c0123930f311a248650f1afc1a5cceb69661f9aeb36b92ae705baac9bb",
+    "goose-DC-005": "9da158c9a540f8b9f789d66c5e93aad0fc0c80103814f5c843e7d9d1f72583ac",
+    "cline-DC-006": "848c7d15ada1e0a9d328d71c03c86f639e295e0c5a88cd7315ec0a3f4d319bef",
+    "goose-DC-006": "1298b30769b46f80c5b15594f1cb82cb5d0cacb56da5a0f8e0e643b539f16a30",
+    "cline-DC-007": "a30255a603e309f0133ac389649c8efcd3c8e5359a553ba6e68c887f080cb407",
+    "goose-DC-007": "c9e0235e19b16ba005f5da5a11f1875d75f2fd2a5fb7537077ca304b0871b83e",
+    "cline-DC-008": "a3fbcab811cf3af839f3f52ea6124a15f05d38bd31df5a5b370ee840051357c4",
+    "goose-DC-008": "af0cbedd1bd829b3404515ad934e4d01afb6b91e353d91c055c8698076eda6f2",
+    "cline-DC-009": "2a220b30d885325c8ab51f951b14834daf5fbe9ad4e42a646c26ced0ea2ba2e7",
+    "goose-DC-009": "0e41eebf1a960478d3dcd048f68c6dba854ebb090306e456c83a679763c27d67",
+    "cline-DC-010": "1b449405377ff21814c40e034aac0e370ee339fbe86cbcc2b45dcf50cba674b6",
+    "goose-DC-010": "b01f9a30c8fc75a2adf5fc8236f31eed63ebc9f8e94a1f60c585b03261219dbe",
+    "cline-DC-011": "c2a17fda59962a09e81c213ed1731c4c379b41058e4ab66d05d580345dd2a795",
+    "goose-DC-011": "86e6b3b0d291ab47e1877f9ee50eb8b69744529676479a519d5b2850172b5103",
+    "cline-DC-012": "10c005cf8b7cf8a115c6712678676435ed53bddc4c2eae697675d876fee55e83",
+    "goose-DC-012": "37415275d549d0a300ca4ef43ac7f28bbb87edfd03988ef80d3cb450492e1637",
+    "cline-DC-013": "9f637ea822ccfe84dbb47f1405bb0f3568b3080b41c98adde863a835c89ffff5",
+    "goose-DC-013": "5b40c28776b8a814ee3a1393954e3c2bb7828fdef8d28666af04a46777f72aad",
+    "cline-DC-014": "36a5dd242665aa055445e03f696270e92540389c6b3934a963f99ad9a2bbbb35",
+    "goose-DC-014": "7687317aeea8a54d515651944ba064411986a1dbac65a33a150822a5a72342ce",
+    "cline-DC-015": "2e94936f718171b6b38312099d9cb5b9dbbec4b705c6cd2707e85f1a95012780",
+    "goose-DC-015": "d4dfddcdee34118548129e7b8f7d93e1b3028980ff041d27ef0534152192e42a",
+    "cline-DC-016": "e241a5b049353e7a68cefddec4b6d592fe7854434de96026083c1539137b81bb",
+    "goose-DC-016": "d141d51f6bb7b03efcfc4ff8d768f5aac7090854487bf93af54ec8c8cc95411c",
+    "cline-DC-017": "5f613a55b9242b03815e009623cf2dad9622dabfffd310a7a571c115f740ae35",
+    "goose-DC-017": "4f45fa62b52ebef03821ce3c8a75c3695ede5dea3808edbf4b066a45cff530f6",
+    "cline-DC-018": "8a9cea5fc22c54bbd9615b72fe9c097b92cfe8b6dc48c9206633fb5c2ac6eaf4",
+    "goose-DC-018": "520ecc203c45f8a6faa44c96506c70a0dc27538c30f620cba83d8f2b08479f0c",
+    "cline-DC-019": "29db23af869eadd2b05b73ea459e1951e813bd3e2381e6503d15bb19ead73b2e",
+    "goose-DC-019": "f5d662418a49f912ff884ec57e6fe933753c26e47d55751115cabac264aff10f",
+    "cline-DC-020": "3868b514486e2f3a9550b2dc6c668e810a7ab927b4e9428cf8d0d014ef57dde6",
+    "goose-DC-020": "946de11a07c2e50d8f0dcce973163512629d91d201bcfb17d7548b6c87f2f3ba",
+    "cline-DC-021": "865e4dff4590907b6d380c888e985eb5364540a00ef0e17d933fd02a7dc9e120",
+    "goose-DC-021": "bd8b643bc7fffdd215331db2fa72152468d1f71995ef577e6973858fd4c4d54c",
+    "cline-DC-022": "6965d799f3e02a10a084bd452bcd6a359868046a9744e543405d54e90be9944b",
+    "goose-DC-022": "2d212887e504e1887602b448a60fcd56504667632dda75f16fdf0d3c701826ee",
+    "cline-DC-023": "e88ab57271bf2610b7ae735ed1470b4976ed44d81b657a4de39610e56b82a0ad",
+    "goose-DC-023": "1a318b5f9547c9ccc1f0beb961dc4e0bdc8d554a3c194a8abd15f1d944178455",
+    "cline-DC-024": "eef1dd64fe40f9930af0c4b55e36a8a255a2f450f49362a9f1cd83eb48b3c20e",
+    "goose-DC-024": "a5c08f3801e6a3bdf896067def179185e515948e3308ed45b6d3ee37ff998027",
+    "cline-DC-025": "6c9d3528caeea4b6f5e7874f36529b0a7a46303ac65f068aedf94a2d128aefb5",
+    "goose-DC-025": "f2ea3e92959da9574c87b8aea4bfe0421a72f692c418b39be9353ce7f379c24b",
+    "cline-DC-026": "89d6de6d84fc2410b616c06ccaedf464d93d49e5e741512d903681361aa1f047",
+    "goose-DC-026": "c8c91b51e7888a8ac9c039c6150453927f3d6cc256dc0551f4606d8be3c6421b",
+    "cline-DC-027": "8269f088acf2e0cc75cbd9d5d09c7440c12f26fc9e6ee2ac919a24542ed61030",
+    "goose-DC-027": "e3d16db6cf363fa70310b66e78b1c8270c0fb3680531fec71d7938eb599565f0",
+    "cline-DC-028": "5f28d53d724cd3f327d05644daf9707ea081540fce38ca3274c28cbb5b8c9156",
+    "goose-DC-028": "df327159f0409d02473840823363eb1aa42ef004dd3de592e6a9777bdf547721",
+    "cline-DC-029": "46079a94c19b2302acd690f69a43f5299b752f184cc1558bb335227c6d002d20",
+    "goose-DC-029": "6c543492e070391023d078913e2cb8b53166d095b1a6850a5aba6f53458f5125",
+    "cline-DC-030": "f8cfac6654800e6b56f12b99e1101d52a593d1ad8de6f081dd1e50df51b8568b",
+    "goose-DC-030": "2ad80187bf47bc3e8a665b7d33c7093a2d4146ead679dd3fec3485f79d9bb5d0",
+    "cline-DC-031": "4099f63d50c615f275f5d4319ee818b5b9d628dee59045d69b868a5fdb452e44",
+    "goose-DC-031": "1a318b5f9547c9ccc1f0beb961dc4e0bdc8d554a3c194a8abd15f1d944178455",
+    "cline-DC-032": "95d5bc68836f0953102e3370b7a65379ab8add77c318b62dbe91de6d263d72c2",
+    "goose-DC-032": "2da27c8512233436c6a2fd199cc86b09ce46c2ada06c16b9b9f9de6f54657487"
+  },
+  "configHashNote": "63 distinct full hashes of 64: goose-DC-023 and goose-DC-031 share one hash because both runs were assigned the same ephemeral Mock LLM port 37797, so their redacted env snapshots are byte-identical. The hash covers only the redacted snapshot (ports included); it is an audit record, not a run identity.",
+  "isolation": {
+    "tempConfigRootsDeleted": true,
+    "homeFilesRemovedTotal": 0,
+    "userDailyConfigReadOrWritten": false
+  }
+}

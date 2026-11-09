@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-020",
+  "clientId": "goose",
+  "fixtureSha256": "a2678363f5ff2c72f194762e33a32f267619524a221b13f2436dea22a1fe3ac8",
+  "mcpResponseSha256": "80c737fd40ac43a79d476b21813a36a0a4b3ab7641701e252f781863ba85cec7",
+  "providerBodySha256": "65b3d491ba65aecf10c9b5a5c2656079f88b85fd59607fca4da906ba889378e5",
+  "providerBodyCanonicalSha256": "d0719935f5425e6c9272f25f40c6eecb67a38ab4c1af7703f6ffd45c8c02cac9",
+  "facts": [
+    {
+      "factId": "order-020",
+      "classification": "MISSING",
+      "expectedValue": "DCF-020-ORDER",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "total-020",
+      "classification": "MISSING",
+      "expectedValue": 99.5,
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "currency-020",
+      "classification": "MISSING",
+      "expectedValue": "SYNTHETIC-CUR-020",
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "providerPaths": [],
+      "representation": "text",
+      "witness": "value absent from the flattened tool text",
+      "expectedClassification": "MISSING",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 0,
+      "MISSING": 3,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 0,
+    "retentionRate": 0.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

@@ -1,0 +1,9 @@
+{
+  "GOOSE_PROVIDER": "openai",
+  "GOOSE_MODEL": "dualchannel-deterministic-v1",
+  "OPENAI_HOST": "http://127.0.0.1:36811",
+  "OPENAI_API_KEY": "<REDACTED>",
+  "XDG_CONFIG_HOME": "<ISOLATED>",
+  "XDG_DATA_HOME": "<ISOLATED>",
+  "XDG_STATE_HOME": "<ISOLATED>"
+}

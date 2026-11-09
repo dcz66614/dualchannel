@@ -1,0 +1,47 @@
+{
+  "client": "cline",
+  "fixtureId": "DC-022",
+  "runId": "T009-cline-DC-022-2026-11-08_03-18-47-480",
+  "captureDir": "evidence/clients/captures/cline-DC-022",
+  "linkable": true,
+  "meetsExpectation": true,
+  "wallMs": 12125,
+  "mcpResponseSeen": true,
+  "providerContainsToolResult": true,
+  "providerChatCompletions": 3,
+  "classificationCounts": {
+    "PRESERVED": 2,
+    "MISSING": 0,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "predictionAgreement": "2/2",
+  "configHash": "c1861af0e807dd4bf3a11367a2c7422bec03406e11844a3ad3928e6d6e2db151",
+  "clientOutcome": {
+    "mockPort": 39293,
+    "authExit0": true,
+    "mcpAddExit0": true,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false,
+    "runResultSeen": true,
+    "runResultNotError": true,
+    "runMs": 5653,
+    "mockChatCompletions": 3,
+    "mockToolResultPosts": 2,
+    "mockNonLoopback": 0,
+    "mcpToolCalls": 1,
+    "mcpResponses": 3,
+    "homeCleanupRemoved": 0,
+    "configHash": "c1861af0e807dd4bf3a11367a2c7422bec03406e11844a3ad3928e6d6e2db151",
+    "configSnapshot": {
+      "cline-providers.redacted.json": "{\n  \"version\": 1,\n  \"lastUsedProvider\": \"openai-compatible\",\n  \"modes\": {},\n  \"providers\": {\n    \"openai-compatible\": {\n      \"settings\": {\n        \"provider\": \"openai-compatible\",\n        \"apiKey\": \"<REDACTED>\",\n        \"model\": \"dualchannel-deterministic-v1\",\n        \"baseUrl\": \"http://127.0.0.1:39293/v1\"\n      },\n      \"updatedAt\": \"2026-11-08T03:23:20.020Z\",\n      \"tokenSource\": \"manual\"\n    }\n  }\n}\n",
+      "cline-mcp-settings.json": "{\n  \"mcpServers\": {\n    \"dualchannel-mock\": {\n      \"transport\": {\n        \"type\": \"stdio\",\n        \"command\": \"node\",\n        \"args\": [\n          \"/home/hatch/workspace/p018-dualchannel/dist/proxy/stdio-proxy.js\",\n          \"--capture-dir\",\n          \"/home/hatch/workspace/p018-dualchannel/evidence/clients/captures/cline-DC-022/proxy\",\n          \"--run-id\",\n          \"T009-cline-DC-022-2026-11-08_03-18-47-480\"\n        ]\n      }\n    }\n  }\n}\n"
+    }
+  },
+  "correlationKey": "[\"DC-022\",\"T009-cline-DC-022-2026-11-08_03-18-47-480\",\"cline\",\"3\",\"get_fixture\"]",
+  "correlationStatus": "linked"
+}

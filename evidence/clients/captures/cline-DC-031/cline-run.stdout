@@ -1,0 +1,17 @@
+{"ts":"2026-11-08T03:25:50.716Z","type":"agent_event","event":{"type":"iteration_start","iteration":1}}
+{"ts":"2026-11-08T03:25:51.506Z","type":"agent_event","event":{"type":"usage","inputTokens":0,"outputTokens":0,"totalInputTokens":0,"totalOutputTokens":0,"totalCost":0}}
+{"ts":"2026-11-08T03:25:51.512Z","type":"agent_event","event":{"type":"content_start","contentType":"tool","toolName":"dualchannel-mock__get_fixture","toolCallId":"call_dc_dc_031","input":{"fixture_id":"DC-031"}}}
+{"ts":"2026-11-08T03:25:51.523Z","type":"agent_event","event":{"type":"content_end","contentType":"tool","toolName":"dualchannel-mock__get_fixture","toolCallId":"call_dc_dc_031","output":{"content":[{"type":"text","text":"Count record ready."}],"structuredContent":{"count":"two","label":"SYNTHETIC-LABEL-031"},"isError":false},"durationMs":11}}
+{"ts":"2026-11-08T03:25:51.525Z","type":"agent_event","event":{"type":"iteration_end","iteration":1,"hadToolCalls":true,"toolCallCount":1}}
+{"ts":"2026-11-08T03:25:51.526Z","type":"agent_event","event":{"type":"iteration_start","iteration":2}}
+{"ts":"2026-11-08T03:25:51.545Z","type":"agent_event","event":{"type":"content_start","contentType":"text","text":"Tool result received for DC-031. DUALCHANNEL-DONE.","accumulated":"Tool result received for DC-031. DUALCHANNEL-DONE."}}
+{"ts":"2026-11-08T03:25:51.546Z","type":"agent_event","event":{"type":"usage","inputTokens":0,"outputTokens":0,"totalInputTokens":0,"totalOutputTokens":0,"totalCost":0}}
+{"ts":"2026-11-08T03:25:51.547Z","type":"agent_event","event":{"type":"content_end","contentType":"text","text":"Tool result received for DC-031. DUALCHANNEL-DONE."}}
+{"ts":"2026-11-08T03:25:51.551Z","type":"agent_event","event":{"type":"iteration_end","iteration":2,"hadToolCalls":false,"toolCallCount":0}}
+{"ts":"2026-11-08T03:25:51.555Z","type":"agent_event","event":{"type":"iteration_start","iteration":3}}
+{"ts":"2026-11-08T03:25:51.609Z","type":"agent_event","event":{"type":"usage","inputTokens":0,"outputTokens":0,"totalInputTokens":0,"totalOutputTokens":0,"totalCost":0}}
+{"ts":"2026-11-08T03:25:51.610Z","type":"agent_event","event":{"type":"content_start","contentType":"tool","toolName":"submit_and_exit","toolCallId":"call_dc_dc_031_submit","input":{"summary":"Tool get_fixture returned a result for DC-031. Task complete.","verified":true}}}
+{"ts":"2026-11-08T03:25:51.612Z","type":"agent_event","event":{"type":"content_end","contentType":"tool","toolName":"submit_and_exit","toolCallId":"call_dc_dc_031_submit","output":"Submission recorded (verified): Tool get_fixture returned a result for DC-031. Task complete.","durationMs":2}}
+{"ts":"2026-11-08T03:25:51.613Z","type":"agent_event","event":{"type":"iteration_end","iteration":3,"hadToolCalls":true,"toolCallCount":1}}
+{"ts":"2026-11-08T03:25:51.614Z","type":"agent_event","event":{"type":"done","reason":"completed","text":"Submission recorded (verified): Tool get_fixture returned a result for DC-031. Task complete.","iterations":3,"usage":{"inputTokens":0,"outputTokens":0,"totalCost":0}}}
+{"ts":"2026-11-08T03:25:51.923Z","type":"run_result","finishReason":"completed","iterations":3,"usage":{"inputTokens":0,"outputTokens":0,"cacheReadTokens":0,"cacheWriteTokens":0,"totalCost":0},"aggregateUsage":{"inputTokens":0,"outputTokens":0,"cacheReadTokens":0,"cacheWriteTokens":0,"totalCost":0},"durationMs":915,"text":"Submission recorded (verified): Tool get_fixture returned a result for DC-031. Task complete.","model":{"id":"dualchannel-deterministic-v1","provider":"openai-compatible"}}

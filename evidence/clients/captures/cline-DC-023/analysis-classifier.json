@@ -1,0 +1,109 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-023",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "present-023",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-023-PRESENT",
+      "observedValues": [
+        "SYNTHETIC-VALUE-023-PRESENT"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.present"
+      ],
+      "providerPaths": [
+        "$.structuredContent.present"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.present"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.present"
+        ]
+      }
+    },
+    {
+      "factId": "null-023",
+      "classification": "PRESERVED",
+      "expectedValue": null,
+      "observedValues": [
+        null
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.explicit_null"
+      ],
+      "providerPaths": [
+        "$.structuredContent.explicit_null"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.explicit_null"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.explicit_null"
+        ]
+      }
+    },
+    {
+      "factId": "absent-023",
+      "classification": "PRESERVED",
+      "expectedValue": null,
+      "observedValues": [],
+      "multiplicity": 0,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.absent_key"
+      ],
+      "providerPaths": [],
+      "representation": "none",
+      "witness": "optional fact absent in the source and consistently absent in the Provider request",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.absent_key"
+        ],
+        "provider": [
+          "provider-request.json:messages[] role=tool content (inspected; no matching value)"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

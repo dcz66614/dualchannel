@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-021",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "order-021",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-021-ORDER",
+      "observedValues": [
+        "DCF-021-ORDER"
+      ],
+      "multiplicity": 2,
+      "allowedMultiplicity": 2,
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.order_id"
+      ],
+      "providerPaths": [
+        "$.content[0].text",
+        "$.structuredContent.order_id"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text",
+          "mcp-response.json:$.structuredContent.order_id"
+        ],
+        "provider": [
+          "provider-request.json:$.content[0].text",
+          "provider-request.json:$.structuredContent.order_id"
+        ]
+      }
+    },
+    {
+      "factId": "total-021",
+      "classification": "PRESERVED",
+      "expectedValue": 55.25,
+      "observedValues": [
+        55.25
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 2,
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.total"
+      ],
+      "providerPaths": [
+        "$.structuredContent.total"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text",
+          "mcp-response.json:$.structuredContent.total"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.total"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

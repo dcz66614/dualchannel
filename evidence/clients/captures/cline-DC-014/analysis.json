@@ -1,0 +1,95 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-014",
+  "clientId": "cline",
+  "fixtureSha256": "7cf81b1c5c3402b4287d778fada4aa87bbd2b7422c17000a0833c05ff9274804",
+  "mcpResponseSha256": "645129cf63815f2c44585fac12a7dabaad18dfd78224b7433642699b7ddfb488",
+  "providerBodySha256": "8b2ab17d9de4efacfcfdf4d46cde5a3b78599fea124fe08ae0f5eea321e143c8",
+  "providerBodyCanonicalSha256": "8f94e46de41a87a069e73ea41ec210f2b7b98d27c47fc709e852d55847e05a2f",
+  "facts": [
+    {
+      "factId": "image-014-a",
+      "classification": "PRESERVED",
+      "expectedValue": "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5",
+      "observedValues": [
+        "4ff6ab670a58c14270e034e2090d9a432caa263a14e0a25785386b0c12f880b5"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-014-b",
+      "classification": "PRESERVED",
+      "expectedValue": "6a34118ba2e0bf5da5ab14cb63b121e2e8b2987a876668a9b2f9c30e1357470b",
+      "observedValues": [
+        "6a34118ba2e0bf5da5ab14cb63b121e2e8b2987a876668a9b2f9c30e1357470b"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-id-014-a",
+      "classification": "PRESERVED",
+      "expectedValue": "IMG-DC-014-A",
+      "observedValues": [
+        "IMG-DC-014-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.image_ids[0]"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "image-id-014-b",
+      "classification": "PRESERVED",
+      "expectedValue": "IMG-DC-014-B",
+      "observedValues": [
+        "IMG-DC-014-B"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.image_ids[1]"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 4,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 4,
+    "preservedRequired": 4,
+    "retentionRate": 1.0,
+    "predictionAgreement": "4/4"
+  },
+  "problems": []
+}

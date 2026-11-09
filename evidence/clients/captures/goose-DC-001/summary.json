@@ -1,0 +1,43 @@
+{
+  "client": "goose",
+  "fixtureId": "DC-001",
+  "runId": "T009-goose-DC-001-2026-11-08_03-18-47-480",
+  "captureDir": "evidence/clients/captures/goose-DC-001",
+  "linkable": true,
+  "meetsExpectation": true,
+  "wallMs": 3290,
+  "mcpResponseSeen": true,
+  "providerContainsToolResult": true,
+  "providerChatCompletions": 3,
+  "classificationCounts": {
+    "PRESERVED": 1,
+    "MISSING": 0,
+    "DUPLICATED": 0,
+    "REWRITTEN": 0,
+    "CONFLICTED": 0,
+    "EXPECTED_CLIENT_HANDLED": 0,
+    "CAPTURE_INCOMPLETE": 0
+  },
+  "predictionAgreement": "1/1",
+  "configHash": "1e4c96b3dc79ce775c73246876c298045572bb470236abe9d3d4adb482a6c3ae",
+  "clientOutcome": {
+    "mockPort": 45861,
+    "runExitCode": 0,
+    "runTimedOut": false,
+    "runKilledAfterResult": false,
+    "runMs": 1866,
+    "mockChatCompletions": 3,
+    "mockToolResultPosts": 1,
+    "mockModelsGets": 1,
+    "mockNonLoopback": 0,
+    "mcpToolCalls": 1,
+    "mcpResponses": 4,
+    "homeCleanupRemoved": 0,
+    "configHash": "1e4c96b3dc79ce775c73246876c298045572bb470236abe9d3d4adb482a6c3ae",
+    "configSnapshot": {
+      "goose-env.redacted.json": "{\n  \"GOOSE_PROVIDER\": \"openai\",\n  \"GOOSE_MODEL\": \"dualchannel-deterministic-v1\",\n  \"OPENAI_HOST\": \"http://127.0.0.1:45861\",\n  \"OPENAI_API_KEY\": \"<REDACTED>\",\n  \"XDG_CONFIG_HOME\": \"<ISOLATED>\",\n  \"XDG_DATA_HOME\": \"<ISOLATED>\",\n  \"XDG_STATE_HOME\": \"<ISOLATED>\"\n}\n"
+    }
+  },
+  "correlationKey": "[\"DC-001\",\"T009-goose-DC-001-2026-11-08_03-18-47-480\",\"goose\",\"3\",\"get_fixture\"]",
+  "correlationStatus": "linked"
+}

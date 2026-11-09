@@ -1,0 +1,11 @@
+
+    __( O)>  ● new session · openai dualchannel-deterministic-v1
+   \____)    20261108_1 · /home/hatch/workspace/p018-dualchannel
+     L L     goose is ready
+
+  ────────────────────────────────────────
+  ▸ get_fixture dualchannel-mock
+    fixture_id: DC-032
+
+    -32000: MCP error -32000: Timeout: tool call cancelled after 5000ms (simulated bounded timeout; server delays 3000ms before replying).({"fixture_id":"DC-032"})
+Tool result received for DC-032. DUALCHANNEL-DONE.

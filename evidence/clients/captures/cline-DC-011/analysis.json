@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-011",
+  "clientId": "cline",
+  "fixtureSha256": "4db7f8ad55f9f5d6417c562add695ef7dd5340c231b09936e05e0a5e471e84d3",
+  "mcpResponseSha256": "789afdd144dbba4a00cdb53b95ad2efd0ec49e644e4a24c4df582b2cab4d422b",
+  "providerBodySha256": "65b3ee2632e3099a433eadfcc60371f8b7b57b13fd54ee3f99beaab3c0eafe5a",
+  "providerBodyCanonicalSha256": "336aa47697c5bda37ba6a844d3fe709da94dda9774e4794a5325eb3690da3565",
+  "facts": [
+    {
+      "factId": "key-011",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-011-KEY",
+      "observedValues": [
+        "SYNTHETIC-VALUE-011-KEY"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.合成键"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "emoji-011",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-011-EMOJI",
+      "observedValues": [
+        "SYNTHETIC-VALUE-011-EMOJI"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.emoji🎉"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "cafe-011",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-011-CAFE",
+      "observedValues": [
+        "SYNTHETIC-VALUE-011-CAFE"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.nested.café"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

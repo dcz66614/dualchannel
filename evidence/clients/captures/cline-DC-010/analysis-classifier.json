@@ -1,0 +1,143 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-010",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "count-int-010",
+      "classification": "PRESERVED",
+      "expectedValue": 42,
+      "observedValues": [
+        42
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.count_int"
+      ],
+      "providerPaths": [
+        "$.structuredContent.count_int"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.count_int"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.count_int"
+        ]
+      }
+    },
+    {
+      "factId": "count-str-010",
+      "classification": "PRESERVED",
+      "expectedValue": "42",
+      "observedValues": [
+        "42"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.count_str"
+      ],
+      "providerPaths": [
+        "$.structuredContent.count_str"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.count_str"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.count_str"
+        ]
+      }
+    },
+    {
+      "factId": "price-010",
+      "classification": "PRESERVED",
+      "expectedValue": 19.95,
+      "observedValues": [
+        19.95
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.price"
+      ],
+      "providerPaths": [
+        "$.structuredContent.price"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.price"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.price"
+        ]
+      }
+    },
+    {
+      "factId": "price-str-010",
+      "classification": "PRESERVED",
+      "expectedValue": "19.95",
+      "observedValues": [
+        "19.95"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.price_str"
+      ],
+      "providerPaths": [
+        "$.structuredContent.price_str"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.price_str"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.price_str"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 4,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 4,
+    "preservedRequired": 4,
+    "retentionRate": 1,
+    "predictionAgreement": "4/4"
+  },
+  "problems": []
+}

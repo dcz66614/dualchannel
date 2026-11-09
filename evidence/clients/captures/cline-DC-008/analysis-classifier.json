@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-008",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "group-008-a",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-GROUP-008-A",
+      "observedValues": [
+        "SYNTHETIC-GROUP-008-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.groups[0].name"
+      ],
+      "providerPaths": [
+        "$.structuredContent.groups[0].name"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.groups[0].name"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.groups[0].name"
+        ]
+      }
+    },
+    {
+      "factId": "tag-008-m1",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-TAG-008-M1",
+      "observedValues": [
+        "SYNTHETIC-TAG-008-M1"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.groups[0].members[0].tag"
+      ],
+      "providerPaths": [
+        "$.structuredContent.groups[0].members[0].tag"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.groups[0].members[0].tag"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.groups[0].members[0].tag"
+        ]
+      }
+    },
+    {
+      "factId": "tag-008-m2",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-TAG-008-M2",
+      "observedValues": [
+        "SYNTHETIC-TAG-008-M2"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.groups[0].members[1].tag"
+      ],
+      "providerPaths": [
+        "$.structuredContent.groups[0].members[1].tag"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.groups[0].members[1].tag"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.groups[0].members[1].tag"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

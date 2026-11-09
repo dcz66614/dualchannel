@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-004",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "marker-004",
+      "classification": "PRESERVED",
+      "expectedValue": "Empty-block marker: SYNTHETIC-VALUE-004-MARKER.",
+      "observedValues": [
+        "Empty-block marker: SYNTHETIC-VALUE-004-MARKER."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[1].text"
+      ],
+      "providerPaths": [
+        "$.content[1].text"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[1].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[1].text"
+        ]
+      }
+    },
+    {
+      "factId": "audience-004",
+      "classification": "PRESERVED",
+      "expectedValue": "user",
+      "observedValues": [
+        "user"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].annotations.audience[0]"
+      ],
+      "providerPaths": [
+        "$.content[0].annotations.audience[0]"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].annotations.audience[0]"
+        ],
+        "provider": [
+          "provider-request.json:$.content[0].annotations.audience[0]"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 1,
+    "preservedRequired": 1,
+    "retentionRate": 1,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

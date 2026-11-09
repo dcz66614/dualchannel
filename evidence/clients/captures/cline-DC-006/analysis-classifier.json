@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-006",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "head-006",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-006-HEAD",
+      "observedValues": [
+        "SYNTHETIC-VALUE-006-HEAD"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.content[0].text"
+      ],
+      "providerPaths": [
+        "$.content[0].text"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text"
+        ],
+        "provider": [
+          "provider-request.json:$.content[0].text"
+        ]
+      }
+    },
+    {
+      "factId": "tail-006",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-006-TAIL",
+      "observedValues": [
+        "SYNTHETIC-VALUE-006-TAIL"
+      ],
+      "multiplicity": 2,
+      "allowedMultiplicity": 2,
+      "sourcePaths": [
+        "$.content[0].text",
+        "$.structuredContent.tail"
+      ],
+      "providerPaths": [
+        "$.content[0].text",
+        "$.structuredContent.tail"
+      ],
+      "representation": "text",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.content[0].text",
+          "mcp-response.json:$.structuredContent.tail"
+        ],
+        "provider": [
+          "provider-request.json:$.content[0].text",
+          "provider-request.json:$.structuredContent.tail"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

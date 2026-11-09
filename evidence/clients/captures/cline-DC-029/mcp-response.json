@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":3,"error":{"code":-32602,"message":"MCP error -32602: Invalid params: fixture_id DC-029 is not accepted by this synthetic tool (simulated).","data":{"fixture_id":"DC-029"}}}

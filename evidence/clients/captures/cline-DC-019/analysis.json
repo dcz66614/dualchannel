@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-019",
+  "clientId": "cline",
+  "fixtureSha256": "6f01ec40b09fd29effaa3f564470d6909baa27a0d64792a9cee614dab9cece7f",
+  "mcpResponseSha256": "563797ea23255a7b6ab160067a466deb86adfa469d3ada189d18938a04b8b042",
+  "providerBodySha256": "f07655fefa1592aecec34331aba5426a1c6220de868f5c318e9abea737645417",
+  "providerBodyCanonicalSha256": "f21ee5b850b222e225aa9777fa112ce58346b6bca422dbe8aa4c6a34f2cecd84",
+  "facts": [
+    {
+      "factId": "count-019",
+      "classification": "PRESERVED",
+      "expectedValue": 2,
+      "observedValues": [
+        2
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.count"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "id-019-a",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-019-A",
+      "observedValues": [
+        "DCF-019-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.items[0].id"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "value-019-a",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-A",
+      "observedValues": [
+        "SYNTHETIC-VALUE-A"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.items[0].value"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "id-019-b",
+      "classification": "PRESERVED",
+      "expectedValue": "DCF-019-B",
+      "observedValues": [
+        "DCF-019-B"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.items[1].id"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "value-019-b",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-B",
+      "observedValues": [
+        "SYNTHETIC-VALUE-B"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.items[1].value"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 5,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 5,
+    "preservedRequired": 5,
+    "retentionRate": 1.0,
+    "predictionAgreement": "5/5"
+  },
+  "problems": []
+}

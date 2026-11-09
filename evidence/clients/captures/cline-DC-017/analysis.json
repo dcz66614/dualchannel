@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-017",
+  "clientId": "cline",
+  "fixtureSha256": "c781a998b27cb74d801ce402b86568c29546d654c4519431ce1eaf2b5dec5974",
+  "mcpResponseSha256": "53cb0bc7ad0577b0d23b405597fa2ae75d82fb514c5aed05101e350a467a6a13",
+  "providerBodySha256": "07354d7d5a2f386ef33d529e8dcc2c40f7db0dff23336eb084feafae995feae8",
+  "providerBodyCanonicalSha256": "111093b54c6621a827e32fa180d5f0e00add1de0331577038667440c02f28c0b",
+  "facts": [
+    {
+      "factId": "image-017",
+      "classification": "PRESERVED",
+      "expectedValue": "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f",
+      "observedValues": [
+        "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<image-block>"
+      ],
+      "representation": "image-data",
+      "witness": "image block data SHA-256 matches the fixture",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "hash-text-017",
+      "classification": "PRESERVED",
+      "expectedValue": "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f",
+      "observedValues": [
+        "ec9fb4341e26d8ad4fa4c6f5742dc40423c6eee5452ac16444e5e8c2b5c7551f"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.sha256"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "witness-017",
+      "classification": "PRESERVED",
+      "expectedValue": "Image hash witness SYNTHETIC-VALUE-017-WITNESS.",
+      "observedValues": [
+        "Image hash witness SYNTHETIC-VALUE-017-WITNESS."
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.content[1].text"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1.0,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}

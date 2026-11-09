@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-031",
+  "clientId": "cline",
+  "fixtureSha256": "6bc3e961571aad31d9c2d2cec1cfeaf0f45b91b15977d0e2fc1f406fb35880e6",
+  "mcpResponseSha256": "0e71b4aef696aa2f0941ba407c057f3dc3cdaaedbdca1625af044f4dfdeaa530",
+  "providerBodySha256": "ab0e53dd4bc891adff862045f550c00a00500735778aacfce74d1bd72b7144b8",
+  "providerBodyCanonicalSha256": "fc625321885bec0411b1fb1fd4178d9e24c6949f8df29dd31f4aa3a02ca23a0a",
+  "facts": [
+    {
+      "factId": "count-031",
+      "classification": "PRESERVED",
+      "expectedValue": "two",
+      "observedValues": [
+        "two"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.count"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "label-031",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-LABEL-031",
+      "observedValues": [
+        "SYNTHETIC-LABEL-031"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.label"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-025",
+  "clientId": "cline",
+  "fixtureSha256": "9b0f80301d27b2d44191c4f1f3e0c92d6e3f16665ffb61e7aa1d7175ccff86b4",
+  "mcpResponseSha256": "a042e60b7b9892819dc04f808a581ddee72cb2edbf354528871e1c864b337dfe",
+  "providerBodySha256": "fd52e98a707a32aee6ccde9d61f980785a355f77c52763ffea2343dc10dfd63f",
+  "providerBodyCanonicalSha256": "c8d9bf7a40a5b0e49bc3bb693d6df9077df9514eba214e2a29fe905ff8d737c8",
+  "facts": [
+    {
+      "factId": "value-025",
+      "classification": "CONFLICTED",
+      "expectedValue": "SYNTHETIC-VALUE-025-STRUCTURED",
+      "observedValues": [
+        "SYNTHETIC-VALUE-025-STRUCTURED",
+        "SYNTHETIC-VALUE-025-TEXT"
+      ],
+      "multiplicity": 2,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.content[0].text",
+        "$.structuredContent.value"
+      ],
+      "representation": "source",
+      "witness": "source carries conflicting values: ['\"SYNTHETIC-VALUE-025-STRUCTURED\"', '\"SYNTHETIC-VALUE-025-TEXT\"']",
+      "expectedClassification": "CONFLICTED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "note-025",
+      "classification": "PRESERVED",
+      "expectedValue": "conflict fixture",
+      "observedValues": [
+        "conflict fixture"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "$.structuredContent.note"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 1,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 1,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 1,
+    "retentionRate": 0.5,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

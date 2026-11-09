@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "dualchannel.analysis.v1",
+  "fixtureId": "DC-032",
+  "clientId": "goose",
+  "fixtureSha256": "ab8dc15742ff59b6a60bd81e021d286728e0a4cdcba46cf6d1b3974a79ddc3c3",
+  "mcpResponseSha256": "5507bb27ba6760b102c846ce501244e3ff6c6ed603102fa8fd6d7676135d4748",
+  "providerBodySha256": "93662c885a27c3ca0c0f8c3c35e0dd4cf3ea1333199fab783eb453413b1cbb0a",
+  "providerBodyCanonicalSha256": "7e3b68bcc44fc62c6c620894ce76c8910bd2d8e15f1d9699640d8d9cdb7c5d20",
+  "facts": [
+    {
+      "factId": "code-032",
+      "classification": "PRESERVED",
+      "expectedValue": -32000,
+      "observedValues": [
+        -32000
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<error-rendering>"
+      ],
+      "representation": "text",
+      "witness": "error rendering contains '-32000'",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    },
+    {
+      "factId": "message-032",
+      "classification": "PRESERVED",
+      "expectedValue": "Timeout",
+      "observedValues": [
+        "Timeout"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "providerPaths": [
+        "<error-rendering>"
+      ],
+      "representation": "text",
+      "witness": "error rendering contains 'Timeout'",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 2,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 2,
+    "preservedRequired": 2,
+    "retentionRate": 1.0,
+    "predictionAgreement": "2/2"
+  },
+  "problems": []
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "dualchannel.classification.v1",
+  "fixtureId": "DC-011",
+  "clientId": "cline",
+  "facts": [
+    {
+      "factId": "key-011",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-011-KEY",
+      "observedValues": [
+        "SYNTHETIC-VALUE-011-KEY"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.合成键"
+      ],
+      "providerPaths": [
+        "$.structuredContent.合成键"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.合成键"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.合成键"
+        ]
+      }
+    },
+    {
+      "factId": "emoji-011",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-011-EMOJI",
+      "observedValues": [
+        "SYNTHETIC-VALUE-011-EMOJI"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.emoji🎉"
+      ],
+      "providerPaths": [
+        "$.structuredContent.emoji🎉"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.emoji🎉"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.emoji🎉"
+        ]
+      }
+    },
+    {
+      "factId": "cafe-011",
+      "classification": "PRESERVED",
+      "expectedValue": "SYNTHETIC-VALUE-011-CAFE",
+      "observedValues": [
+        "SYNTHETIC-VALUE-011-CAFE"
+      ],
+      "multiplicity": 1,
+      "allowedMultiplicity": 1,
+      "sourcePaths": [
+        "$.structuredContent.nested.café"
+      ],
+      "providerPaths": [
+        "$.structuredContent.nested.café"
+      ],
+      "representation": "json",
+      "witness": "expected value present at a declared path with matching type",
+      "expectedClassification": "PRESERVED",
+      "agreesWithExpected": true,
+      "conflictOrigin": "none",
+      "sourceConflict": false,
+      "evidence": {
+        "source": [
+          "mcp-response.json:$.structuredContent.nested.café"
+        ],
+        "provider": [
+          "provider-request.json:$.structuredContent.nested.café"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "counts": {
+      "PRESERVED": 3,
+      "MISSING": 0,
+      "DUPLICATED": 0,
+      "REWRITTEN": 0,
+      "CONFLICTED": 0,
+      "EXPECTED_CLIENT_HANDLED": 0,
+      "CAPTURE_INCOMPLETE": 0
+    },
+    "requiredTotal": 3,
+    "preservedRequired": 3,
+    "retentionRate": 1,
+    "predictionAgreement": "3/3"
+  },
+  "problems": []
+}
